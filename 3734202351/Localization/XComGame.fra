@@ -1,0 +1,27 @@
+[VirtualRange]
+MOD_NAME="VirtualRange"
+
+[StaffSlotVirtualRange X2StaffSlotTemplate]
+EmptyText="OPEN: SOLDIER REQUIRED"
+BonusEmptyText="Begin Training."
+BonusText="TRAINING - %SKILL"
+FilledText="%UNITNAME is undergoing advanced virtual reality tactical training."
+LockedText="LOCKED: PURCHASE UPGRADE"
+
+[Upgrade_Level_1 X2FacilityUpgradeTemplate]
+DisplayName="Training Capacity - Tier 1"
+FacilityName="Training Center"
+Summary="Add an additional virtual reality setup for another Soldier to operate."
+
+[Upgrade_Level_2 X2FacilityUpgradeTemplate]
+DisplayName="Training Capacity - Tier 2"
+FacilityName="Training Center"
+Summary="Add an additional virtual reality setup for another Soldier to operate."
+
+[Upgrade_Level_3 X2FacilityUpgradeTemplate]
+DisplayName="Training Capacity - Tier 3"
+FacilityName="Training Center"
+Summary="Add an additional virtual reality setup for another Soldier to operate."
+
+
+

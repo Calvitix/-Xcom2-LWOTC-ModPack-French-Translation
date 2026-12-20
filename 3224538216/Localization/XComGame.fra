@@ -1,0 +1,14 @@
+[CommonPCS_Overwatch X2EquipmentTemplate]
+FriendlyName="PCS: Basic Reflexes"
+FriendlyNamePlural="PCS: Basic Reflexes"
+BriefSummary="This PCS decreases the Overwatch/Reaction Fire penalty by <font color='#3ABD23'><Ability:TR_PCS_BSC_OVERWATCH_BUFF/>%</font>." 
+
+[RarePCS_Overwatch X2EquipmentTemplate]
+FriendlyName="PCS: Advanced Reflexes"
+FriendlyNamePlural="PCS: Advanced Reflexes"
+BriefSummary="This PCS decreases the Overwatch/Reaction Fire penalty by <font color='#3ABD23'><Ability:TR_PCS_ADV_OVERWATCH_BUFF/>%</font>." 
+
+[EpicPCS_Overwatch X2EquipmentTemplate]
+FriendlyName="PCS: Superior Reflexes"
+FriendlyNamePlural="PCS: Superior Reflexes"
+BriefSummary="This PCS decreases the Overwatch/Reaction Fire penalty by <font color='#3ABD23'><Ability:TR_PCS_SUP_OVERWATCH_BUFF/>%</font>.\ 

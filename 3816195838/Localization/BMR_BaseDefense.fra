@@ -1,0 +1,27 @@
+[X2StrategyElement_BMRBaseDefense]
+PinLabel="AIRBASE UNDER ATTACK"
+Flavor="Enemy ground forces have breached an old XCOM decoy base serving as a stronghold for the regional air-defense network. Support the local defenders and repel the assault."
+ExpiredText="Without XCOM support, the defenders were wiped out. The region's airbase has been lost."
+OperationName="LAST BASTION"
+
+[UIBMRBaseDefense]
+DefenseTitle="AIRBASE DEFENSE"
+ResponseTitle="EMERGENCY SUPPORT REQUEST"
+NetworkTitle="REGIONAL RESISTANCE AIR-DEFENSE NETWORK"
+DefenseDescription="Our air-defense forces have been wiped out. The resistance fighters who restored an old XCOM auxiliary base for air-defense operations are now holding out against enemy ground forces. We must send reinforcements before they are overrun!"
+
+[XComGameState_BMRBaseDefenseBattle]
+HoldText="Assault waves: %CURRENT% / %TOTAL%"
+SweepText="Eliminate all remaining attackers"
+DelayedText="The next assault has been delayed"
+ReserveArrivalTitle="RESISTANCE REINFORCEMENTS"
+ReserveArrivalText="Additional resistance fighters who have finished preparing have been deployed!"
+
+[X2Ability_BMRBaseDefenseCombat]
+AssistName="I'll help!"
+AssistDescription="Support a nearby XCOM soldier's attack with one primary-weapon shot."
+
+[X2DownloadableContentInfo_BMR_BaseDefense]
+PersonalSightDescription="Targets must be within the user's own sight; shared squad sight does not qualify."
+RestorationTitle="Air Defense Base Restoration"
+RestorationBody="The Resistance air defense base has expressed its deep gratitude for XCOM's reinforcements and immediately begun restoration efforts. They have declared that all reconstruction costs will be waived."

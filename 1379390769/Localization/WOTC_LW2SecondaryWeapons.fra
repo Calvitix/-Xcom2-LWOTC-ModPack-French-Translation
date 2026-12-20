@@ -1,0 +1,6 @@
+; localization
+
+
+[X2Effect_LWHolotarget]
+HoloTargetEffectName="Holotargeted"
+HoloTargetEffectPenaltyDescription="This unit has been painted with a holotargeter, granting bonuses to all attacks against it."

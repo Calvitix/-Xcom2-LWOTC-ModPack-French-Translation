@@ -1,0 +1,13 @@
+[TPP_Silhouette X2AbilityTemplate]
+LocFriendlyName="Silhouette"
+LocLongDescription="Activate to become completely undetectable. Lasts for <Ability:Silhouette_Duration/> turns, has <Ability:Silhouette_Charges/> charges, and a <Ability:Silhouette_Cooldown/> cooldown."
+LocHelpText="Activate to become completely undetectable. Lasts for <Ability:Silhouette_Duration/> turns."
+LocFlyOverText="Silhouette"
+LocPromotionPopupText="<bullet/> Cannot be used when flanked.<br/><bullet/> Any action that would reveal the unit still reveals them.<br/><bullet/> While scouting with this ability is possible, it's best use case is in combat."
+
+[TPP_SilentAssassin X2AbilityTemplate]
+LocFriendlyName="Silent Assassin"
+LocLongDescription="All melee attacks will no longer reveal this unit from Silhouette concealment."
+LocHelpText="All melee attacks will no longer reveal this unit from Silhouette concealment."
+LocFlyOverText="Silent Assassin"
+LocPromotionPopupText="<bullet/> Can ONLY be used with Silhouette concealment.<br/><bullet/> Any other offensive action will still reveal the unit.<br/><bullet/> Combining this perk with Silhouette enables this unit to contribute to combat without losing stealth.<br/><bullet/> With this perk, aim to make disruptive plays on the enemy while Silhouette's duration lasts."

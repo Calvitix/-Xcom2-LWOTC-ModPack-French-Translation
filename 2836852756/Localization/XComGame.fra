@@ -1,0 +1,17 @@
+[PR_Marauder X2SoldierClassTemplate]
++DisplayName="Maraudeur"
++ClassSummary="Le Maraudeur excelle au cœur du combat. Il peut se concentrer sur une cible unique, achever les ennemis affaiblis ou attirer les tirs adverses sur lui."
++LeftAbilityTreeTitle="Croisé"
++RightAbilityTreeTitle="Champion"
+AbilityTreeTitles[0]="Pillard"
+AbilityTreeTitles[1]="Champion"
+AbilityTreeTitles[2]="Tueur"
+AbilityTreeTitles[3]="XCOM"
+
++RandomNickNames[0]="Paladin"
++RandomNickNames[1]="Guerrier"
++RandomNickNames[2]="Croisé"
++RandomNickNames[3]="Héros"
++RandomNickNames[4]="Tueur"
++RandomNickNames[5]="Champion"
++RandomNickNames[6]="Berserker"

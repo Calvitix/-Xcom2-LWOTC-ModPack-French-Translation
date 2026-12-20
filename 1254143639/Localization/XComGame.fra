@@ -1,0 +1,5 @@
+[ScoutingProtocol X2AbilityTemplate]
+LocFriendlyName="Protocole Reconnaissance"
+LocLongDescription="Commandez votre GREMLIN pour explorer une zone. Ne casse pas la dissimulation et n'alerte aucunement les ennemis."
+LocHelpText="Commandez votre GREMLIN pour explorer une zone."
+LocFlyOverText="Protocole Reconnaissance"

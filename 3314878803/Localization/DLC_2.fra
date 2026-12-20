@@ -1,0 +1,3 @@
+; Removed "One action point lost"; it was a lie
+[X2Effect_DLC_Day60Freeze]
+LargeUnitFreezeLostFlyover="Thawed"

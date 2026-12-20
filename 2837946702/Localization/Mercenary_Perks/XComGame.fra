@@ -1,0 +1,155 @@
+[PR_JackOfAllTrades X2AbilityTemplate]
+LocFriendlyName="Jack Of All Trades"
+LocHelpText="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocLongDescription="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocPromotionPopupText="<Bullet/>Grants additional abilities based off of equipped Primary and Secondary Weapon."
+
+[PR_HighCard X2AbilityTemplate]
+LocFriendlyName="High Card"
+LocHelpText="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocLongDescription="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocPromotionPopupText="<Bullet/>Grants additional abilities based off of equipped Primary and Secondary Weapon."
+
+[PR_Joker X2AbilityTemplate]
+LocFriendlyName="Joker"
+LocHelpText="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocLongDescription="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocPromotionPopupText="<Bullet/>Grants additional abilities based off of equipped Primary and Secondary Weapon."
+
+[PR_RoyalFlush X2AbilityTemplate]
+LocFriendlyName="Royal Flush"
+LocHelpText="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocLongDescription="Grants additional abilities based off of equipped Primary and Secondary Weapon"
+LocPromotionPopupText="<Bullet/>Grants additional abilities based off of equipped Primary and Secondary Weapon."
+
+[PR_VektorRifleHelper X2AbilityTemplate]
+LocFriendlyName="Vektor Rifle Helper"
+LocHelpText="When a Vektor Rifle is equipped, Card Perks grant Squadsight, Lead The Target, This One's Mine, Watchful Eye, and Stay On Target."
+LocLongDescription="Squadsight is granted by Jack Of All Trades. Lead The Target is granted by Jack Of All Trades. This One's Mine is granted by High Card. Watchful Eye is granted by Joker. Stay On Target is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Squadsight: Allows you to use your allies sight as your own. <br/><Bullet/> Lead The Target: Mark a target and delay your shot against them until they move or attack. <br/><Bullet/> This One's Mine: Mark a target to gain critical strike chance and defense against them.<br/><Bullet/> Watchful Eye: When your This One's Mine target moves or attacks you will take a shot at them. <br/><Bullet/> Stay On Target: Lead The Target cooldown removed."
+
+[PR_CannonHelper X2AbilityTemplate]
+LocFriendlyName="Cannon Helper"
+LocHelpText="When a Cannon is equipped, Card Perks grant Area Suppression, Mayhem, Improved Suppression, and Controlled Fire."
+LocLongDescription="Area Suppression is granted by Jack Of All Trades. Mayhem is granted by High Card. Improved Suppression is granted by Joker. Controlled Fire is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Area Suppression: Suppress an area reducing enemies aim and causing you to shoot them when they move. <br/><Bullet/> Mayhem: Deal more damage to suppressed enemies. <br/><Bullet/> Improved Suppression: You will disorient the primary target of your suppression. <br/><Bullet/> Controlled Fire: Removes ammo cost of additional shots from area suppression."
+
+[PR_RifleHelper X2AbilityTemplate]
+LocFriendlyName="Rifle Helper"
+LocHelpText="When a Rifle is equipped, Card Perks grant Holo Targeting, Enhanced Flush, Shredder, and Flush 'Em."
+LocLongDescription="Holo Targeting is granted by Jack Of All Trades. Enhanced Flush is granted by High Card. Shredder is granted by Joker. Flush 'Em is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Holo Targeting: Mark targets when you shoot them with your primary weapon increasing allies aim against them. <br/><Bullet/> Enhanced Flush: A non-turn ending flush. <br/><Bullet/> Shredder: Primary weapon attacks shred armor. <br/><Bullet/> Flush 'Em: Enhanced Flush cooldown removed."
+
+[PR_ShotgunHelper X2AbilityTemplate]
+LocFriendlyName="Shotgun Helper"
+LocHelpText="When a Shotgun is equipped, Card Perks grant Precision Shot, Aggression, Bullet Shred, and Bearable Superiority."
+LocLongDescription="Precision Shot is granted by Jack Of All Trades. Aggression is granted by High Card. Bullet Shred is granted by Joker. Bearable Superiority is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Precision Shot: A cooldown shot with increased crit chance and crit damage. <br/><Bullet/> Aggression: Increases crit chance for each enemy you see up to 30. <br/><Bullet/> Rupture: Take a shot with 50% increased crit chance and ruptures for 3. <br/><Bullet/> Bearable Superiority: Once per turn when you crit, you will refund the action spent."
+
+[PR_SMGHelper X2AbilityTemplate]
+LocFriendlyName="SMG Helper"
+LocHelpText="When an SMG is equipped, Card Perks grant Phantom, Stalker, Assassin, and First Strike."
+LocLongDescription="Phantom is granted by Jack Of All Trades. Stalker is granted by High Card. Assassin is granted by Joker. First Strike is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Phantom: Remain concealed when your squad gets revealed. <br/><Bullet/> Stalker: +10 Aim +3 Mobility while concealed. <br/><Bullet/> Assassin: Kills with your smg will restealth you once per turn. <br/><Bullet/> First Strike: +3 damage with your smg when concealed or flanking your target."
+
+[PR_SniperRifleHelper X2AbilityTemplate]
+LocFriendlyName="Sniper Rifle Helper"
+LocHelpText="When a Sniper Rifle is equipped, Card Perks grant Squadsight, Duck and Cover, Disarming Shot, Disabling Shot, and Efficient Disablement."
+LocLongDescription="Squadsight is granted by Jack Of All Trades. Duck and Cover is granted by Jack Of All Trades. Disarming Shot is granted by High Card. Disabling Shot is granted by Joker. Efficient Disablement is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Squadsight: Allows you to use your allies sight as your own. <br/><Bullet/> Duck and Cover: Grants the Aim and Trench Warfare Perks. <br/><Bullet/> Disarming Shot: A shot that disables an enemies weapon. <br/><Bullet/> Disabling Shot: a shot that stuns enemies. <br/><Bullet/> Efficient Disablement: Disarming Shot and Disabling Shot refund their actions once per turn."
+
+[PR_BullpupHelper X2AbilityTemplate]
+LocFriendlyName="Bullpup Helper"
+LocHelpText="When a Bullpup is equipped, Card Perks grant Eat This, Assault Shot, Push Forward, and Blitz Shot."
+LocLongDescription="Eat This is granted by Jack Of All Trades. Assault Shot is granted by High Card. Push Forward is granted by Joker. Blitz Shot is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Eat This: Increases Aim and Crit when closer to enemies. <br/><Bullet/> Assault Shot: A free action shot useable once per turn that is only useable against enemies within 4 tiles. <br/><Bullet/> Push Forward: Assault Shot and Blitz Shot grant a movement only action. <br/><Bullet/> Blitz Shot: A free action shot with limited uses."
+
+[PR_ChemthrowerHelper X2AbilityTemplate]
+LocFriendlyName="Chemthrower Helper"
+LocHelpText="When a Chemthrower is equipped, Card Perks grant Arson Watch, Roaring Flames, Sentinel, and Combustion."
+LocLongDescription="Arson Watch is granted by Jack Of All Trades. Roaring Flames is granted by High Card. Sentinel is granted by Joker. Combustion is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Arson Watch: Mark an area, take a reactionary chemthrower attack at an enemy that moves or attacks in that area. <br/><Bullet/> Roaring Flames: Chemthrower reactions can crit and have bonus crit. <br/><Bullet/> Sentinel: Get an additional overwatch. <br/><Bullet/> Combustion: Once per turn. your standard chemthrower attack will refund the action used."
+
+[PR_SawedOffShotgunHelper X2AbilityTemplate]
+LocFriendlyName="Sawed-Off Shotgun Helper"
+LocHelpText="When a Sawed-Off Shotgun is equipped, Card Perks grant Point Blank, Both Barrels, None Shall Pass, Pump Action, and Pumped Up Kicks."
+LocLongDescription="Point Blank is granted by Jack Of All Trades. Both Barrels is granted by Jack Of All Trades. None Shall Pass is granted by High Card. Pump Action is granted by Joker. Pumped Up Kicks is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Point Blank: Shoot with 1 Barrel. <br/><Bullet/> Both Barrels: Shoot with 2 Barrels. <br/><Bullet/> None Shall Pass: Shoot your sawed-off at an enemy that moves or attacks nearby. <br/><Bullet/> Pump Action: +2 Sawed-Off Ammo. <br/><Bullet/> Pumped Up Kicks: +4 Sawed-Off Ammo."
+
+[PR_GrenadeLauncherHelper X2AbilityTemplate]
+LocFriendlyName="Grenade Launcher Helper"
+LocHelpText="When a Grenade Launcher is equipped, Card Perks grant Improvise Flashbang, Bluescreen Bombs, Sting Grenades, and Fastball."
+LocLongDescription="Improvise Flashbang is granted by Jack Of All Trades. Bluescreen Bombs is granted by High Card. Sting Grenades is granted by Joker. Fastball is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Improvise Flashbang: Build a flashbang. Limited Uses. <br/><Bullet/> Bluescreen Bombs: Flashbangs disorient mechanical enemies. <br/><Bullet/> Sting Grenades: Flashbangs have a chance to stun. <br/><Bullet/> Fastball: Activate to cause your next grenade to not cost an action."
+
+[PR_RocketLauncherHelper X2AbilityTemplate]
+LocFriendlyName="Rocket Launcher Helper"
+LocHelpText="When a Rocket Launcher is equipped, Card Perks grant Blast Off, Concussion Rocket, Shredder Rocket, EMP Rocket, and Bunker Buster."
+LocLongDescription="Blast Off is granted by Joker. Concussion Rocket is granted by Jack Of All Trades. Shredder Rocket is granted by High Card. EMP Rocket is granted by Joker. Bunker Buster is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Blast Off: More accurate rockets. <br/><Bullet/> Concussion Rocket: a rocket that disorients with a chance to stun. <br/><Bullet/> Shredder Rocket: a rocket that shreds. <br/><Bullet/> EMP Rocket: a rocket that mecs do not like. <br/><Bullet/> Bunker Buster: a rocket that buildings do not like."
+
+[PR_SwordHelper X2AbilityTemplate]
+LocFriendlyName="Sword Helper"
+LocHelpText="When a Sword is equipped, Card Perks grant Sword Slice, Guillotine, Whirlwind, and Burial Blade."
+LocLongDescription="Sword Slice is granted by Jack Of All Trades. Guillotine is granted by High Card. Whirlwind is granted by Joker. Burial Blade is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Sword Slice: a dashing slash that deals more damage the further you travel. <br/><Bullet/> Guillotine: a longer cooldown dashing melee that refunds actions when lethal. <br/><Bullet/> Whirlwind: once per turn melee attacks grant a movement only action. <br/><Bullet/> Burial Blade: a shorter cooldown dashing melee that refunds actions when lethal."
+
+[PR_CombatKnifeHelper X2AbilityTemplate]
+LocFriendlyName="Combat Knife Helper"
+LocHelpText="When a Combat Knife is equipped, Card Perks grant Knife Fighter, Combatives, Bladestorm, Gladiator, and Reblossom."
+LocLongDescription="Knife Fighter and Combatives are granted by Jack Of All Trades. Bladestorm is granted by High Card. Gladiator is granted by Joker. Reblossom is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Knife Fighter: Stab someone. <br/><Bullet/> Combatives: Counter-Stab someone. <br/><Bullet/> Bladestorm: Stab someone who comes close to you. <br/><Bullet/> Gladiator: Your reactionary stabs can critically strike. You gain critical strike chance with melee weapons. <br/><Bullet/> Reblossom: Follow up stab on someone, counts as bladestorm."
+
+[PR_ThrowingKnifeHelper X2AbilityTemplate]
+LocFriendlyName="Throwing Knife Helper"
+LocHelpText="When a Throwing Knife is equipped, Card Perks grant additional abilities."
+LocLongDescription="Knife Juggler is granted by Jack of All Trades. Blue Screen Talisman is granted by High Card. Paper Bomb Talisman is granted by Joker. Incendiary Talisman is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Knife Juggler: +1 knife damage, get knife ammo on primary kill. <br><Bullet/> Blue Screen Talisman: A talisman that deals bonus damage to mecs. <br><Bullet/> Paper Bomb Talisman: Exploding Talisman. <br><Bullet/> Incendiary Talisman: Burny Talisman."
+
+[PR_ShieldHelper X2AbilityTemplate]
+LocFriendlyName="Shield Helper"
+LocHelpText="When a Shield is equipped, Card Perks grant additional abilities."
+LocLongDescription="Rider Guard is granted by Jack of All Trades. Road Is Where I Lead is granted by Jack of All Trades. Rider Aegis is granted by High Card. Perfected Guard is granted by Joker. Protect and Serve is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Guard: activate to gain stacks of guard. <br><Bullet/> Road Is Where I Lead: Increases mobility, grants parkour, and moving target. <br><Bullet/> Aegis: 33% reduces damage while shield wall is up, redirect damage from nearby allies. <br><Bullet/> Perfected Guard: Your first guard per turn is a free action. <br><Bullet/> Protect and Serve: Shield wall grants a non-movement action."
+
+[PR_PistolHelper X2AbilityTemplate]
+LocFriendlyName="Pistol Helper"
+LocHelpText="When a Pistol is equipped, Card Perks grant additional abilities."
+LocLongDescription="Magnum is granted by Jack of All Trades. Quickdraw is granted by Jack of All Trades. Lightning Hands is granted by High Card. Frantic Fire is granted by Joker. Liquidator is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Magnum: Negate long range penalty of pistols. <br><Bullet/> Quickdraw: Pistol shots are non-turn ending. <br><Bullet/> Lightning Hands: Free action pistol shot. <br><Bullet/> Frantic Fire: Free action pistol shot against 2 random enemies. <br><Bullet/> Liquidator: Lethal pistol shots do not cost an action."
+
+[PR_SidearmHelper X2AbilityTemplate]
+LocFriendlyName="Sidearm Helper"
+LocHelpText="When a Sidearm is equipped, Card Perks grant additional abilities."
+LocLongDescription="Penetration Rounds is granted by Jack of All Trades. Gunslinger is granted by High Card. Heart Seeker is granted by Joker. The Wild West is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Penetration Rounds: Autopistol shots have scaling penetration. <br><Bullet/> Gunslinger: Activate to take reactionary shots with your autopistol at nearby enemies that are guarantee to hit and crit. <br><Bullet/> Heart Seeker: Increases radius of gunslinger. <br><Bullet/> The Wild West: Gunslinger has no cooldown."
+
+[PR_LWGauntletHelper X2AbilityTemplate]
+LocFriendlyName="LW Gauntlet Helper"
+LocHelpText="When a LW Gauntlet is equipped, Card Perks grant additional abilities."
+LocLongDescription="Burnout is granted by Jack of All Trades. Incinerator is granted by High Card. Quickburn is granted by Joker. Firestorm is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Burnout: Gauntlet flame will provide defensive smoke. <br><Bullet/> Incinerator: Increased range of flamethrower. <br><Bullet/> Quickburn: Activate to make your next flamethrower a free action. <br><Bullet/> Firestorm: Activate to dash to an area and burn it all down."
+
+[PR_GremlinHelper X2AbilityTemplate]
+LocFriendlyName="Gremlin Helper"
+LocHelpText="When a Gremlin is equipped, Card Perks grant additional abilities."
+LocLongDescription="Intrusion Protocol is granted by Jack of All Trades. Smoke Airdrop is granted by Jack of All Trades. Flashbang Airdrop is granted by High Card. Airdrop is granted by Joker. Incendiary Airdrop is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Hack: Remote Hack<br><Bullet/> Smoke Airdrop: give an ally a smoke grenade. <br><Bullet/> Flashbang Airdrop: give an ally a flashbang. <br><Bullet/> Airdrop: give an ally a grenade. <br><Bullet/> Incendiary Airdrop: give an ally an incendiary grenade."
+
+[PR_ArcThrowerHelper X2AbilityTemplate]
+LocFriendlyName="Arc Thrower Helper"
+LocHelpText="When an Arc Thrower is equipped, Card Perks grant additional abilities."
+LocLongDescription="Arc Thrower Stun is granted by Jack of All Trades. Booster Shock is granted by Jack of All Trades. Unlimited Power is granted by High Card. Quick Zap is granted by Joker. Jump Start is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Stun: Stun an enemy with your arcthrower. <br><Bullet/> Booster Shock: grant an ally a momentum action with your arcthrower. <br><Bullet/> Unlimited Power: Arcthrower abilities are non-turn ending. <br><Bullet/> Quick Zap: Activate to make your next arcthrower ability free. <br><Bullet/> Jump Start: Booster Shock has no cooldown."
+
+[PR_HolotargeterHelper X2AbilityTemplate]
+LocFriendlyName="Holotargeter Helper"
+LocHelpText="When a Holotargeter is equipped, Card Perks grant additional abilities."
+LocLongDescription="Holotarget is granted by Jack of All Trades. Rapid Targeting is granted by Jack of All Trades. Vital Point Targeting is granted by High Card. Advanced Optics is granted by Joker. Eyeful Watch is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Holotarget: Mark a target with your holotargeter. <br><Bullet/> Rapid Targeting: Holotargeter is non-turn ending. Activate to make a target for free. <br><Bullet/> Vital Point Targeting: Allies deal more damage to holotargeted enemies. <br><Bullet/> Advanced Optics: Increased aim/crit against holotargeted enemies and negate long range penalties. <br><Bullet/> Eyeful Watch: Once per turn take a shot at an enemy you have holotargeted."
+
+[PR_SparkBitHelper X2AbilityTemplate]
+LocFriendlyName="Spark Bit Helper"
+LocHelpText="When a Spark Bit is equipped, Card Perks grant additional abilities."
+LocLongDescription="Combat Protocol is granted by Jack of All Trades. Concussion Protocol is granted by High Card. Sticky Bomb Protocol is granted by Joker. Ignition Protocol is granted by Royal Flush."
+LocPromotionPopupText="<Bullet/> Combat Protocol: Deal guaranteed damage to an enemy, bonus against mecs. <br><Bullet/> Concussion Protocol: deal guaranteed damage to an enemy with a chance to disorient or stun. <br><Bullet/> Sticky Bomb Protocol: Apply a sticky bomb to an enemy. <br><Bullet/> Ignition Protocol: Ignite an enemy."

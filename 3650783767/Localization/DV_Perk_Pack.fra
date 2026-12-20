@@ -1,0 +1,75 @@
+[X2StatusEffects_Plague]
+PlagueFriendlyName="Plagued"
+PlagueFriendlyDesc="Plagued units take <Ability:DV_PLAGUEDAMAGE> damage over time."
+PlagueEffectAcquiredString="<XGParam:StrValue0/!UnitName/> is suffering from plague."
+PlagueEffectTickedString="<XGParam:StrValue0/!UnitName/> is suffering from plague."
+PlagueEffectLostString="<XGParam:StrValue0/!UnitName/> is no longer suffering from plague."
+
+[UIEventNoticesTactical_Plague]
+PlagueTitle="Plagued"
+
+[DV_Helper_Status]
+Sleep_Label="Asleep"
+Sleep_Desc="Has no action points. Takes increased damage, but any damage will end the effect."
+
+[BitterfrostHelper]
+ChillEffectName                     = "Chilled"
+ChillEffectDesc                     = "Mobility and Dodge reduced."
+BitterChillEffectName               = "Bitter Chilled"
+BitterChillEffectDesc               = "Mobility reduced and unable to dodge. Vulnerable to freezing."
+
+[MZ_Effect_Hypothermia]
+HypothermiaEffectName               = "Hypothermia"
+HypothermiaTitle                    = "Hypothermia"
+HypothermiaEffectDesc               = "The unit is taking 1 - 4 cold damage at the start of each turn depending on the degree of chill."
+HypothermiaEffectAcquiredString     = "<XGParam:StrValue0/!UnitName/> is hypothermal."
+HypothermiaEffectTickedString       = "<XGParam:StrValue0/!UnitName/> is still hypothermal."
+HypothermiaEffectLostString         = "<XGParam:StrValue0/!UnitName/> is no longer hypothermal."
+
+[X2StatusEffects_Radiation]
+RadBurningFriendlyName              = "Radiation Burn"
+RadBurningFriendlyDesc              = "The unit is taking <Ability:M31_EffectDamageOverTime> at the start of each turn and has reduced dodge and defense."
+RadBurningEffectAcquiredString      = "<XGParam:StrValue0/!UnitName/> is burning from radiation."
+RadBurningEffectTickedString        = "<XGParam:StrValue0/!UnitName/> is still burning from radiation."
+RadBurningEffectLostString          = "<XGParam:StrValue0/!UnitName/> is no longer burning from radiation."
+
+BoilingBloodFriendlyName            = "Boiling Blood"
+BoilingBloodFriendlyDesc            = "The unit is taking <Ability:M31_EffectDamageOverTime> damage over time and has reduced aim and mobility."
+BoilingBloodEffectAcquiredString    = "<XGParam:StrValue0/!UnitName/>'s blood is boiling."
+BoilingBloodEffectTickedString      = "<XGParam:StrValue0/!UnitName/>'s blood is still boiling."
+BoilingBloodEffectLostString        = "<XGParam:StrValue0/!UnitName/>'s blood is no longer boiling."
+
+IrradiatedFriendlyName              = "Irradiated"
+IrradiatedFriendlyDesc              = "The unit's aim, mobility and hack defense are reduced."
+IrradiatedEffectAcquiredString      = "<XGParam:StrValue0/!UnitName/> is irradiated."
+IrradiatedEffectTickedString        = "<XGParam:StrValue0/!UnitName/> is still irradiated."
+IrradiatedEffectLostString          = "<XGParam:StrValue0/!UnitName/> is no longer irradiated."
+
+LostRadRegenFriendlyName            = "Radiation Regeneration"
+LostRadRegenFriendlyDesc            = "The Lost regenerate when affected by radiation."
+LostRadRegenEffectAcquiredString    = "<XGParam:StrValue0/!UnitName/> is regenerating."
+LostRadRegenEffectTickedString      = "<XGParam:StrValue0/!UnitName/> is still regenerating."
+LostRadRegenEffectLostString        = "<XGParam:StrValue0/!UnitName/> is no longer regenerating."
+
+[UIEventNoticesTactical_Radiation]
+RadBurningTitle                     = "Radiation Burn"
+RadBleedingTitle                    = "Boiling Blood"
+RadDisorientedTitle                 = "Irradiated"
+
+[X2Ability_HunterMark]
+HunterMarkEffectName="HunterMark"
+HunterMarkEffectDesc="All enemies of this unit gain +2 Crit Damage, +10 Flanking Aim, and +15 Flanking Crit Chance Aim when firing at it."
+
+[X2Ability_Siegebreaker_Mortar]
+RedHazeEffectName="Red Haze"
+RedHazeEffectDesc="Damage output decreased temporarily"
+
+[X2Ability_EdgerunnerAbilities]
+MalwareEffectName="Malware Upload"
+MalwareEffectDesc="Infect an enemy's systems, reducing defense and hack defense by <font color='#ffd700'>5</font> for the rest of combat."
+
+CalibrateHUDEffectName="Calibrate HUD"
+CalibrateHUDEffectDesc="Hone an ally's aiming calibrations, granting bonus <font color='#ffd700'>5</font> aim for the rest of combat."
+
+RedScreenFriendlyName="Redscreen Protocol"
+RedScreenDesc="Malware Upload also reduces enemy damage by <font color='#ffd700'><Ability:DV_RedScreen_DamagePenalty></font> and mobility by <font color='#ffd700'><Ability:DV_RedScreen_MobilityPenalty></font>"

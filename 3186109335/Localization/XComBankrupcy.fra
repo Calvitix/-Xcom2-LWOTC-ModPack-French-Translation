@@ -1,0 +1,11 @@
+[X2EventListener_Bunkrupcy]
+DueToNegativeIncome = "Having negative supply drop income, had the following effects:"
+LostMoneyInBankString = "Current supply balance was reduced by %SUPPLYBANKLOST."
+EmptiedTreasury = "All our supplies on board the Avenger were depleted."
+LostMoneyInCache = "The resistance took back %SUPPLYCACHELOST supplies from the supply cache they prepared."
+EmptiedCache = "The resistance cancelled the cache of supplies they had for us."
+SoldStuff = "We had to disband the follwing items: %STUFFSOLD"
+DismissedSoldiers = "The following soldiers had to be laid off: %DISMISSEDSOLDIERS"
+
+[UIAlert_BankrupcyAlert]
+BankrupcyTitle = "BANKRUPTCY!!!"

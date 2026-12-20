@@ -1,0 +1,5 @@
+[RepairArmor X2AbilityTemplate]
+LocFriendlyName="Patch Armor"
+LocLongDescription="Repair up to 2 shredded armor."
+LocHelpText="Repair up to 2 shredded armor."
+LocPromotionPopupText="<Bullet/> Patch Armor restores 2 points of shredded armor.<br/><Bullet/> Patch Armor has 2 charges per mission.<br/>"

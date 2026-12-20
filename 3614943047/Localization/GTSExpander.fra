@@ -1,0 +1,9 @@
+[UIOverrides]
+; Small-ish tweaks appended directly to existing GTS descriptions.
+UIOverride_Styr_AggroAbility = "$desc When activated, receive a -<Ability:Styr_AggroDefensePenalty/> defense penalty, but any incoming damage is reduced by <Ability:Styr_AggroDR/>%."
+UIOverride_Styr_BoltcasterExpertise = "$desc Does not trigger for non-Boltcaster primaries."
+UIOverride_Styr_EnhancedReflexes = "$desc (+<Ability:Styr_EnhancedReflexesDodgeTile/> per tile)"
+UIOverride_Styr_EnhancedRegen = "$desc Continues healing even while bleeding out, but will not reduce wound timers or revive the soldier once this occurs."
+UIOverride_Styr_LesserCoagulant = "$desc Helps reduce the effects of chip damage on recovery times."
+UIOverride_Styr_ManiacalLaughter = "$desc Requires at least 1 ammo. Triggers off of both offensive and utility grenades."
+UIOverride_Styr_ShreddingSalute = "$desc Affects each valid target within your cone, but will not apply if you miss. Requires strong positioning."

@@ -1,0 +1,135 @@
+[BMRBaseDefense X2MissionTemplate]
+DisplayName="Defend the Resistance Airbase"
+PostMissionType="AIRBASE DEFENSE"
+BriefingImage="img:///UILibrary_StrategyImages.X2StrategyMap.Alert_Retaliation"
+Briefing="The local resistance restored an old XCOM decoy base and has been using it as an air-defense stronghold. With its air-defense forces wiped out, enemy ground troops are now breaching the complex. Send reinforcements before the local defenders are overrun, repel the assault, and eliminate all remaining attackers."
+ObjectiveTextPools[0]="Survive all assault waves"
+ObjectiveTextPools[1]="Eliminate all remaining attackers"
+
+[BMRBaseDefenseNarrative X2MissionNarrativeTemplate]
+ObjectiveTextPools[0]="Survive all assault waves"
+ObjectiveTextPools[1]="Eliminate all remaining attackers"
+
+[MissionSource_BMRBaseDefense X2MissionSourceTemplate]
+MissionPinLabel="AIRBASE UNDER ATTACK"
+MissionFlavorText="Enemy ground forces have breached an old XCOM decoy base serving as a stronghold for the regional air-defense network. Support the local defenders and repel the assault."
+BattleOpName="LAST BASTION"
+MissionExpiredText="Without XCOM support, the defenders were wiped out. The region's airbase has been lost."
+
+
+[BMRBaseDefenseRanger X2CharacterTemplate]
+strCharacterName="Resistance Assault Trooper"
+
+[BMRBaseDefenseRangerM2 X2CharacterTemplate]
+strCharacterName="Resistance Assault Trooper"
+
+[BMRBaseDefenseRangerM3 X2CharacterTemplate]
+strCharacterName="Resistance Assault Trooper"
+
+[BMRBaseDefenseSpecialist X2CharacterTemplate]
+strCharacterName="Resistance Researcher"
+
+[BMRBaseDefenseSpecialistM2 X2CharacterTemplate]
+strCharacterName="Resistance Researcher"
+
+[BMRBaseDefenseSpecialistM3 X2CharacterTemplate]
+strCharacterName="Resistance Researcher"
+
+[BMRBaseDefenseGrenadier X2CharacterTemplate]
+strCharacterName="Resistance Fire Support Trooper"
+
+[BMRBaseDefenseGrenadierM2 X2CharacterTemplate]
+strCharacterName="Resistance Fire Support Trooper"
+
+[BMRBaseDefenseGrenadierM3 X2CharacterTemplate]
+strCharacterName="Resistance Fire Support Trooper"
+
+[BMRBaseDefenseSharpshooter X2CharacterTemplate]
+strCharacterName="Resistance Marksman"
+
+[BMRBaseDefenseSharpshooterM2 X2CharacterTemplate]
+strCharacterName="Resistance Marksman"
+
+[BMRBaseDefenseSharpshooterM3 X2CharacterTemplate]
+strCharacterName="Resistance Marksman"
+
+[BMRBaseDefenseAssistShot X2AbilityTemplate]
+LocFriendlyName="I'll help!"
+LocHelpText="Support a nearby XCOM soldier's attack with one primary-weapon shot."
+LocLongDescription="Support a nearby XCOM soldier's attack with one primary-weapon shot."
+LocFlyOverText="I'll help!"
+
+[BMRBaseDefenseAssistShotPassive X2AbilityTemplate]
+LocFriendlyName="Faith in XCOM"
+LocHelpText="These fighters are thrilled to see XCOM risk everything to come to their aid. When a nearby XCOM soldier lands an attack, their morale surges and they answer with supporting fire from their primary weapon."
+LocLongDescription="These resistance fighters are thrilled to see XCOM risk everything to come to their aid. Inspired by XCOM fighting at their side, they will do everything they can to support them; when a nearby XCOM soldier lands an attack, their morale surges and they answer with supporting fire from their primary weapon."
+LocFlyOverText="Faith in XCOM"
+
+[BMRBaseDefenseTakeControl X2AbilityTemplate]
+LocFriendlyName="Follow our orders!"
+LocFlyOverText="Follow our orders!"
+LocHelpText="An XCOM soldier temporarily brings one resistance defender within their own sight into XCOM's chain of command. Taking control refreshes the defender to 2 action points, once per defender per XCOM turn. Repeated control changes do not grant additional action points."
+LocLongDescription="An XCOM soldier temporarily brings one resistance defender within their own sight into XCOM's chain of command. Taking control refreshes the defender to 2 action points, once per defender per XCOM turn. Repeated control changes do not grant additional action points."
+
+[BMRBaseDefenseAutonomous X2AbilityTemplate]
+LocFriendlyName="Act autonomously!"
+LocFlyOverText="Act autonomously!"
+LocHelpText="An XCOM soldier orders a resistance defender under XCOM command and within their own sight to fight according to their own judgment."
+LocLongDescription="An XCOM soldier orders a resistance defender under XCOM command and within their own sight to fight according to their own judgment."
+
+[BMRBaseDefenseQuickdraw X2AbilityTemplate]
+LocFriendlyName="Quickdraw"
+LocFlyOverText="Quickdraw"
+
+[BMRBaseDefensePistolShot X2AbilityTemplate]
+LocFriendlyName="Pistol Shot"
+LocHelpText="Fire the sidearm. If Holo Targeting has been learned, mark the target for allied follow-up attacks."
+LocLongDescription="Fire the sidearm. If Holo Targeting has been learned, mark the target for allied follow-up attacks."
+
+[BMRBaseDefenseLightningHands X2AbilityTemplate]
+LocFriendlyName="Lightning Hands"
+LocFlyOverText="Lightning Hands"
+LocHelpText="Fire the sidearm without spending an action. If Holo Targeting has been learned, mark the target."
+LocLongDescription="Fire the sidearm without spending an action. If Holo Targeting has been learned, mark the target."
+
+[BMRBaseDefenseRestorativeMist X2AbilityTemplate]
+LocFriendlyName="Restoration"
+LocHelpText="Send the GREMLIN to heal and restore organic allies within the user's own sight. When acting autonomously, use is limited to nearby allies and reserved for multiple serious injuries or incapacitated allies. Manual control retains the normal ability range, but still requires personal sight."
+LocLongDescription="Send the GREMLIN to heal and restore organic allies within the user's own sight. When acting autonomously, use is limited to nearby allies and reserved for multiple serious injuries or incapacitated allies. Manual control retains the normal ability range, but still requires personal sight."
+
+[BMRBaseDefenseCapacitorDischarge X2AbilityTemplate]
+LocFriendlyName="Capacitor Discharge"
+LocHelpText="Discharge the GREMLIN's capacitor at a location within the user's own sight to damage and disorient visible units in an area. When acting autonomously, use requires multiple enemies and avoids friendly fire. Manual control retains the normal ability range, but still requires personal sight."
+LocLongDescription="Discharge the GREMLIN's capacitor at a location within the user's own sight to damage and disorient visible units in an area. When acting autonomously, use requires multiple enemies and avoids friendly fire. Manual control retains the normal ability range, but still requires personal sight."
+
+[BMRBaseDefenseHaywireProtocol X2AbilityTemplate]
+LocFriendlyName="Haywire Protocol"
+LocHelpText="Attempt to shut down or control a robotic enemy within the user's own sight without opening the hacking screen. When acting autonomously, this ability is used only if the success chance is sufficiently high."
+LocLongDescription="Attempt to shut down or control a robotic enemy within the user's own sight without opening the hacking screen. When acting autonomously, this ability is used only if the success chance is sufficiently high."
+
+[BMRBaseDefenseBlindingProtocol X2AbilityTemplate]
+LocFriendlyName="Blinding Protocol"
+LocHelpText="Send the GREMLIN to reduce an organic enemy's sight range to 25% for one turn. The target must be within the user's own sight. When acting autonomously, enemies threatening allied defenders take priority."
+LocLongDescription="Send the GREMLIN to reduce an organic enemy's sight range to 25% for one turn. The target must be within the user's own sight. When acting autonomously, enemies threatening allied defenders take priority."
+
+[BMRBaseDefenseDisorientationProtocol X2AbilityTemplate]
+LocFriendlyName="Disorientation Protocol"
+LocHelpText="Send the GREMLIN to disorient an organic enemy within the user's own sight. When acting autonomously, psionic enemies and enemies threatening multiple allies take priority."
+LocLongDescription="Send the GREMLIN to disorient an organic enemy within the user's own sight. When acting autonomously, psionic enemies and enemies threatening multiple allies take priority."
+
+[BMRBaseDefenseDeadeye X2AbilityTemplate]
+LocFriendlyName="Deadeye"
+LocFlyOverText="Deadeye"
+
+[BMRBaseDefenseFanFire X2AbilityTemplate]
+LocFriendlyName="Fan Fire"
+LocFlyOverText="Fan Fire"
+
+[BMRBaseDefenseFaceoff X2AbilityTemplate]
+LocFriendlyName="Faceoff"
+LocFlyOverText="Faceoff"
+
+[BMRBaseDefenseInTheZone X2AbilityTemplate]
+LocFriendlyName="Serial"
+LocFlyOverText="Serial"
+

@@ -1,0 +1,12 @@
+[ViperPrimaryPistolShot X2AbilityTemplate]
+LocFriendlyName="Fire Primary Pistol"
+LocLongDescription="Fire your primary pistol at an enemy."
+LocHelpText="Fire your primary pistol at an enemy."
+
+[ViperPrimaryPistolOverwatch X2AbilityTemplate]
+LocFriendlyName="Primary Pistol Overwatch"
+LocLongDescription="Fire your primary pistol at the first visible enemy that moves in range."
+LocHelpText="Reserve a reaction shot with your primary pistol."
+
+[ViperPrimaryPistolOverwatchShot X2AbilityTemplate]
+LocFriendlyName="Primary Pistol Overwatch Shot"

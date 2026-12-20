@@ -1,0 +1,43 @@
+[IRI_RPG_CV X2DisposableLauncherTemplate]
+FriendlyName="Lance-roquettes"
+FriendlyNamePlural="Lances-roquettes"
+ThrownAbilityName="Tirer au lance-roquettes"
+ThrownAbilityHelpText="Tire une roquette. Le tir peut dévier de sa trajectoire."
+BriefSummary="Nous avons réussi à récupérer un important stock de ces lance-roquettes à usage unique dans l'un des dépôts de munitions ayant subsisté depuis le projet XCOM initial. Ils sont particulièrement efficaces contre les cibles blindées et les groupes d'ennemis, mais peuvent être difficiles à manier."
+TacticalText="Nous avons réussi à récupérer un important stock de ces lance-roquettes à usage unique dans l'un des dépôts de munitions ayant subsisté depuis le projet XCOM initial. Ils sont particulièrement efficaces contre les cibles blindées et les groupes d'ennemis, mais peuvent être difficiles à manier. <br/><Bullet/> Contrairement aux grenades, les roquettes peuvent dévier de leur trajectoire et manquer leur cible. Le risque de déviation augmente si le soldat ne dispose plus que d'une seule action ou s'il tire à longue distance. \n<Bullet/> Plus lourd que la plupart des autres objets utilitaires."
+
+[IRI_RPG_MG X2DisposableLauncherTemplate]
+FriendlyName="CRAG"
+FriendlyNamePlural="CRAG"
+ThrownAbilityName="Tirer au CRAG"
+ThrownAbilityHelpText="Tire le CRAG. Le tir peut dévier de sa trajectoire."
+BriefSummary="Le CRAG utilise des bobines magnétiques suralimentées pour accélérer rapidement une grenade extraterrestre modifiée et la propulser à des vitesses supersoniques. Malheureusement, en l'absence d'une unité de compensation et de refroidissement lourde et encombrante, le revêtement des bobines grille systématiquement lors du tir, rendant ce lanceur inutilisable une seconde fois."
+TacticalText="Le CRAG utilise des bobines magnétiques suralimentées pour accélérer rapidement une grenade extraterrestre modifiée et la propulser à des vitesses supersoniques. Malheureusement, en l'absence d'une unité de compensation et de refroidissement lourde et encombrante, le revêtement des bobines grille systématiquement lors du tir, rendant ce lanceur inutilisable une seconde fois. <br/><Bullet/> Contrairement aux grenades, les roquettes peuvent dévier de leur trajectoire et manquer leur cible. Le risque de déviation augmente si le soldat ne dispose plus que d'une seule action ou s'il tire à longue distance. \n<Bullet/> Plus lourd que la plupart des autres objets utilitaires."
+
+[IRI_RPG_BM X2DisposableLauncherTemplate]
+FriendlyName="BFG"
+FriendlyNamePlural="BFG"
+ThrownAbilityName="Tirer au BFG"
+ThrownAbilityHelpText="Tire le BFG. Le tir peut dévier de sa trajectoire."
+BriefSummary="La grenade à fusion binaire utilise une charge explosive conventionnelle pour faire imploser un noyau d'Élerium, lui conférant un important potentiel explosif. Le BFG utilise de l'air atmosphérique comprimé pour refroidir le noyau à très basse température et retarder la réaction en chaîne. Le noyau est ensuite immédiatement propulsé au moyen de champs gravitationnels sans contact."
+TacticalText="La grenade à fusion binaire utilise une charge explosive conventionnelle pour faire imploser un noyau d'Élerium, lui conférant un important potentiel explosif. Le BFG utilise de l'air atmosphérique comprimé pour refroidir le noyau à très basse température et retarder la réaction en chaîne. Le noyau est ensuite immédiatement propulsé au moyen de champs gravitationnels sans contact. <br/><Bullet/> Contrairement aux grenades, les roquettes peuvent dévier de leur trajectoire et manquer leur cible. Le risque de déviation augmente si le soldat ne dispose plus que d'une seule action ou s'il tire à longue distance. \n<Bullet/> Plus lourd que la plupart des autres objets utilitaires."
+
+[IRI_RPG_CV_Utility X2UtilityDisposableLauncherTemplate]
+FriendlyName="Lance-roquettes"
+FriendlyNamePlural="Lances-roquettes"
+BriefSummary="Nous avons réussi à récupérer un important stock de ces lance-roquettes à usage unique dans l'un des dépôts de munitions ayant subsisté depuis le projet XCOM initial. Ils sont particulièrement efficaces contre les cibles blindées et les groupes d'ennemis, mais peuvent être difficiles à manier."
+TacticalText="Nous avons réussi à récupérer un important stock de ces lance-roquettes à usage unique dans l'un des dépôts de munitions ayant subsisté depuis le projet XCOM initial. Ils sont particulièrement efficaces contre les cibles blindées et les groupes d'ennemis, mais peuvent être difficiles à manier. <br/><Bullet/> Contrairement aux grenades, les roquettes peuvent dévier de leur trajectoire et manquer leur cible. Le risque de déviation augmente si le soldat ne dispose plus que d'une seule action ou s'il tire à longue distance. \n<Bullet/> Plus lourd que la plupart des autres objets utilitaires."
+
+
+[IRI_RPG_MG_Utility X2UtilityDisposableLauncherTemplate]
+FriendlyName="CRAG"
+FriendlyNamePlural="CRAG"
+BriefSummary="Le CRAG utilise des bobines magnétiques suralimentées pour accélérer rapidement une grenade extraterrestre modifiée et la propulser à des vitesses supersoniques. Malheureusement, en l'absence d'une unité de compensation et de refroidissement lourde et encombrante, le revêtement des bobines grille systématiquement lors du tir, rendant ce lanceur inutilisable une seconde fois."
+TacticalText="Le CRAG utilise des bobines magnétiques suralimentées pour accélérer rapidement une grenade extraterrestre modifiée et la propulser à des vitesses supersoniques. Malheureusement, en l'absence d'une unité de compensation et de refroidissement lourde et encombrante, le revêtement des bobines grille systématiquement lors du tir, rendant ce lanceur inutilisable une seconde fois. <br/><Bullet/> Contrairement aux grenades, les roquettes peuvent dévier de leur trajectoire et manquer leur cible. Le risque de déviation augmente si le soldat ne dispose plus que d'une seule action ou s'il tire à longue distance. \n<Bullet/> Plus lourd que la plupart des autres objets utilitaires."
+
+
+[IRI_RPG_BM_Utility X2UtilityDisposableLauncherTemplate]
+FriendlyName="BFG"
+FriendlyNamePlural="BFG"
+BriefSummary="La grenade à fusion binaire utilise une charge explosive conventionnelle pour faire imploser un noyau d'Élerium, lui conférant un important potentiel explosif. Le BFG utilise de l'air atmosphérique comprimé pour refroidir le noyau à très basse température et retarder la réaction en chaîne. Le noyau est ensuite immédiatement propulsé au moyen de champs gravitationnels sans contact."
+TacticalText="La grenade à fusion binaire utilise une charge explosive conventionnelle pour faire imploser un noyau d'Élerium, lui conférant un important potentiel explosif. Le BFG utilise de l'air atmosphérique comprimé pour refroidir le noyau à très basse température et retarder la réaction en chaîne. Le noyau est ensuite immédiatement propulsé au moyen de champs gravitationnels sans contact. <br/><Bullet/> Contrairement aux grenades, les roquettes peuvent dévier de leur trajectoire et manquer leur cible. Le risque de déviation augmente si le soldat ne dispose plus que d'une seule action ou s'il tire à longue distance. \n<Bullet/> Plus lourd que la plupart des autres objets utilitaires."

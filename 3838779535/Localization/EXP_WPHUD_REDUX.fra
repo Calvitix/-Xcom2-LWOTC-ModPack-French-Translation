@@ -1,0 +1,5 @@
+[EXP_WPHUD_Root]
+m_strSlotCategory="Weapon Slot"
+m_strAmmoLabel="Ammo"
+m_strAmmoNone="Not loaded"
+m_strAmmoApplied="loaded"

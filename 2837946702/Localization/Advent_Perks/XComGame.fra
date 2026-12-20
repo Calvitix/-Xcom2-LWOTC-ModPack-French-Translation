@@ -1,0 +1,347 @@
+[PRPA_AirStrike X2AbilityTemplate]
+LocFriendlyName="Bombardement"
+LocHelpText="Déclenchez un bombardement qui dévaste la zone ciblée."
+LocLongDescription="Déclenchez un bombardement infligeant d'importants dégâts explosifs et détruisant les éléments de couverture de l'environnement. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Déclenchez un bombardement dans la zone ciblée.<br><Bullet/> Inflige d'importants dégâts explosifs et détruit les éléments de couverture de l'environnement.<br><Bullet/> Dégâts : <font color='#53B45E'>8</font> - <font color='#53B45E'>12</font><br><Bullet/> Déchiquetage : <font color='#53B45E'>3</font><br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_BioAirStrike X2AbilityTemplate]
+LocFriendlyName="Bombardement neurotoxique"
+LocHelpText="Déclenchez un bombardement neurotoxique qui empoisonne et désoriente les ennemis."
+LocLongDescription="Déclenchez un bombardement neurotoxique infligeant des dégâts explosifs et libérant une charge toxique qui empoisonne et désoriente les ennemis pris dans l'explosion. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Déclenchez un bombardement neurotoxique dans la zone ciblée.<br><Bullet/> Inflige des dégâts explosifs et libère une charge toxique.<br><Bullet/> Dégâts : <font color='#53B45E'>8</font>-<font color='#53B45E'>12</font><br><Bullet/> Déchiquetage : <font color='#53B45E'>3</font><br><Bullet/> Applique Empoisonnement et Désorientation.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_FrostAirStrike X2AbilityTemplate]
+LocFriendlyName="Bombardement de givre mordant"
+LocHelpText="Déclenchez un bombardement de givre mordant qui glace les ennemis dans la zone ciblée."
+LocLongDescription="Déclenchez un bombardement de givre mordant infligeant des dégâts explosifs et appliquant deux fois l'effet de refroidissement aux ennemis pris dans l'explosion. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Déclenchez un bombardement de givre mordant dans la zone ciblée.<br><Bullet/> Inflige des dégâts explosifs et applique deux fois l'effet de refroidissement aux ennemis pris dans l'explosion.<br><Bullet/> Dégâts : <font color='#53B45E'>8</font>-<font color='#53B45E'>12</font><br><Bullet/> Déchiquetage : <font color='#53B45E'>5</font><br><Bullet/> Applique deux fois l'effet de refroidissement.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_EnergyShieldMk1 X2AbilityTemplate]
+LocFriendlyName="Bouclier énergétique"
+LocHelpText="Accorde une protection ablative à vous-même et aux alliés proches."
+LocLongDescription="Accorde <font color='#53B45E'>3</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>3</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_EnergyShieldMk2 X2AbilityTemplate]
+LocFriendlyName="Bouclier énergétique avancé"
+LocHelpText="Accorde une protection ablative améliorée à vous-même et aux alliés proches."
+LocLongDescription="Accorde <font color='#53B45E'>4</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>4</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_EnergyShieldMk3 X2AbilityTemplate]
+LocFriendlyName="Bouclier énergétique supérieur"
+LocHelpText="Accorde une protection ablative supérieure à vous-même et aux alliés proches."
+LocLongDescription="Accorde <font color='#53B45E'>5</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>5</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_SteadfastProtector X2AbilityTemplate]
+LocFriendlyName="Protecteur inébranlable"
+LocHelpText="Débloque la capacité Provocation. Les capacités Provocation et Bouclier énergétique accordent une action ne nécessitant pas de déplacement."
+LocLongDescription="Débloque la capacité Provocation. Les capacités Provocation et Bouclier énergétique accordent une action ne nécessitant pas de déplacement."
+LocPromotionPopupText="<Bullet/> Débloque la capacité Provocation.<br><Bullet/> Les capacités Provocation et Bouclier énergétique accordent une action ne nécessitant pas de déplacement."
+
+[PRPA_DivineJudgement X2AbilityTemplate]
+LocFriendlyName="Jugement divin"
+LocHelpText="Attraction psi, Courroux et Jugement remboursent le point d'action utilisé, une fois par tour."
+LocLongDescription="Attraction psi, Courroux et Jugement remboursent le point d'action utilisé, une fois par tour. Ces trois capacités partagent le même temps de recharge."
+LocPromotionPopupText="<Bullet/> Attraction psi, Courroux et Jugement remboursent le point d'action utilisé, une fois par tour.<br><Bullet/> Ces trois capacités partagent le même temps de recharge."
+
+[PRPA_Soulfrost X2AbilityTemplate]
+LocFriendlyName="Givre de l'âme"
+LocHelpText="Inflige des dégâts psioniques garantis et applique l'effet de refroidissement à la cible."
+LocLongDescription="Inflige des dégâts psioniques garantis et applique l'effet de refroidissement à la cible. Inflige des dégâts supplémentaires aux ennemis refroidis, en fonction du niveau de refroidissement. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Inflige des dégâts psioniques garantis et applique l'effet de refroidissement à la cible.<br><Bullet/> Inflige des dégâts supplémentaires aux ennemis refroidis, en fonction du niveau de refroidissement.<br><Bullet/> Niveau 1 : <font color='#53B45E'>3</font>-<font color='#53B45E'>5</font> dégâts<br><Bullet/> Niveau 2 : <font color='#53B45E'>5</font>-<font color='#53B45E'>7</font> dégâts<br><Bullet/> Niveau 3 : <font color='#53B45E'>8</font>-<font color='#53B45E'>10</font> dégâts<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_RaptorSoulStrike X2AbilityTemplate]
+LocFriendlyName="Frappe de l'âme du rapace"
+LocHelpText="Canalise de l'énergie psionique pour frapper une cible, lui infliger des dégâts, la repousser et la désorienter."
+LocLongDescription="Canalise de l'énergie psionique pour frapper une cible, lui infliger des dégâts, la repousser et la désorienter. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Canalise de l'énergie psionique pour frapper une cible, lui infliger des dégâts, la repousser et la désorienter.<br><Bullet/> Niveau 1 : <font color='#53B45E'>4</font>-<font color='#53B45E'>6</font> dégâts<br><Bullet/> Niveau 2 : <font color='#53B45E'>6</font>-<font color='#53B45E'>8</font> dégâts<br><Bullet/> Niveau 3 : <font color='#53B45E'>9</font>-<font color='#53B45E'>11</font> dégâts<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_MindControl X2AbilityTemplate]
+LocFriendlyName="Contrôle mental"
+LocHelpText="Tentez de prendre le contrôle mental d'un ennemi. Les chances de réussite dépendent de la Volonté de l'ennemi."
+LocLongDescription="Tentez de prendre le contrôle mental d'un ennemi. Les chances de réussite dépendent de la Volonté de l'ennemi. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Tentez de prendre le contrôle mental d'un ennemi.<br><Bullet/> Les chances de réussite dépendent de la Volonté de l'ennemi.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_FrostMania X2AbilityTemplate]
+LocFriendlyName="Folie glaciale"
+LocHelpText="Inflige des dégâts psioniques garantis et applique l'effet de refroidissement aux ennemis qui se déplacent ou attaquent à moins de 2 cases de vous."
+LocLongDescription="Inflige des dégâts psioniques garantis et applique l'effet de refroidissement aux ennemis qui se déplacent ou attaquent à moins de 2 cases de vous. Inflige des dégâts supplémentaires aux ennemis refroidis, en fonction du niveau de refroidissement."
+LocPromotionPopupText="<Bullet/> Inflige des dégâts psioniques garantis et applique l'effet de refroidissement aux ennemis qui se déplacent ou attaquent à moins de 2 cases de vous.<br><Bullet/> Inflige des dégâts supplémentaires aux ennemis refroidis, en fonction du niveau de refroidissement.<br><Bullet/> Niveau 1 : <font color='#53B45E'>3</font>-<font color='#53B45E'>5</font> dégâts<br><Bullet/> Niveau 2 : <font color='#53B45E'>5</font>-<font color='#53B45E'>7</font> dégâts<br><Bullet/> Niveau 3 : <font color='#53B45E'>8</font>-<font color='#53B45E'>10</font> dégâts"
+
+[PRPA_Terrorize X2AbilityTemplate]
+LocFriendlyName="Terrifier"
+LocHelpText="Pénétrez dans l'esprit d'un ennemi et tentez de provoquer la panique."
+LocLongDescription="Pénétrez dans l'esprit d'un ennemi et tentez de lui infliger des visions terrifiantes. En cas de réussite, la cible paniquera. Les chances de réussite dépendent de la Volonté de l'ennemi. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Pénétrez dans l'esprit d'un ennemi et tentez de lui infliger des visions terrifiantes. En cas de réussite, la cible paniquera.<br><Bullet/> Les chances de réussite dépendent de la Volonté de l'ennemi.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_NightmareDevour X2AbilityTemplate]
+LocFriendlyName="Dévoration du cauchemar"
+LocHelpText="Dévore l'esprit d'un ennemi en proie à la panique et lui inflige des dégâts psioniques."
+LocLongDescription="Dévore l'esprit d'un ennemi en proie à la panique et lui inflige des dégâts psioniques. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Dévore l'esprit d'un ennemi en proie à la panique et lui inflige des dégâts psioniques.<br><Bullet/> Niveau 1 : <font color='#53B45E'>9</font>-<font color='#53B45E'>11</font> dégâts<br><Bullet/> Niveau 2 : <font color='#53B45E'>13</font>-<font color='#53B45E'>15</font> dégâts<br><Bullet/> Niveau 3 : <font color='#53B45E'>19</font>-<font color='#53B45E'>21</font> dégâts<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_SpreadingNightmare X2AbilityTemplate]
+LocFriendlyName="Cauchemar contagieux"
+LocHelpText="Dévore l'esprit d'un ennemi en proie à la panique, lui inflige des dégâts psioniques et propage la panique aux ennemis proches."
+LocLongDescription="Dévore l'esprit d'un ennemi en proie à la panique, lui inflige des dégâts psioniques et propage la panique aux ennemis proches. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Dévore l'esprit d'un ennemi en proie à la panique, lui inflige des dégâts psioniques et propage la panique aux ennemis proches.<br><Bullet/> Niveau 1 : <font color='#53B45E'>4</font>-<font color='#53B45E'>6</font> dégâts<br><Bullet/> Niveau 2 : <font color='#53B45E'>6</font>-<font color='#53B45E'>8</font> dégâts<br><Bullet/> Niveau 3 : <font color='#53B45E'>9</font>-<font color='#53B45E'>11</font> dégâts<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_PurifierImmunities X2AbilityTemplate]
+LocFriendlyName="Immunités du Purificateur"
+LocHelpText="Confère une immunité au feu, aux brûlures et au poison."
+LocLongDescription="Confère une immunité au feu, aux brûlures et au poison."
+LocPromotionPopupText="<Bullet/> Confère une immunité au feu, aux brûlures et au poison."
+
+[PRPA_FrostLegionImmunities X2AbilityTemplate]
+LocFriendlyName="Immunités de la Légion du givre"
+LocHelpText="Confère une immunité au gel, au refroidissement, au froid mordant et au gel complet."
+LocLongDescription="Confère une immunité au gel, au refroidissement, au froid mordant et au gel complet."
+LocPromotionPopupText="<Bullet/> Confère une immunité au gel, au refroidissement, au froid mordant et au gel complet."
+
+[PRPA_AdventPurifierFlamethrower X2AbilityTemplate]
+LocFriendlyName="Lance-flammes du Purificateur ADVENT"
+LocHelpText="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
+LocLongDescription="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
+LocPromotionPopupText="<Bullet/> Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
+
+[PRPA_AdvancedPurifierFlamethrower X2AbilityTemplate]
+LocFriendlyName="Lance-flammes avancé du Purificateur"
+LocHelpText="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>9</font> cases et d'une largeur de <font color='#53B45E'>6</font> cases. Ignore l'immunité au feu et déchiquette l'armure."
+LocLongDescription="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>9</font> cases et d'une largeur de <font color='#53B45E'>6</font> cases. Ignore l'immunité au feu et déchiquette l'armure."
+LocPromotionPopupText="<Bullet/> Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>9</font> cases et d'une largeur de <font color='#53B45E'>6</font> cases. Ignore l'immunité au feu et déchiquette l'armure."
+
+[PRPA_SuperiorPurifierFlamethrower X2AbilityTemplate]
+LocFriendlyName="Lance-flammes supérieur du Purificateur"
+LocHelpText="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>10</font> cases et d'une largeur de <font color='#53B45E'>7</font> cases. Ignore l'immunité au feu et déchiquette l'armure. Ne met pas fin au tour."
+LocLongDescription="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>10</font> cases et d'une largeur de <font color='#53B45E'>7</font> cases. Ignore l'immunité au feu et déchiquette l'armure. Ne met pas fin au tour."
+LocPromotionPopupText="<Bullet/> Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>10</font> cases et d'une largeur de <font color='#53B45E'>7</font> cases. Ignore l'immunité au feu et déchiquette l'armure. Ne met pas fin au tour."
+
+[PRPR_AdventPurifierIcethrower X2AbilityTemplate]
+LocFriendlyName="Cryolanceur du Purificateur ADVENT"
+LocHelpText="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
+LocLongDescription="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
+LocPromotionPopupText="<Bullet/> Attaque conique cryogénique, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
+
+[PRPR_AdvancedPurifierIcethrower X2AbilityTemplate]
+LocFriendlyName="Cryolanceur avancé du Purificateur"
+LocHelpText="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>9</font> cases et d'une largeur de <font color='#53B45E'>6</font> cases."
+LocLongDescription="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>9</font> cases et d'une largeur de <font color='#53B45E'>6</font> cases."
+LocPromotionPopupText="<Bullet/> Attaque conique cryogénique, d'une portée de <font color='#53B45E'>9</font> cases et d'une largeur de <font color='#53B45E'>6</font> cases."
+
+[PRPR_SuperiorPurifierIcethrower X2AbilityTemplate]
+LocFriendlyName="Cryolanceur supérieur du Purificateur"
+LocHelpText="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>10</font> cases et d'une largeur de <font color='#53B45E'>7</font> cases. Ne met pas fin au tour."
+LocLongDescription="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>10</font> cases et d'une largeur de <font color='#53B45E'>7</font> cases. Ne met pas fin au tour."
+LocPromotionPopupText="<Bullet/> Attaque conique cryogénique, d'une portée de <font color='#53B45E'>10</font> cases et d'une largeur de <font color='#53B45E'>7</font> cases. Ne met pas fin au tour."
+
+[PRPA_BurningRetreat X2AbilityTemplate]
+LocFriendlyName="Retraite enflammée"
+LocHelpText="Accorde une action réservée au déplacement après l'utilisation d'une attaque principale au lance-flammes. Une fois par tour."
+LocLongDescription="Accorde une action réservée au déplacement après l'utilisation d'une attaque principale au lance-flammes. Une fois par tour."
+LocPromotionPopupText="<Bullet/> Accorde une action réservée au déplacement après l'utilisation d'une attaque principale au lance-flammes.<br><Bullet/> Une fois par tour."
+
+[PRPA_VictoriousAssault X2AbilityTemplate]
+LocFriendlyName="Assaut victorieux"
+LocHelpText="Étourdissement d'assaut accorde également une action ne nécessitant pas de déplacement."
+LocLongDescription="Étourdissement d'assaut accorde également une action ne nécessitant pas de déplacement."
+LocPromotionPopupText="<Bullet/> Étourdissement d'assaut accorde également une action ne nécessitant pas de déplacement."
+
+[PRPA_BioRocket X2AbilityTemplate]
+LocFriendlyName="Bioroquette"
+LocHelpText="Bioroquette"
+LocLongDescription="Bioroquette"
+LocPromotionPopupText="<Bullet/> Bioroquette"
+
+[PRPA_AcidSpray X2AbilityTemplate]
+LocFriendlyName="Pulvérisation acide"
+LocHelpText="Pulvérisation acide"
+LocLongDescription="Pulvérisation acide"
+LocPromotionPopupText="<Bullet/> Pulvérisation acide"
+
+[PRPA_VoidBurial X2AbilityTemplate]
+LocFriendlyName="Ensevelissement du néant"
+LocHelpText="Les éliminations au pistolet génèrent de la concentration."
+LocLongDescription="Les éliminations au pistolet génèrent de la concentration."
+LocPromotionPopupText="<Bullet/> Les éliminations au pistolet génèrent de la concentration."
+
+[PRPA_Unleash X2AbilityTemplate]
+LocFriendlyName="Déchaînement"
+LocHelpText="Attaque au pistolet tirant <font color='#53B45E'>3</font> projectiles sur une seule cible. Coûte <font color='#53B45E'>1</font> point de concentration."
+LocLongDescription="Attaque au pistolet tirant <font color='#53B45E'>3</font> projectiles sur une seule cible. Coûte <font color='#53B45E'>1</font> point de concentration."
+LocPromotionPopupText="<Bullet/> Attaque au pistolet tirant <font color='#53B45E'>3</font> projectiles sur une seule cible.<br><Bullet/> Coûte <font color='#53B45E'>1</font> point de concentration."
+
+[PRPA_WraithsWrath X2AbilityTemplate]
+LocFriendlyName="Courroux du spectre"
+LocHelpText="Attaque au pistolet touchant tous les ennemis visibles dans votre ligne de mire. Coûte <font color='#53B45E'>1</font> point de concentration."
+LocLongDescription="Attaque au pistolet touchant tous les ennemis visibles dans votre ligne de mire. Coûte <font color='#53B45E'>1</font> point de concentration."
+LocPromotionPopupText="<Bullet/> Attaque au pistolet touchant tous les ennemis visibles dans votre ligne de mire.<br><Bullet/> Coûte <font color='#53B45E'>1</font> point de concentration."
+
+[PRPA_SmartScanMk1 X2AbilityTemplate]
+LocFriendlyName="Scan intelligent"
+LocHelpText="Accorde <font color='#53B45E'>1</font> point de mobilité, <font color='#53B45E'>3</font> de rayon de vision, <font color='#53B45E'>10</font> de visée sur les flancs et <font color='#53B45E'>5</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour."
+LocLongDescription="Accorde <font color='#53B45E'>1</font> point de mobilité, <font color='#53B45E'>3</font> de rayon de vision, <font color='#53B45E'>10</font> de visée sur les flancs et <font color='#53B45E'>5</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>1</font> point de mobilité, <font color='#53B45E'>3</font> de rayon de vision, <font color='#53B45E'>10</font> de visée sur les flancs et <font color='#53B45E'>5</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_SmartScanMk2 X2AbilityTemplate]
+LocFriendlyName="Scan intelligent avancé"
+LocHelpText="Accorde <font color='#53B45E'>2</font> points de mobilité, <font color='#53B45E'>5</font> de rayon de vision, <font color='#53B45E'>15</font> de visée sur les flancs et <font color='#53B45E'>10</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour."
+LocLongDescription="Accorde <font color='#53B45E'>2</font> points de mobilité, <font color='#53B45E'>5</font> de rayon de vision, <font color='#53B45E'>15</font> de visée sur les flancs et <font color='#53B45E'>10</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>2</font> points de mobilité, <font color='#53B45E'>5</font> de rayon de vision, <font color='#53B45E'>15</font> de visée sur les flancs et <font color='#53B45E'>10</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_SmartScanMk3 X2AbilityTemplate]
+LocFriendlyName="Scan intelligent supérieur"
+LocHelpText="Accorde <font color='#53B45E'>3</font> points de mobilité, <font color='#53B45E'>7</font> de rayon de vision, <font color='#53B45E'>20</font> de visée sur les flancs et <font color='#53B45E'>15</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour."
+LocLongDescription="Accorde <font color='#53B45E'>3</font> points de mobilité, <font color='#53B45E'>7</font> de rayon de vision, <font color='#53B45E'>20</font> de visée sur les flancs et <font color='#53B45E'>15</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>3</font> points de mobilité, <font color='#53B45E'>7</font> de rayon de vision, <font color='#53B45E'>20</font> de visée sur les flancs et <font color='#53B45E'>15</font> de chances de coup critique sur les flancs pendant <font color='#53B45E'>1</font> tour.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_StreetSmarts X2AbilityTemplate]
+LocFriendlyName="Connaissance du terrain"
+LocHelpText="Accorde une action réservée au déplacement après l'utilisation du Scan intelligent du Pathfinder."
+LocLongDescription="Accorde une action réservée au déplacement après l'utilisation du Scan intelligent du Pathfinder."
+LocPromotionPopupText="<Bullet/> Accorde une action réservée au déplacement après l'utilisation du Scan intelligent du Pathfinder."
+
+[PRPA_FrostBlaster X2AbilityTemplate]
+LocFriendlyName="Canon de givre"
+LocHelpText="Inflige des dégâts aux ennemis dans un cône devant vous et applique l'effet de refroidissement."
+LocLongDescription="Inflige des dégâts aux ennemis dans un cône devant vous et applique l'effet de refroidissement. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Inflige des dégâts aux ennemis dans un cône devant vous et applique l'effet de refroidissement.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_FrostSweeper X2AbilityTemplate]
+LocFriendlyName="Balayage glacial"
+LocHelpText="Inflige des dégâts aux ennemis dans un large cône devant vous et applique l'effet de refroidissement."
+LocLongDescription="Inflige des dégâts aux ennemis dans un large cône devant vous et applique l'effet de refroidissement. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Inflige des dégâts aux ennemis dans un large cône devant vous et applique l'effet de refroidissement.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_SlipperyGetAway X2AbilityTemplate]
+LocFriendlyName="Retraite glissante"
+LocHelpText="Canon de givre et Balayage glacial accordent chacun une action réservée au déplacement après leur utilisation."
+LocLongDescription="Canon de givre et Balayage glacial accordent chacun une action réservée au déplacement après leur utilisation."
+LocPromotionPopupText="<Bullet/> Canon de givre et Balayage glacial accordent chacun une action réservée au déplacement après leur utilisation."
+
+[PRPA_FrostBreach X2AbilityTemplate]
+LocFriendlyName="Brèche glaciale"
+LocHelpText="Détruit les éléments de couverture dans une zone, inflige des dégâts garantis et applique l'effet de refroidissement."
+LocLongDescription="Détruit les éléments de couverture dans une zone, inflige des dégâts garantis et applique l'effet de refroidissement. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Détruit les éléments de couverture dans une zone, inflige des dégâts garantis et applique l'effet de refroidissement.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_GlacialAdvance X2AbilityTemplate]
+LocFriendlyName="Avancée glaciaire"
+LocHelpText="Les capacités Frappe glaciale et Hache de lancer accordent une action réservée au déplacement."
+LocLongDescription="Les capacités Frappe glaciale et Hache de lancer accordent une action réservée au déplacement."
+LocPromotionPopupText="<Bullet/> Les capacités Frappe glaciale et Hache de lancer accordent une action réservée au déplacement."
+
+[PRPA_RushingIce X2AbilityTemplate]
+LocFriendlyName="Glace déferlante"
+LocHelpText="Accorde une action réservée au déplacement après une attaque principale au cryolanceur. Une fois par tour."
+LocLongDescription="Accorde une action réservée au déplacement après une attaque principale au cryolanceur. Une fois par tour."
+LocPromotionPopupText="<Bullet/> Accorde une action réservée au déplacement après une attaque principale au cryolanceur.<br><Bullet/> Une fois par tour."
+
+[PRPA_ColdSnap X2AbilityTemplate]
+LocFriendlyName="Vague de froid"
+LocHelpText="La première utilisation du cryolanceur du Purificateur à chaque tour ne consomme aucune action."
+LocLongDescription="La première utilisation du cryolanceur du Purificateur à chaque tour ne consomme aucune action."
+LocPromotionPopupText="<Bullet/> La première utilisation du cryolanceur du Purificateur à chaque tour ne consomme aucune action."
+
+[PRPA_TisButAScratch X2AbilityTemplate]
+LocFriendlyName="Ce n'est qu'une égratignure"
+LocHelpText="Réduit le temps de guérison des blessures de <font color='#53B45E'>2</font> HP."
+LocLongDescription="Réduit le temps de guérison des blessures de <font color='#53B45E'>2</font> HP."
+LocPromotionPopupText="<Bullet/> Réduit le temps de guérison des blessures de <font color='#53B45E'>2</font> HP."
+
+[PRPA_GetDown X2AbilityTemplate]
+LocFriendlyName="À couvert !"
+LocHelpText="Ordonnez à un allié de se mettre à couvert. Ne met pas fin au tour."
+LocLongDescription="Ordonnez à un allié de se mettre à couvert. Ne met pas fin au tour. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Ordonnez à un allié de se mettre à couvert.<br><Bullet/> Ne met pas fin au tour.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_FrostShield X2AbilityTemplate]
+LocFriendlyName="Égide de givre"
+LocHelpText="Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection ablative selon le niveau d'armure de l'utilisateur."
+LocLongDescription="Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection ablative selon le niveau d'armure de l'utilisateur."
+LocPromotionPopupText="<Bullet/> Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection ablative selon le niveau d'armure de l'utilisateur.<br><Bullet/> Utilise le niveau d'armure du soldat possédant cette aptitude."
+
+[PRPA_DefensiveManeuvers X2AbilityTemplate]
+LocFriendlyName="Formation défensive"
+LocHelpText="Accorde <font color='#53B45E'>10</font> points de Défense et <font color='#53B45E'>10</font> points d'Esquive aux alliés proches dans un rayon de <font color='#53B45E'>7</font> cases."
+LocLongDescription="Accorde <font color='#53B45E'>10</font> points de Défense et <font color='#53B45E'>10</font> points d'Esquive aux alliés proches dans un rayon de <font color='#53B45E'>7</font> cases."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>10</font> points de Défense et <font color='#53B45E'>10</font> points d'Esquive aux alliés proches dans un rayon de <font color='#53B45E'>7</font> cases."
+
+[PRPA_RaptorAura X2AbilityTemplate]
+LocFriendlyName="Instincts du rapace"
+LocHelpText="Accorde <font color='#53B45E'>10</font> points de Visée et <font color='#53B45E'>10</font> points de chances de coup critique aux alliés proches dans un rayon de <font color='#53B45E'>4</font> cases."
+LocLongDescription="Accorde <font color='#53B45E'>10</font> points de Visée et <font color='#53B45E'>10</font> points de chances de coup critique aux alliés proches dans un rayon de <font color='#53B45E'>4</font> cases."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>10</font> points de Visée et <font color='#53B45E'>10</font> points de chances de coup critique aux alliés proches dans un rayon de <font color='#53B45E'>4</font> cases."
+
+[PRPA_KeepYourHeadDown X2AbilityTemplate]
+LocFriendlyName="Baissez la tête"
+LocHelpText="Ordonnez à un allié d'éviter la première attaque reçue. Dure <font color='#53B45E'>1</font> tour. Ne met pas fin au tour."
+LocLongDescription="Ordonnez à un allié d'éviter la première attaque reçue. L'attaque échouera. Dure <font color='#53B45E'>1</font> tour. Ne met pas fin au tour. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Ordonnez à un allié d'éviter la première attaque reçue. L'attaque échouera.<br><Bullet/> Dure <font color='#53B45E'>1</font> tour.<br><Bullet/> Ne met pas fin au tour.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_DeployablePhaseDrone X2AbilityTemplate]
+LocFriendlyName="Drone de phase déployable"
+LocHelpText="Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable."
+LocLongDescription="Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s).<br/><Bullet/> <font color='#F7941E'>Niveau 1</font> : <font color='#53B45E'>60</font> en Visée, <font color='#53B45E'>6</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>15</font> en Mobilité<br/><Bullet/> <font color='#F7941E'>Niveau 2</font> : <font color='#53B45E'>70</font> en Visée, <font color='#53B45E'>9</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>1</font> point d'Armure, <font color='#53B45E'>15</font> en Mobilité<br/><Bullet/> <font color='#F7941E'>Niveau 3</font> : <font color='#53B45E'>80</font> en Visée, <font color='#53B45E'>12</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>2</font> points d'Armure, <font color='#53B45E'>15</font> en Mobilité"
+
+[PRPA_DeployablePhaseDroneSecond X2AbilityTemplate]
+LocFriendlyName="Maître du drone de phase"
+LocHelpText="Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable."
+LocLongDescription="Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s).<br/><Bullet/> <font color='#F7941E'>Niveau 1</font> : <font color='#53B45E'>60</font> en Visée, <font color='#53B45E'>6</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>15</font> en Mobilité<br/><Bullet/> <font color='#F7941E'>Niveau 2</font> : <font color='#53B45E'>70</font> en Visée, <font color='#53B45E'>9</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>1</font> point d'Armure, <font color='#53B45E'>15</font> en Mobilité<br/><Bullet/> <font color='#F7941E'>Niveau 3</font> : <font color='#53B45E'>80</font> en Visée, <font color='#53B45E'>12</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>2</font> points d'Armure, <font color='#53B45E'>15</font> en Mobilité"
+
+[PRPA_DeployablePhaseDroneThird X2AbilityTemplate]
+LocFriendlyName="Collectionneur de drones de phase"
+LocHelpText="Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable."
+LocLongDescription="Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Déploie un drone de phase dont les caractéristiques évoluent selon le niveau de l'arme secondaire. Se cumule avec les autres sources de Drone de phase déployable.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s).<br/><Bullet/> <font color='#F7941E'>Niveau 1</font> : <font color='#53B45E'>60</font> en Visée, <font color='#53B45E'>6</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>15</font> en Mobilité<br/><Bullet/> <font color='#F7941E'>Niveau 2</font> : <font color='#53B45E'>70</font> en Visée, <font color='#53B45E'>9</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>1</font> point d'Armure, <font color='#53B45E'>15</font> en Mobilité<br/><Bullet/> <font color='#F7941E'>Niveau 3</font> : <font color='#53B45E'>80</font> en Visée, <font color='#53B45E'>12</font> points de santé, <font color='#53B45E'>10</font> en Défense, <font color='#53B45E'>2</font> points d'Armure, <font color='#53B45E'>15</font> en Mobilité"
+
+[PRPA_HunterMark X2AbilityTemplate]
+LocFriendlyName="Marque du chasseur"
+LocHelpText="Marquez une cible ennemie. Les alliés gagnent <font color='#53B45E'>2</font> points de dégâts critiques, <font color='#53B45E'>10</font> en Visée sur les flancs et <font color='#53B45E'>15</font> en chances de coup critique sur les flancs lorsqu'ils attaquent cette cible."
+LocLongDescription="Marquez une cible ennemie à l'aide d'une munition de traçage. Les alliés bénéficient alors de dégâts critiques, de Visée sur les flancs et de chances de coup critique sur les flancs supplémentaires lorsqu'ils attaquent cette cible."
+LocPromotionPopupText="<Bullet/> Marquez une cible ennemie.<br><Bullet/> Les alliés gagnent <font color='#53B45E'>2</font> points de dégâts critiques, <font color='#53B45E'>10</font> en Visée sur les flancs et <font color='#53B45E'>15</font> en chances de coup critique sur les flancs lorsqu'ils attaquent cette cible."
+
+[PRPA_PreyUponThee X2AbilityTemplate]
+LocFriendlyName="La proie, c'est toi"
+LocHelpText="Coûte <font color='#53B45E'>2</font> points d'action. Retarde votre tir jusqu'à ce que l'ennemi se déplace ou attaque. Ce tir bénéficie de <font color='#53B45E'>20</font> points de Visée. Aucun temps de recharge."
+LocLongDescription="Coûte <font color='#53B45E'>2</font> points d'action. Retarde votre tir jusqu'à ce que l'ennemi se déplace ou attaque. Ce tir bénéficie de <font color='#53B45E'>20</font> points de Visée. Aucun temps de recharge."
+LocPromotionPopupText="<Bullet/> Coûte <font color='#53B45E'>2</font> points d'action.<br><Bullet/> Retarde votre tir jusqu'à ce que l'ennemi se déplace ou attaque. Ce tir bénéficie de <font color='#53B45E'>20</font> points de Visée.<br><Bullet/> Aucun temps de recharge."
+
+[PRPA_Liquidator X2AbilityTemplate]
+LocFriendlyName="Liquidateur"
+LocHelpText="Les éliminations au pistolet remboursent le point d'action utilisé pour tirer."
+LocLongDescription="Les éliminations au pistolet remboursent le point d'action utilisé pour tirer."
+LocPromotionPopupText="<Bullet/> Les éliminations au pistolet remboursent le point d'action utilisé pour tirer."
+
+[PRPA_PsionicGrappler X2AbilityTemplate]
+LocFriendlyName="Grappin psionique"
+LocHelpText="Les capacités utilisant le grappin gagnent <font color='#53B45E'>20</font> points de Visée."
+LocLongDescription="Les capacités utilisant le grappin gagnent <font color='#53B45E'>20</font> points de Visée."
+LocPromotionPopupText="<Bullet/> Les capacités utilisant le grappin gagnent <font color='#53B45E'>20</font> points de Visée."
+
+[PRPA_QuickFrost X2AbilityTemplate]
+LocFriendlyName="Givre rapide"
+LocHelpText="Votre prochaine utilisation du cryolanceur ne coûte aucun point d'action. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocLongDescription="Votre prochaine utilisation du cryolanceur ne coûte aucun point d'action. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Votre prochaine utilisation du cryolanceur ne coûte aucun point d'action.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PRPA_MarkedForDeathMark X2AbilityTemplate]
+LocFriendlyName="Condamné à mort"
+LocHelpText="Désignez une cible à abattre : les tirs contre cette cible sont remboursés. La marque dure jusqu'à la fin du prochain tour de XCOM."
+LocLongDescription="Désignez une cible à abattre : les tirs contre cette cible sont remboursés. La marque dure jusqu'à la fin du prochain tour de XCOM."
+LocPromotionPopupText="<Bullet/> Désignez une cible à abattre : les tirs contre cette cible sont remboursés.<br><Bullet/> La marque dure jusqu'à la fin du prochain tour de XCOM."
+
+[PRPA_MarkedForDeath X2AbilityTemplate]
+LocFriendlyName="Condamné à mort"
+LocHelpText="Désignez une cible à abattre : les tirs contre cette cible sont remboursés. La marque dure jusqu'à la fin du prochain tour de XCOM."
+LocLongDescription="Désignez une cible à abattre : les tirs contre cette cible sont remboursés. La marque dure jusqu'à la fin du prochain tour de XCOM."
+LocPromotionPopupText="<Bullet/> Désignez une cible à abattre : les tirs contre cette cible sont remboursés.<br><Bullet/> La marque dure jusqu'à la fin du prochain tour de XCOM."
+
+[PRPA_AssaultShot X2AbilityTemplate]
+LocFriendlyName="Tir d'assaut"
+LocHelpText="Un tir qui ne coûte aucun point d'action. Utilisable une fois par tour contre des cibles situées à moins de <font color='#53B45E'>4</font> cases. Peut être utilisé en état de désorientation, mais pas en état de brûlure."
+LocLongDescription="Un tir qui ne coûte aucun point d'action. Utilisable une fois par tour contre des cibles situées à moins de <font color='#53B45E'>4</font> cases. Peut être utilisé en état de désorientation, mais pas en état de brûlure."
+LocPromotionPopupText="<Bullet/> Un tir qui ne coûte aucun point d'action.<br><Bullet/> Utilisable une fois par tour contre des cibles situées à moins de <font color='#53B45E'>4</font> cases.<br><Bullet/> Peut être utilisé en état de désorientation, mais pas en état de brûlure."

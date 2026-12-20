@@ -1,0 +1,6 @@
+[BMRBrokerCovertActionLocalization]
+m_arrRegularActionIDs[2]="LocateSmallUFO"
+m_arrRegularActionNames[2]="Track a Small UFO"
+m_arrRegularActionObjectives[2]="Locate a Landed Small UFO"
+m_arrRegularActionPre[2]="The broker network has picked up the trail of a small UFO that landed in a remote region. Pin down the site before ADVENT clears it."
+m_arrRegularActionPost[2]="The landed UFO has been located. A recovery operation is now available on the Geoscape."

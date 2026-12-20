@@ -1,0 +1,17 @@
+[PR_TitanicBlast X2AbilityTemplate]
+LocFriendlyName="Titanic Blast"
+LocHelpText="Fire a shot with your <Ability:BOUND_WEAPON_NAME/> that is guaranteed to hit, and will knockback the target."
+LocLongDescription="Fire a shot with your <Ability:BOUND_WEAPON_NAME/> that is guaranteed to hit, and will knockback the target. Only useable within <font color='#53B45E'>4</font> tiles of the target."
+LocPromotionPopupText="<Bullet/> Fire a shot with your <Ability:BOUND_WEAPON_NAME/> that is guaranteed to hit, and will knockback the target. Only useable within <font color='#53B45E'>4</font> tiles of the target."
+
+[PR_Decimate X2AbilityTemplate]
+LocFriendlyName="Decimate"
+LocHelpText="Fire a shot with your <Ability:BOUND_WEAPON_NAME/> that is guaranteed to hit and will destroy the targets cover."
+LocLongDescription="Fire a shot with your <Ability:BOUND_WEAPON_NAME/> that is guaranteed to hit and will destroy the targets cover. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Fire a shot with your <Ability:BOUND_WEAPON_NAME/> that is guaranteed to hit and will destroy the targets cover. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_Doomslayer X2AbilityTemplate]
+LocFriendlyName="Doomslayer"
+LocHelpText="Whenever an attack with your <Ability:BOUND_WEAPON_NAME/> is lethal, it will not cost an action."
+LocLongDescription="Whenever an attack with your <Ability:BOUND_WEAPON_NAME/> is lethal, it will not cost an action."
+LocPromotionPopupText="<Bullet/> Whenever an attack with your <Ability:BOUND_WEAPON_NAME/> is lethal, it will not cost an action."

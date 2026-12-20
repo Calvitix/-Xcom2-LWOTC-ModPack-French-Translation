@@ -1,0 +1,6 @@
+[DarkEventDuration.Abizi_DarkEventDurationHelper]
+[Abizi_DarkEventDurationHelper]
+ChosenInitiated = "Initiated by Chosen:"
+Permanent = "Permanent"
+ExpiresIn = "Expires in:"
+Days = "days"

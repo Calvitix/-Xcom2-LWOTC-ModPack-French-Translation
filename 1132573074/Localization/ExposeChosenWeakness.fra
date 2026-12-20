@@ -1,0 +1,6 @@
+[UIChosenNewWeakness]
+ChosenLevelUpTitle=CHOSEN WEAKNESS EXPOSED
+ChosenLevelUpBody=Commander, our intel is reporting on a new weakness of Chosen <XGParam:StrValue0/!ChosenClassName/>, allowing our soldiers to take advantage of in the future encounters.
+StrengthsLabel=NEW WEAKNESS
+AbilityLabel=NEW ABILITIES
+AbilityList=""

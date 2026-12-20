@@ -1,0 +1,5 @@
+[UIFacility_BarSlot_Without_DropDown]
+m_strBarSlotTitle=AVENGER BAR
+m_strBarSlotText=<XGParam:StrValue0/!UnitName/> can fill a seat here and relax to recover will. They will leave when they feel refreshed and will most possibly still be sober for missions.
+m_strBarSlotTitleStop=BAN FROM THE BAR?
+m_strBarSlotTextStop=Do you want to stop %UNITNAME from relaxing at the bar?\n\nWARNING: The unit might want to come right back to the bar to relax if still at low will.

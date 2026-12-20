@@ -1,0 +1,9 @@
+[FlashbangGrenade X2GrenadeTemplate]
+FriendlyName="Grenade aveuglante"
+FriendlyNamePlural="Grenades aveuglantes"
+BriefSummary="La grenade aveuglante désoriente et perturbe les ennemis dans un très large rayon, leur infligeant d'importantes pénalités offensives et une perte de vision."
+TacticalText="<Bullet/> Les grenades aveuglantes n'infligent aucun dégât, mais désorientent et aveuglent les ennemis dans un large rayon.<br/><Bullet/> Les membres de l'escouade alliés ne sont pas affectés."
+ThrownAbilityName="Lancer une grenade aveuglante"
+ThrownAbilityHelpText="Désoriente et aveugle toutes les cibles hostiles dans la zone affectée."
+LaunchedAbilityname="Tirer une grenade aveuglante"
+LaunchedAbilityHelpText="Désoriente et aveugle toutes les cibles hostiles dans la zone affectée."

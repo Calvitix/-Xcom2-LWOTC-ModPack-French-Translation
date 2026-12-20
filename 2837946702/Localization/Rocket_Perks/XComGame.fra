@@ -1,0 +1,29 @@
+[PR_ToxicShrapnelRocket X2AbilityTemplate]
+LocFriendlyName="Toxic Shrapnel Rocket"
+LocHelpText="Fire a rocket that applies Poison and Bleeding."
+LocLongDescription="Fire a rocket that applies Poison and Bleeding. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Fire a rocket that applies Poison and Bleeding. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>1 - 2</font> Damage<br><Bullet/> Magnetic: <font color='#53B45E'>3 - 4</font> Damage<br><Bullet/> Beam: <font color='#53B45E'>5 - 6</font> Damage"
+
+[PR_HellfuryRocket X2AbilityTemplate]
+LocFriendlyName="Hellfury Rocket"
+LocHelpText="Fire a rocket that applies Burning and deals massive Environmental Damage."
+LocLongDescription="Fire a rocket that applies Burning and deals massive Environmental Damage. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Fire a rocket that applies Burning and deals massive Environmental Damage. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>5 - 6</font> Damage<br><Bullet/> Magnetic: <font color='#53B45E'>8 - 9</font> Damage<br><Bullet/> Beam: <font color='#53B45E'>11 - 12</font> Damage"
+
+[PR_AcidSplashRocket X2AbilityTemplate]
+LocFriendlyName="Acid Splash Rocket"
+LocHelpText="Fire a rocket that applies Acid Burning, Shred, and Rupture."
+LocLongDescription="Fire a rocket that applies Acid Burning, Shred, and Rupture. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Fire a rocket that applies Acid Burning, Shred, and Rupture. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>2 - 3</font> Damage, Shreds for <font color='#53B45E'>1</font>, and Ruptures for <font color='#53B45E'>1</font>. <br><Bullet/> Magnetic: <font color='#53B45E'>4 - 5</font> Damage, Shreds for <font color='#53B45E'>2</font>, and Ruptures for <font color='#53B45E'>2</font>.<br><Bullet/> Beam: <font color='#53B45E'>6 - 7</font> Damage, Shreds for <font color='#53B45E'>3</font> and Ruptures for <font color='#53B45E'>3</font>."
+
+[PR_GenevaSuggestions X2AbilityTemplate]
+LocFriendlyName="Geneva Suggestions"
+LocHelpText="Gain an additional use of Toxic Shrapnel Rockets, Acid Splash Rockets, and Hellfury Rockets if you have the perks selected."
+LocLongDescription="Gain an additional use of Toxic Shrapnel Rockets, Acid Splash Rockets, and Hellfury Rockets if you have the perks selected."
+LocPromotionPopupText="<Bullet/> Gain an additional use of Toxic Shrapnel Rockets, Acid Splash Rockets, and Hellfury Rockets if you have the perks selected."
+
+[ImprovisePRFreeRocket X2AbilityTemplate]
+LocFriendlyName="Improvise Rocket"
+LocLongDescription="Improvise a Standard Rocket using scavenged materials. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocHelpText="Improvise a Standard Rocket using scavenged materials. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Improvise a Standard Rocket using scavenged materials. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Usable <font color='#53B45E'>1</font> time(s) per mission. Gains an additional charge at SGT and GSGT. <br><Bullet/> Advanced Rocket: Costs <font color='#53B45E'>2</font> Action to craft and is normally turn ending. <br><Bullet/> Upgrades to a Plasma Rocket or an Elerium Rocket with higher tier rocket launchers equipped."

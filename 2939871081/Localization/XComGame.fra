@@ -1,0 +1,83 @@
+; Modifications de localisation visant à corriger les fautes d'orthographe,
+; rectifier les informations inexactes et modifier certains noms pour des raisons thématiques.
+
+[AdvMEC_RC X2CharacterTemplate]
+strCharacterName="MEC antiémeute ADVENT"
+
+[AdvMEC_RCM2 X2CharacterTemplate]
+strCharacterName="MEC antiémeute lourd"
+
+[SectopodMini2 X2CharacterTemplate]
+strCharacterName="Maraudeur sectopode"
+
+[TaserPunch X2AbilityTemplate]
+LocFriendlyName="Coup de poing taser"
+LocLongDescription="Attaque un ennemi à portée de corps à corps avec un gantelet chargé électriquement, pouvant ainsi l'étourdir ou le désorienter."
+LocHelpText="Attaque un ennemi à portée de corps à corps avec un gantelet chargé électriquement, pouvant ainsi l'étourdir ou le désorienter."
+LocFlyOverText="Coup de poing taser."
+
+[TaserPunch2 X2AbilityTemplate]
+LocFriendlyName="Coup de poing taser"
+LocLongDescription="Attaque un ennemi à portée de corps à corps avec un gantelet chargé électriquement, pouvant ainsi l'étourdir ou le désorienter."
+LocHelpText="Attaque un ennemi à portée de corps à corps avec un gantelet chargé électriquement, pouvant ainsi l'étourdir ou le désorienter."
+LocFlyOverText="Coup de poing taser."
+
+[FlashBangMunitions X2AbilityTemplate]
+LocFriendlyName="Microgrenades aveuglantes"
+LocLongDescription="Les micro-missiles montés sur l'épaule des MEC antiémeute sont équipés de charges aveuglantes qui désorientent les ennemis dans une vaste zone."
+LocHelpText="Les micro-missiles montés sur l'épaule des MEC antiémeute sont équipés de charges aveuglantes qui désorientent les ennemis dans une vaste zone."
+
+[AdvBitRepair X2AbilityTemplate]
+LocFriendlyName="Réparation"
+LocLongDescription="Les BIT de sécurité sont équipés de matériel de réparation permettant de restaurer les points de vie des alliés robotiques endommagés."
+LocHelpText="Les BIT de sécurité sont équipés de matériel de réparation permettant de restaurer les points de vie des alliés robotiques endommagés."
+
+[AdvBitRepair2 X2AbilityTemplate]
+LocFriendlyName="Réparation avancée"
+LocLongDescription="Les BIT de sécurité avancés disposent d'un matériel de réparation amélioré, permettant de restaurer un grand nombre de points de vie et de souder de nouvelles plaques de blindage."
+LocHelpText="Les BIT de sécurité avancés disposent d'un matériel de réparation amélioré, permettant de restaurer un grand nombre de points de vie et de souder de nouvelles plaques de blindage."
+
+[RC_BITScanningProtocol X2AbilityTemplate]
+LocFriendlyName="Protocole de recherche"
+LocLongDescription="Les BIT de sécurité peuvent balayer une vaste zone pendant deux tours au maximum, augmentant leur rayon de vision et révélant les ennemis cachés ou déguisés."
+LocHelpText="Les BIT de sécurité peuvent balayer une vaste zone pendant deux tours au maximum, augmentant leur rayon de vision et révélant les ennemis cachés ou déguisés."
+
+[SectopodImmunities X2AbilityTemplate]
+LocFriendlyName="Immunités du sectopode"
+LocLongDescription="Les sectopodes sont immunisés contre le feu, les poisons et les attaques mentales."
+LocHelpText="Les sectopodes sont immunisés contre le feu, les poisons et les attaques mentales."
+
+[SectoHelp X2AbilityTemplate]
+LocFriendlyName="Appel de chasse de l'annihilateur"
+LocLongDescription="La corne assourdissante du sectopode annihilateur peut appeler à volonté une escouade de renforts robotiques."
+LocHelpText="La corne assourdissante du sectopode annihilateur peut appeler à volonté une escouade de renforts robotiques."
+
+; Pour une raison ou une autre, je n'ai jamais aimé le suffixe « et éviter les robots de sécurité ».
+; Je trouve simplement qu'il ne convient pas.
+
+[MRSabotageCC X2MissionTemplate]
+DisplayName="Saboter le monument ADVENT patrouillé par des robots"
+Briefing="Saboter le monument ADVENT"
+PostMissionType="Saboter le monument ADVENT patrouillé par des robots"
+
+[MRCompoundRescueOperative X2MissionTemplate]
+DisplayName="Sauver un agent du complexe ADVENT patrouillé par des robots"
+Briefing="Sauver un agent du complexe ADVENT"
+PostMissionType="Sauver un agent du complexe ADVENT patrouillé par des robots"
+
+[MRRescueAdventCell X2MissionTemplate]
+DisplayName="Sauver un VIP d'une cellule ADVENT patrouillée par des robots"
+Briefing="Sauver un VIP d'une cellule ADVENT"
+
+[MRRescueVehicle X2MissionTemplate]
+DisplayName="Sauver un VIP d'un véhicule ADVENT patrouillé par des robots"
+Briefing="Sauver un VIP d'un véhicule ADVENT"
+
+[MRExtract X2MissionTemplate]
+DisplayName="Extraire un VIP d'une ville ADVENT patrouillée par des robots"
+Briefing="Extraire un VIP d'une ville ADVENT"
+
+[MRSupplyExtraction X2MissionTemplate]
+DisplayName="Éviter les défenses automatisées et récupérer les provisions ADVENT"
+Briefing="Récupérer les provisions ADVENT"
+PostMissionType="Récupérer les provisions ADVENT"

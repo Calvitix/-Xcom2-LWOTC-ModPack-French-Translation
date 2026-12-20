@@ -1,0 +1,14 @@
+[CommonPCSVision X2EquipmentTemplate]
+FriendlyName="PCS: Vision"
+FriendlyNamePlural="PCS: Vision"
+BriefSummary="This PCS slightly increases a soldier's vision radius." 
+
+[RarePCSVision X2EquipmentTemplate]
+FriendlyName="PCS: Advanced Vision"
+FriendlyNamePlural="PCS: Advanced Vision"
+BriefSummary="This PCS moderately increases a soldier's vision radius." 
+
+[EpicPCSVision X2EquipmentTemplate]
+FriendlyName="PCS: Superior Vision"
+FriendlyNamePlural="PCS: Superior Vision"
+BriefSummary="This PCS greatly increases a soldier's vision radius." 

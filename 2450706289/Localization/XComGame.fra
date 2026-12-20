@@ -1,0 +1,21 @@
+[AlphaWorkshop]
+MOD_NAME="AlphaWorkshop"
+
+[Workshop_AdditionalWorkbench X2FacilityUpgradeTemplate]
+DisplayName="Additional Staffslot - Tier 1"
+Summary="Adds another staffslot for 1 more Engineer which can operate another GREMLIN and help with supply recycling."
+
+[Workshop_Level_2 X2FacilityUpgradeTemplate]
+DisplayName="Additional Staffslot - Tier 2"
+Summary="Adds another staffslot for 1 more Engineer which can operate another GREMLIN and help with supply recycling."
+
+[WorkshopStaffSlot X2StaffSlotTemplate]
+BonusEmptyText="Provides GREMLINs and Supplies."
+BonusText="+2 GREMLINS +5 SUPPLIES"
+FilledText="%UNITNAME is building special GREMLINs and helping with supply recycling."
+
+[Workshop X2FacilityTemplate]
+CompletedSummary="New Staff Slot Available - GREMLINs as Remote Engineers and supply recycling."
+Summary="Engineers can be staffed in workshops, creating unique GREMLIN drones which can be sent to staff any room or facility. Staffed Engineers will also help our recycling efforts generating extra supplies each day."
+
+

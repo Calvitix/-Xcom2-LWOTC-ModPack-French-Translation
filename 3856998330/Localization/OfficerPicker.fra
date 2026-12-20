@@ -1,0 +1,4 @@
+[OfficerPicker_Panel]
+strPickerTitle="MISSION OFFICER"
+strPickerTooltip="Choose which officer commands this mission. Only the chosen officer takes their officer abilities - command aura, Command charges and the rest - into the field. The other officers deploy as ordinary soldiers."
+strAutoSuffix="- highest rank"

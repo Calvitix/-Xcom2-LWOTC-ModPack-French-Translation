@@ -1,0 +1,7 @@
+[IRI_Molotov X2GrenadeTemplate]
+FriendlyName="Molotov"
+FriendlyNamePlural="Molotovs"
+BriefSummary="The Molotov cocktail is a makeshift incendiary weapon, crafted from a glass bottle filled with a flammable mixture of petrol, gasoline, motor oil, or potent alcohol. A symbol of resistance, it's long been favored by insurgents for its simplicity and effectiveness."
+TacticalText="The Molotov cocktail is a makeshift incendiary weapon, crafted from a glass bottle filled with a flammable mixture of petrol, gasoline, motor oil, or potent alcohol. A symbol of resistance, it's long been favored by insurgents for its simplicity and effectiveness. <br/><Bullet/> Sets enemies and environment on fire.<br/><Bullet/> Fire can be used as an area denial tool.<br/><Bullet/> Due to the fragile nature of the glass bottle, Molotovs cannot be bounced or launched from the Grenade Launcher."
+ThrownAbilityName="Throw Molotov"
+ThrownAbilityHelpText="Throw a Molotov cocktail at a target area."

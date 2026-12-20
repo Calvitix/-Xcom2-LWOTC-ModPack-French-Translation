@@ -1,0 +1,83 @@
+[PR_PaperBombTalisman X2AbilityTemplate]
+LocFriendlyName="Paper Bomb Talisman"
+LocHelpText="Attach a Paper Bomb Talisman to your throwing knife and throw it an enemy. Paper Bomb Talisman will individual roll to hit against enemies in the area. Deals Explosive Damage. Always breaks Shadow. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocLongDescription="Attach a Paper Bomb Talisman to your throwing knife and throw it an enemy. Paper Bomb Talisman will individual roll to hit against enemies in the area. Deals Explosive Damage. Always breaks Shadow. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Attach a Paper Bomb Talisman to your throwing knife and throw it an enemy. Paper Bomb Talisman will individual roll to hit against enemies in the area. Deals Explosive Damage. Always breaks Shadow. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_FlameTalisman X2AbilityTemplate]
+LocFriendlyName="Flame Talisman"
+LocHelpText="Attach a Flame Talisman to your throwing knife and throw it an enemy. Flame Talisman will burn the target. Deals Fire Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocLongDescription="Attach a Flame Talisman to your throwing knife and throw it an enemy. Flame Talisman will burn the target. Deals Fire Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Attach a Flame Talisman to your throwing knife and throw it an enemy. Flame Talisman will burn the target. Deals Fire Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_BlueScreenTalisman X2AbilityTemplate]
+LocFriendlyName="Bluescreen Talisman"
+LocHelpText="Attach a Bluescreen Talisman to your throwing knife and throw it an enemy. Bluescreen Talisman will pierce the targets armor and deal bonus damage to robotics enemies. Deals Electrical Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocLongDescription="Attach a Bluescreen Talisman to your throwing knife and throw it an enemy. Bluescreen Talisman will pierce the targets armor and deal bonus damage to robotics enemies. Deals Electrical Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Attach a Bluescreen Talisman to your throwing knife and throw it an enemy. Bluescreen Talisman will pierce the targets armor and deal bonus damage to robotics enemies. Deals Electrical Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_PsiTalisman X2AbilityTemplate]
+LocFriendlyName="Psi Talisman"
+LocHelpText="Attach a Psi Talisman to your throwing knife and throw it an enemy. Psi Talisman will automatically hit and critically strike. Deals Psi Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocLongDescription="Attach a Psi Talisman to your throwing knife and throw it an enemy. Psi Talisman will automatically hit and critically strike. Deals Psi Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Attach a Psi Talisman to your throwing knife and throw it an enemy. Psi Talisman will automatically hit and critically strike. Deals Psi Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_NinjaDefense X2AbilityTemplate]
+LocFriendlyName="Ninja Defensive Tactics"
+LocHelpText="As long as you have throwing knives available you will take reactionary attacks against enemies that move or attack within <font color='#53B45E'>4</font> tiles."
+LocLongDescription="As long as you have throwing knives available you will take reactionary attacks against enemies that move or attack within <font color='#53B45E'>4</font> tiles."
+LocPromotionPopupText="<Bullet/> As long as you have throwing knives available you will take reactionary attacks against enemies that move or attack within <font color='#53B45E'>4</font> tiles."
+
+[PR_NinjaDefenseAttack X2AbilityTemplate]
+LocFriendlyName="Ninja Defensive Tactics Attack"
+LocHelpText="As long as you have throwing knives available you will take reactionary attacks against enemies that move or attack within <font color='#53B45E'>4</font> tiles."
+LocLongDescription="As long as you have throwing knives available you will take reactionary attacks against enemies that move or attack within <font color='#53B45E'>4</font> tiles."
+LocPromotionPopupText="<Bullet/> As long as you have throwing knives available you will take reactionary attacks against enemies that move or attack within <font color='#53B45E'>4</font> tiles."
+
+[PR_ReaperDeathTalisman X2AbilityTemplate]
+LocFriendlyName="Reaper Death Talisman"
+LocHelpText="Attach a Reaper Death Talisman to your throwing knife and throw it an enemy. Reaper Death Talisman will amplify the damage the enemy takes from the next <font color='#53B45E'>3</font> attacks. Deals Psi Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocLongDescription="Attach a Reaper Death Talisman to your throwing knife and throw it an enemy. Reaper Death Talisman will amplify the damage the enemy takes from the next <font color='#53B45E'>3</font> attacks. Deals Psi Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Attach a Reaper Death Talisman to your throwing knife and throw it an enemy. Reaper Death Talisman will amplify the damage the enemy takes from the next <font color='#53B45E'>3</font> attacks. Deals Psi Damage. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[SwiftThrow X2AbilityTemplate]
+LocFriendlyName="Swift Throw"
+LocHelpText="Swiftly throw your <Ability:BOUND_WEAPON_NAME/> as a free action."
+LocLongDescription="Swiftly throw your <Ability:BOUND_WEAPON_NAME/> as a free action. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Swiftly throw your <Ability:BOUND_WEAPON_NAME/> as a free action. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[TacticalRetreat X2AbilityTemplate]
+LocFriendlyName="Tactical Retreat"
+LocHelpText="Tactical Retreat"
+LocLongDescription="Once Per Turn, you gain a movement only action after using your <Ability:BOUND_WEAPON_NAME/>."
+LocPromotionPopupText="<Bullet/> Once Per Turn, you gain a movement only action after using your <Ability:BOUND_WEAPON_NAME/>."
+
+[PR_BladedVigilance X2AbilityTemplate]
+LocFriendlyName="Bladed Vigilance"
+LocHelpText="Once per turn you will be put on Overwatch after using a Standard Shot or Snap Shot with your <Ability:BOUND_WEAPON_NAME/> or using various Throwing Knife abilities."
+LocLongDescription="Once per turn you will be put on Overwatch after using a Standard Shot or Snap Shot with your <Ability:BOUND_WEAPON_NAME/> or using various Throwing Knife abilities."
+LocPromotionPopupText="<Bullet/> Once per turn you will be put on Overwatch after using a Standard Shot or Snap Shot with your <Ability:BOUND_WEAPON_NAME/> or using various Throwing Knife abilities."
+
+[PR_BurialKnife X2AbilityTemplate]
+LocFriendlyName="Burial Knife"
+LocHelpText="Attempt to finish of an enemy with your <Ability:BOUND_WEAPON_NAME/>, if Lethal the action used is refunded."
+LocLongDescription="Attempt to finish of an enemy with your <Ability:BOUND_WEAPON_NAME/>, if Lethal the action used is refunded. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Attempt to finish of an enemy with your <Ability:BOUND_WEAPON_NAME/>, if Lethal the action used is refunded. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_Terminate X2AbilityTemplate]
+LocFriendlyName="Terminate"
+LocHelpText="Focus on a a target and throw your <Ability:BOUND_WEAPON_NAME/> at them up to <font color='#53B45E'>3</font> times. Costs <font color='#53B45E'>3</font> Ammo to activate, but will only consume knives that are thrown."
+LocLongDescription="Focus on a a target and throw your <Ability:BOUND_WEAPON_NAME/> at them up to <font color='#53B45E'>3</font> times. Costs <font color='#53B45E'>3</font> Ammo to activate, but will only consume knives that are thrown. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Focus on a a target and throw your <Ability:BOUND_WEAPON_NAME/> at them up to <font color='#53B45E'>3</font> times. Costs <font color='#53B45E'>3</font> Ammo to activate, but will only consume knives that are thrown. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_KnifeMaster X2AbilityTemplate]
+LocFriendlyName="Knife Master"
+LocHelpText="Grants <font color='#53B45E'>1</font> Damage and Armour Piercing to Throwing Knives. Upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Magnetic tier or higher Throwing Knife and upgrades to <font color='#53B45E'>3</font> Damage and Armour Piercing when using a Beam tier or higher Throwing Knife."
+LocLongDescription="Grants <font color='#53B45E'>1</font> Damage and Armour Piercing to Throwing Knives. Upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Magnetic tier or higher Throwing Knife and upgrades to <font color='#53B45E'>3</font> Damage and Armour Piercing when using a Beam tier or higher Throwing Knife."
+LocPromotionPopupText="<Bullet/> Grants <font color='#53B45E'>1</font> Damage and Armour Piercing to Throwing Knives. Upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Magnetic tier or higher Throwing Knife and upgrades to <font color='#53B45E'>3</font> Damage and Armour Piercing when using a Beam tier or higher Throwing Knife."
+
+[PR_KnifeMasterDamage X2AbilityTemplate]
+LocFriendlyName="Knife Master"
+LocHelpText="Grants <font color='#53B45E'>1</font> Damage and Armour Piercing to Throwing Knives. Upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Magnetic tier or higher Throwing Knife and upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Beam tier or higher Throwing Knife."
+LocLongDescription="Grants <font color='#53B45E'>1</font> Damage and Armour Piercing to Throwing Knives. Upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Magnetic tier or higher Throwing Knife and upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Beam tier or higher Throwing Knife."
+LocPromotionPopupText="<Bullet/> Grants <font color='#53B45E'>1</font> Damage and Armour Piercing to Throwing Knives. Upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Magnetic tier or higher Throwing Knife and upgrades to <font color='#53B45E'>2</font> Damage and Armour Piercing when using a Beam tier or higher Throwing Knife."

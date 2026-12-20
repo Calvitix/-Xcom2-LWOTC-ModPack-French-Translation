@@ -1,0 +1,7 @@
+[BMR_LWOTC_UFOBridge]
+m_strReinforcementUFO="ADVENT Reinforcement UFO"
+m_strSuperReinforcementUFO="ADVENT Heavy Reinforcement UFO"
+
+[UIScreenListener_BMR_LWOTC_UFOContact]
+m_strReinforcementClass="Standard UFO Reinforcement"
+m_strSuperReinforcementClass="Super UFO Reinforcement"

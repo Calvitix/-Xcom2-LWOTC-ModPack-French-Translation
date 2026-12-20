@@ -1,0 +1,71 @@
+[PR_HighGround X2AbilityTemplate]
+LocFriendlyName="Position dominante"
+LocHelpText="Cette unité bénéficie des atouts Tir à longue portée et Excellente position."
+LocLongDescription="Cette unité bénéficie des atouts Tir à longue portée et Excellente position."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Tir à longue portée et Excellente position.<br><Bullet/> Tir à longue portée : Permet de tirer sur les ennemis visibles par votre escouade.<br><Bullet/> Excellente position : Confère <font color='#53B45E'>10</font> en Visée et en Défense contre les ennemis situés à une altitude inférieure à la vôtre."
+
+[PR_RangeFinder X2AbilityTemplate]
+LocFriendlyName="Télémètre"
+LocHelpText="Cette unité bénéficie des atouts Tir à longue portée et Surveillance prolongée."
+LocLongDescription="Cette unité bénéficie des atouts Tir à longue portée et Surveillance prolongée."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Tir à longue portée et Surveillance prolongée."
+
+[PR_TrojanHorse X2AbilityTemplate]
+LocFriendlyName="Cheval de Troie"
+LocHelpText="Cette unité bénéficie des atouts Cheval de Troie et Sécurité intégrée."
+LocLongDescription="Cette unité bénéficie des atouts Cheval de Troie et Sécurité intégrée."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Cheval de Troie et Sécurité intégrée."
+
+[PR_ManiacalLaughter X2AbilityTemplate]
+LocFriendlyName="Rire maniaque"
+LocHelpText="Cette unité bénéficie des atouts Cogneur et Regardez-les courir."
+LocLongDescription="Cette unité bénéficie des atouts Cogneur et Regardez-les courir."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Cogneur et Regardez-les courir.<br><Bullet/> Cogneur : Annule les pénalités de Visée à longue portée lors de l'utilisation d'un fusil à pompe.<br><Bullet/> Regardez-les courir : Après avoir lancé ou jeté une grenade, vous passez en surveillance."
+
+[PR_DemolitionDuty X2AbilityTemplate]
+LocFriendlyName="Expert en démolition"
+LocHelpText="Cette unité bénéficie des atouts Sapeur, Ingénieur de combat, Démolition et Saboteur."
+LocLongDescription="Cette unité bénéficie des atouts Sapeur, Ingénieur de combat, Démolition et Saboteur."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Sapeur, Ingénieur de combat, Démolition et Saboteur.<br><Bullet/> Sapeur : Augmente légèrement les dégâts environnementaux des explosifs.<br><Bullet/> Ingénieur de combat : Augmente considérablement les dégâts environnementaux des explosifs.<br><Bullet/> Démolition : Fait exploser un objet environnemental explosif en tant qu'action gratuite.<br><Bullet/> Saboteur : Augmente les dégâts infligés aux objets destructibles tels que les relais extraterrestres, les réservoirs de carburant et les sarcophages des Élus."
+
+[PR_CausticDemise X2AbilityTemplate]
+LocFriendlyName="Mort caustique"
+LocHelpText="Cette unité bénéficie de l'atout Lancer puissant et de la capacité Grenade acide improvisée."
+LocLongDescription="Cette unité bénéficie de l'atout Lancer puissant et de la capacité Grenade acide improvisée."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie de l'atout Lancer puissant et de la capacité Grenade acide improvisée."
+
+[DuckAndCover X2AbilityTemplate]
+LocFriendlyName="À couvert !"
+LocHelpText="Cette unité bénéficie des atouts Visée et Guerre de tranchées."
+LocLongDescription="Cette unité bénéficie des atouts Visée et Guerre de tranchées."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Visée et Guerre de tranchées.<br><Bullet/> Visée : Se mettre à couvert confère <font color='#53B45E'>20</font> en Visée et <font color='#53B45E'>20</font> en chances de coup critique pour votre prochain tir.<br><Bullet/> Guerre de tranchées : Si vous avez éliminé un ennemi pendant ce tour, vous vous mettez automatiquement à couvert à la fin du tour."
+
+[PR_SnapShooting X2AbilityTemplate]
+LocFriendlyName="Tir instinctif"
+LocHelpText="Cette unité bénéficie des atouts Tir instantané, Surveillance instantanée et Maître d'armes."
+LocLongDescription="Cette unité bénéficie des atouts Tir instantané, Surveillance instantanée et Maître d'armes."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Tir instantané, Surveillance instantanée et Maître d'armes.<br><Bullet/> Tir instantané : Permet de tirer avec votre fusil de précision lorsqu'il vous reste <font color='#53B45E'>1</font> point d'action.<br><Bullet/> Surveillance instantanée : Permet de passer en surveillance avec votre fusil de précision lorsqu'il vous reste <font color='#53B45E'>1</font> point d'action.<br><Bullet/> Maître d'armes : Annule les pénalités de Visée à courte portée des fusils de précision."
+
+[BishopsWill X2AbilityTemplate]
+LocFriendlyName="Volonté de l'évêque"
+LocHelpText="Une fois par tour, lorsque cette unité est attaquée, elle génère <font color='#53B45E'>1</font> point de Concentration. Elle génère également de la Concentration en éliminant des ennemis avec les capacités Souffle du dragon ou en les attaquant avec son bouclier."
+LocLongDescription="Une fois par tour, lorsque cette unité est attaquée, elle génère <font color='#53B45E'>1</font> point de Concentration. Elle génère également de la Concentration en éliminant des ennemis avec les capacités Souffle du dragon ou en les attaquant avec son bouclier."
+LocPromotionPopupText="<Bullet/> Une fois par tour, lorsque cette unité est attaquée, elle génère <font color='#53B45E'>1</font> point de Concentration.<br><Bullet/> Elle génère également de la Concentration en éliminant des ennemis avec les capacités Souffle du dragon ou en les attaquant avec son bouclier."
+
+[PR_TrapExpertise X2AbilityTemplate]
+LocFriendlyName="Expert en pièges"
+LocHelpText="Cette unité bénéficie des atouts Piège à grenade dissimulé et Bombardier."
+LocLongDescription="Cette unité bénéficie des atouts Piège à grenade dissimulé et Bombardier."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Piège à grenade dissimulé et Bombardier.<br><Bullet/> Pièges à grenade dissimulés : Lorsque vos pièges à grenade explosent, vous ne perdez pas votre dissimulation.<br><Bullet/> Bombardier : Vous pouvez lancer des grenades à une distance supplémentaire de <font color='#53B45E'>2</font> cases."
+
+[PR_Espionage X2AbilityTemplate]
+LocFriendlyName="Espionnage"
+LocHelpText="Cette unité bénéficie des atouts Sécurité intégrée, Parkour et Infiltration."
+LocLongDescription="Cette unité bénéficie des atouts Sécurité intégrée, Parkour et Infiltration."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Sécurité intégrée, Parkour et Infiltration.<br><Bullet/> Sécurité intégrée : Annule la pénalité liée à l'échec d'un piratage et accorde <font color='#53B45E'>1</font> point d'action après un piratage raté.<br><Bullet/> Parkour : Permet d'escalader les murs.<br><Bullet/> Infiltration : Les tours ADVENT ne vous repèrent plus."
+
+[PR_FinestControl X2AbilityTemplate]
+LocFriendlyName="Maîtrise parfaite"
+LocHelpText="Les flammes et les explosifs ne détruisent plus les cadavres. De plus, votre lance-flammes ne blesse plus vos alliés. Ceux-ci peuvent toutefois toujours être touchés par les incendies au sol que vous provoquez."
+LocLongDescription="Les flammes et les explosifs ne détruisent plus les cadavres. De plus, votre lance-flammes ne blesse plus vos alliés. Ceux-ci peuvent toutefois toujours être touchés par les incendies au sol que vous provoquez."
+LocPromotionPopupText="<Bullet/> Les flammes et les explosifs ne détruisent plus les cadavres. De plus, votre lance-flammes ne blesse plus vos alliés. Ceux-ci peuvent toutefois toujours être touchés par les incendies au sol que vous provoquez."

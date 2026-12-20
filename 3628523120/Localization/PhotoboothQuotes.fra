@@ -1,0 +1,6 @@
+; Amalgamation Spec: Dreadnought -- 2861366450
+[X2DownloadableContentInfo_PhotoboothQuotes]
+-m_arrSoloBLines_Male="The forecast calls for... COLLATERAL DAMAGE."
+-m_arrSoloBLines_Female="The forecast calls for... COLLATERAL DAMAGE."
++m_arrSoloBLines_Male="The forecast calls for... SPLASH DAMAGE."
++m_arrSoloBLines_Female="The forecast calls for... SPLASH DAMAGE."

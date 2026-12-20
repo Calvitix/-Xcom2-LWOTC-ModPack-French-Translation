@@ -1,0 +1,330 @@
+; Correctif personnalisé divers
+
+[X2ExperienceConfig]
+;RankNames[0]="Recrue"
+;RankNames[1]="Soldat"
+RankNames[2]="Caporal suppléant"
+;RankNames[3]="Caporal"
+;RankNames[4]="Sergent"
+RankNames[5]="Sergent-chef"
+RankNames[6]="Sergent technicien"
+RankNames[7]="Sergent instructeur"
+RankNames[8]="Sergent-major"
+
+; QUICK(s)
+[FreeFireUpgrade_Bsc X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP1g' width='24' height='24' vspace='-4'> Détente sensible"
+FriendlyNamePlural="Détentes sensibles"
+
+[FreeFireUpgrade_Adv X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP2b' width='24' height='24' vspace='-4'> Détente sensible avancée"
+FriendlyNamePlural="Détentes sensibles avancées"
+
+[FreeFireUpgrade_Sup X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP3r' width='24' height='24' vspace='-4'> Détente sensible d'élite"
+FriendlyNamePlural="Détentes sensibles d'élite"
+
+[AimUpgrade_Bsc X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP1g' width='24' height='24' vspace='-4'> Lunette"
+FriendlyNamePlural="Lunettes"
+
+[AimUpgrade_Adv X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP2b' width='24' height='24' vspace='-4'> Lunette avancée"
+FriendlyNamePlural="Lunettes avancées"
+
+[AimUpgrade_Sup X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP3r' width='24' height='24' vspace='-4'> Lunette d'élite"
+FriendlyNamePlural="Lunettes d'élite"
+
+[MissDamageUpgrade_Bsc X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP1g' width='24' height='24' vspace='-4'> Crosse"
+FriendlyNamePlural="Crosses"
+
+[MissDamageUpgrade_Adv X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP2b' width='24' height='24' vspace='-4'> Crosse avancée"
+FriendlyNamePlural="Crosses avancées"
+
+[MissDamageUpgrade_Sup X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP3r' width='24' height='24' vspace='-4'> Crosse d'élite"
+FriendlyNamePlural="Crosses d'élite"
+
+[FreeKillUpgrade_Bsc X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP1g' width='24' height='24' vspace='-4'> Silencieux"
+FriendlyNamePlural="Silencieux"
+
+[FreeKillUpgrade_Adv X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP2b' width='24' height='24' vspace='-4'> Silencieux avancé"
+FriendlyNamePlural="Silencieux avancés"
+
+[FreeKillUpgrade_Sup X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP3r' width='24' height='24' vspace='-4'> Silencieux d'élite"
+FriendlyNamePlural="Silencieux d'élite"
+
+[CritUpgrade_Sup X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP3r' width='24' height='24' vspace='-4'> Viseur laser d'élite"
+FriendlyNamePlural="Viseurs laser d'élite"
+
+[ClipSizeUpgrade_Sup X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP3r' width='24' height='24' vspace='-4'> Chargeur grande capacité d'élite"
+FriendlyNamePlural="Chargeurs grande capacité d'élite"
+
+[ReloadUpgrade_Sup X2WeaponUpgradeTemplate]
+FriendlyName="<img src='img:///qUIck_LW2_UILibrary.Tug_WUP3r' width='24' height='24' vspace='-4'> Chargeur automatique d'élite"
+FriendlyNamePlural="Chargeurs automatiques d'élite"
+
+;...
+
+[FireControl25PCS X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Contrôle de tir (25)"
+FriendlyNamePlural="PCS : Contrôle de tir (25)"
+
+[FireControl50PCS X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Contrôle de tir (50)"
+FriendlyNamePlural="PCS : Contrôle de tir (50)"
+
+[FireControl75PCS X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Contrôle de tir (75)"
+FriendlyNamePlural="PCS : Contrôle de tir (75)"
+
+[CommonPCSHacking X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Piratage"
+FriendlyNamePlural="PCS : Piratage"
+
+[RarePCSHacking X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Piratage avancé"
+FriendlyNamePlural="PCS : Piratage avancé"
+
+[EpicPCSHacking X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Piratage supérieur"
+FriendlyNamePlural="PCS : Piratage supérieur"
+
+[CommonPCSDefense X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Défense"
+FriendlyNamePlural="PCS : Défense"
+
+[RarePCSDefense X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Défense avancée"
+FriendlyNamePlural="PCS : Défense avancée"
+
+[EpicPCSDefense X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Défense supérieure"
+FriendlyNamePlural="PCS : Défense supérieure"
+
+[CommonPCSPsi X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Psi"
+FriendlyNamePlural="PCS : Psi"
+
+[RarePCSPsi X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Psi avancé"
+FriendlyNamePlural="PCS : Psi avancé"
+
+[EpicPCSPsi X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Psi supérieur"
+FriendlyNamePlural="PCS : Psi supérieur"
+
+[CommonPCSFocus X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Concentration"
+FriendlyNamePlural="PCS : Concentration"
+
+[RarePCSFocus X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Concentration avancée"
+FriendlyNamePlural="PCS : Concentration avancée"
+
+[EpicPCSFocus X2EquipmentTemplate]
+FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Concentration supérieure"
+FriendlyNamePlural="PCS : Concentration supérieure"
+
+;...
+[Reward_Dummy_POI X2RewardTemplate]
+DisplayName="Chaîne de libération"		;="Paquet de renseignements"
+
+[Reward_FacilityLead X2RewardTemplate]
+DisplayName="Piste sur une installation"		;="Paquet de renseignements"
+;...
+
+;[X2StrategyGameRulesetDataStructures]
+;MissionDifficultyLabels[0]="Inconnue"
+;MissionDifficultyLabels[1]="Extrêmement légère ~10"
+;MissionDifficultyLabels[2]="Très légère ~13"
+;MissionDifficultyLabels[3]="Légère ~16"
+;MissionDifficultyLabels[4]="Légère à modérée ~19"
+;MissionDifficultyLabels[5]="Modérée ~22"
+;MissionDifficultyLabels[6]="Modérée à élevée ~25"
+;MissionDifficultyLabels[7]="Élevée ~28"
+;MissionDifficultyLabels[8]="Très élevée ~31"
+;MissionDifficultyLabels[9]="Extrêmement élevée ~34"
+;MissionDifficultyLabels[10]="Déferlante ~37.."
+;MissionDifficultyLabels[11]="Déferlante ..+1"
+;MissionDifficultyLabels[12]="Déferlante ..+2"
+;MissionDifficultyLabels[13]="Déferlante ..+3"
+;MissionDifficultyLabels[14]="Déferlante ..+4"
+;MissionDifficultyLabels[15]="Déferlante ..+5"
+;MissionDifficultyLabels[16]="Déferlante ..+6"
+;MissionDifficultyLabels[17]="Déferlante ..+7"
+;MissionDifficultyLabels[18]="Déferlante ..+8"
+;MissionDifficultyLabels[19]="Absurde !!"
+
+;...
+[ContinentBonus_Wired X2GameplayMutatorTemplate]
+DisplayName="<img src='img:///qUIck_LW2_UILibrary.04_LockAndLoad(80ds)' width='48' height='48' vspace='-24'> Connecté"
+SummaryText="\nVous pouvez retirer les PCS de vos soldats sans détruire les objets, ce qui permet de les transférer à d'autres soldats."
+;...
+
+[BasicResearchProject X2TechTemplate]
+DisplayName="<font color='#0099FF'>[20]</font> Recherche fondamentale"
+
+[BasicEngineeringProject X2TechTemplate]
+DisplayName="<font color='#FF9900'>[20]</font> Recherche en ingénierie"
+
+[LaserWeapons X2TechTemplate]
+DisplayName="<font color='#0099FF'>[22]</font> Armes laser"
+
+[AdvancedLasers X2TechTemplate]
+DisplayName="<font color='#0099FF'>[23]</font> Armes laser avancées"
+
+[Coilguns X2TechTemplate]
+DisplayName="<font color='#0099FF'>[24]</font> Canons électromagnétiques"
+
+[AdvancedCoilguns X2TechTemplate]
+DisplayName="<font color='#0099FF'>[25]</font> Canons électromagnétiques avancés"
+
+[AutopsyDrone X2TechTemplate]
+DisplayName="<font color='#0099FF'>[21]</font> Robotique ADVENT"
+
+[AutopsyMutonElite X2TechTemplate]
+DisplayName="<font color='#99CC66'>[19]</font> Autopsie du Goliath d'élite"
+
+[GaussWeapons X2TechTemplate]
+DisplayName="<font color='#0099FF'>[05]</font> Armement magnétique avancé"
+
+;...
+
+[RenderEleriumCore X2TechTemplate]
+DisplayName="<font color='#FF9933'>[30]</font> Raffiner un cœur d'élérium"
+
+[RenderSectoidCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Sectopode"
+
+[RenderViperCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Vipère"
+
+[RenderMutonCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Goliath"
+
+[RenderArchonCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre d'Archonte"
+
+[RenderAndromedonCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre d'Andromédon"
+
+[RenderBerserkerCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Berserker"
+
+[RenderFacelessCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Sans-visage"
+
+[RenderGatekeeperCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner une carcasse de Gardien"
+
+[RenderChryssalidCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Chryssalide"
+
+[RenderAdventTrooperCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de soldat ADVENT"
+
+[RenderAdventOfficerCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre d'officier ADVENT"
+
+[RenderAdventShieldbearerCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Porteur de bouclier ADVENT"
+
+[RenderAdventStunLancerCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Lancier étourdissant ADVENT"
+
+[RenderMECWreck X2TechTemplate]
+DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de MEC ADVENT"
+
+[RenderTurretWreck X2TechTemplate]
+DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de tourelle"
+
+[RenderSectopodWreck X2TechTemplate]
+DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de Sectopode"
+
+[RenderAdventDroneWreck X2TechTemplate]
+DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de drone ADVENT"
+
+[RenderBlutonCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Goliath d'élite"
+
+[RenderAdventPriestCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Prêtre ADVENT"
+
+[RenderAdventPurifierCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Purificateur ADVENT"
+
+[RenderSpectreCorpse X2TechTemplate]
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Spectre"
+
+; Noms des classes...
+
+[LWS_Technical X2SoldierClassTemplate]
+DisplayName="<font color='#5EEE00'>Technicien</font>"
+
+[LWS_Specialist X2SoldierClassTemplate]
+DisplayName="<font color='#009700'>Spécialiste</font>"
+
+[LWS_Grenadier X2SoldierClassTemplate]
+DisplayName="<font color='#FFB218'>Grenadier</font>"
+
+[LWS_Gunner X2SoldierClassTemplate]
+DisplayName="<font color='#DECC39'>Mitrailleur</font>"
+
+[LWS_Ranger X2SoldierClassTemplate]
+DisplayName="<font color='#0596FB'>Ranger</font>"
+
+[LWS_Sharpshooter X2SoldierClassTemplate]
+DisplayName="<font color='#AD0E0E'>Tireur d'élite</font>"
+
+[LWS_Assault X2SoldierClassTemplate]
+DisplayName="<font color='#67A6B3'>Assaut</font>"
+
+[LWS_Shinobi X2SoldierClassTemplate]
+DisplayName="<font color='#FB3406'>Shinobi</font>"
+
+[Reaper X2SoldierClassTemplate]
+DisplayName="<font color='#A18651'>Faucheur</font>"
+
+[Skirmisher X2SoldierClassTemplate]
+DisplayName="<font color='#BE1D2D'>Escarmoucheur</font>"
+
+[Templar X2SoldierClassTemplate]
+DisplayName="<font color='#AB8EC2'>Templier</font>"
+
+;...
+
+[ResistanceRadio X2TechTemplate]
+DisplayName="<font color='#00CCFF'>[13]</font> Radio de la Résistance"
+
+[PlatedArmor X2TechTemplate]
+DisplayName="<font color='#0099FF'>[03]</font> Armure de combat"
+
+[EXOSuit X2TechTemplate]
+DisplayName="<font color='#CCCC66'>[02]</font> Armure de bataille"
+
+[SpiderSuit X2TechTemplate]
+DisplayName="<font color='#CCCC66'>[03]</font> Armure mobile"
+
+[PoweredArmor X2TechTemplate]
+DisplayName="<font color='#0099FF'>[08]</font> Armure assistée"
+
+[WraithSuit X2TechTemplate]
+DisplayName="<font color='#CCCC66'>[05]</font> Armure spectrale"
+
+[WARSuit X2TechTemplate]
+DisplayName="<font color='#CCCC66'>[04]</font> Exo-armures"
+
+;...
+; Directement repris de XC2... restriction de changement de localisation par LW2 — encore une fois !!
+[PsiOperative X2SoldierClassTemplate]
+DisplayName="<font color='#B5B2E4'>Opérateur psi</font>"
+;...

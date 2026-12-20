@@ -1,0 +1,31 @@
+[X2DownloadableContentInfo_VirtualRange]
+
+
+[AddFacilityButton]
+BondTraining = "Bond Training"
+Respec = "Respec Soldiers"
+PerformanceReport = "Virtual Range - Performance Report"
+
+[UIPerformanceReport]
+PerformanceReport = "Performance Report"
+CycleNotificationModes = "Cycle Notification Modes"
+NotificationMode_Warning = "Warning"
+NotificationMode_Instant = "Warning - Instant"
+NotificationMode_Always = "Everytime"
+NotificationMode_Never = "Never"
+Unstaff = "Unstaff"
+ReportReady = "Virtual Range performance report is ready for you in the Training Center."
+
+[UIProfileListItem]
+Starting = "Starting"
+BeginTraining = "Begin Training."
+UnstaffUnit = "Unstaff"
+
+[UIFacility_StaffSlotVirtualRange]
+ConfirmEmptySlot = "STOP VIRTUAL RANGE TRAINING?"
+ConfirmEmptySlotWarning = "Do you want to stop %UNITNAME's training?\n\nWARNING: All training progress will be lost for this Training Cycle."
+
+[X2EventListener_VirtualRange]
+TrainingStatus = "Virtual Range"
+
+

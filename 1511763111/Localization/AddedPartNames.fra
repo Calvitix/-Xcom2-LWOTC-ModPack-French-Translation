@@ -1,0 +1,28 @@
+[X2DownloadableContentInfo_AddedPartNames]
+
+.TorsoTemplate="CX_PsiArmor_MaleTorso"
+.TorsoName="Psi Armour Torso"
+
+.TorsoTemplate="CX_EU_PsiArmor_FemaleTorso"
+.TorsoName="Psi Armour EU Torso"
+
+.TorsoTemplate="CX_EW_PsiArmor_FemaleTorso"
+.TorsoName="Psi Armour EW Torso"
+
+.LegsTemplate="CX_PsiArmor_MaleLegs"
+.LegsName="Psi Armour Legs"
+
+.LegsTemplate="CX_EW_PsiArmor_FemaleLegs"
+.LegsName="Psi Armour EW Legs"
+
+.LegsTemplate="CX_EU_PsiArmor_FemaleLegs"
+.LegsName="Psi Armour EU Legs"
+
+.ArmsTemplate="CX_PsiArmor_MaleArms"
+.ArmsName="Psi Armour Arms"
+
+.ArmsTemplate="CX_EW_PsiArmor_FemaleArms"
+.ArmsName="Psi Armour EW Arms"
+
+.ArmsTemplate="CX_EU_PsiArmor_FemaleArms"
+.ArmsName="Psi Armour EU Arms"

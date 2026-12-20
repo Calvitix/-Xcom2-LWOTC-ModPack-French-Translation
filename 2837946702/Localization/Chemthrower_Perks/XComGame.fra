@@ -1,0 +1,29 @@
+[PR_ToxicFuel X2AbilityTemplate]
+LocFriendlyName="Toxic Fuel"
+LocHelpText="Infuses your standard <Ability:BOUND_WEAPON_NAME/> attacks with a deadly neurotoxin that Poisons and Disorients enemies."
+LocLongDescription="Infuses your standard <Ability:BOUND_WEAPON_NAME/> attacks with a deadly neurotoxin that Poisons and Disorients enemies."
+LocPromotionPopupText="<Bullet/> Infuses your standard <Ability:BOUND_WEAPON_NAME/> attacks with a deadly neurotoxin that Poisons and Disorients enemies."
+
+[PR_BlisteringAcid X2AbilityTemplate]
+LocFriendlyName="Blistering Acid"
+LocHelpText="Infuses your standard <Ability:BOUND_WEAPON_NAME/> attacks with a blistering acid that applies Acid Burning and Bleeding to enemies."
+LocLongDescription="Infuses your standard <Ability:BOUND_WEAPON_NAME/> attacks with a blistering acid that applies Acid Burning and Bleeding to enemies."
+LocPromotionPopupText="<Bullet/> Infuses your standard <Ability:BOUND_WEAPON_NAME/> attacks with a blistering acid that applies Acid Burning and Bleeding to enemies."
+
+[PR_WarcrimeExpertise X2AbilityTemplate]
+LocFriendlyName="Warcrime Expertise"
+LocHelpText="Your standard <Ability:BOUND_WEAPON_NAME/> attacks are now non-turn ending."
+LocLongDescription="Your standard <Ability:BOUND_WEAPON_NAME/> attacks are now non-turn ending."
+LocPromotionPopupText="<Bullet/> Your standard <Ability:BOUND_WEAPON_NAME/> attacks are now non-turn ending."
+
+[PR_ArsonWatch X2AbilityTemplate]
+LocFriendlyName="Arson Watch"
+LocHelpText="Target an area in a cone. Take a reactionary Chemthrower attack against enemies that move or attack within the area. This attack can trigger while concealed and breaks concealment. Hits nearby enemies next to the target. This attack is not considered a reactionary attack."
+LocLongDescription="Target an area in a cone. Take a reactionary Chemthrower attack against enemies that move or attack within the area. This attack can trigger while concealed and breaks concealment. Hits nearby enemies next to the target. This attack is not considered a reactionary attack."
+LocPromotionPopupText="<Bullet/> Target an area in a cone. Take a reactionary Chemthrower attack against enemies that move or attack within the area.<br><Bullet/> This attack can trigger while concealed and breaks concealment.<br><Bullet/> Hits nearby enemies next to the target.<br><Bullet/> This attack is not considered a reactionary attack.<br><Bullet/> Sentinel and Rapid Reaction buff this attack despite it not being a reactionary attack."
+
+[PR_ArsonWatchShot X2AbilityTemplate]
+LocFriendlyName="Arson Watch Shot"
+LocHelpText="Target an area in a cone. Take a reactionary Chemthrower attack against enemies that move or attack within the area. This attack can trigger while concealed and breaks concealment. Hits nearby enemies next to the target. This attack is not considered a reactionary attack."
+LocLongDescription="Target an area in a cone. Take a reactionary Chemthrower attack against enemies that move or attack within the area. This attack can trigger while concealed and breaks concealment. Hits nearby enemies next to the target. This attack is not considered a reactionary attack."
+LocPromotionPopupText="<Bullet/> Target an area in a cone. Take a reactionary Chemthrower attack against enemies that move or attack within the area.<br><Bullet/> This attack can trigger while concealed and breaks concealment.<br><Bullet/> Hits nearby enemies next to the target.<br><Bullet/> This attack is not considered a reactionary attack.<br><Bullet/> Sentinel and Rapid Reaction buff this attack despite it not being a reactionary attack."

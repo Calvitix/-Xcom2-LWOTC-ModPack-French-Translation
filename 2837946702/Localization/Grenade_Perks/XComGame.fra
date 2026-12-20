@@ -1,0 +1,377 @@
+[PR_MasterEngineer X2AbilityTemplate]
+LocFriendlyName="Ingénieur chevronné"
+LocLongDescription="Une fois par tour, les capacités Grenade improvisée simple et Grenade improvisée avancée rendent les actions utilisées."
+LocHelpText="Une fois par tour, les capacités Grenade improvisée simple et Grenade improvisée avancée rendent les actions utilisées."
+LocPromotionPopupText="Une fois par tour, les capacités Grenade improvisée simple et Grenade improvisée avancée rendent les actions utilisées."
+
+[PRFreeBitterfrostGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade de givre mordant"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade de givre mordant à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade de givre mordant à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade de givre mordant à votre inventaire. <br><Bullet/> Devient une bombe de givre mordant après la recherche sur les grenades à plasma. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeBitterfrostGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade de givre mordant supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade de givre mordant à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade de givre mordant à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade de givre mordant à votre inventaire. <br><Bullet/> Devient une bombe de givre mordant après la recherche sur les grenades à plasma. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeBitterfrostGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade de givre mordant"
+LocLongDescription="Fabriquez une grenade de givre mordant à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade de givre mordant à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade de givre mordant à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>2</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une bombe de givre mordant après la recherche sur les grenades à plasma. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeSmokeGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade fumigène"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade fumigène à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade fumigène à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade fumigène à votre inventaire. <br><Bullet/> Devient une bombe fumigène après la recherche sur les bombes fumigènes. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeSmokeGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade fumigène supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade fumigène à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade fumigène à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade fumigène à votre inventaire. <br><Bullet/> Devient une bombe fumigène après la recherche sur les bombes fumigènes. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeSmokeGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade fumigène"
+LocLongDescription="Fabriquez une grenade fumigène à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade fumigène à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade fumigène à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>2</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une bombe fumigène après la recherche sur les bombes fumigènes. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeFragGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade à fragmentation"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade à fragmentation à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade à fragmentation à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade à fragmentation à votre inventaire. <br><Bullet/> Devient une grenade à plasma après la recherche sur les grenades à plasma. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeFragGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade à fragmentation supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade à fragmentation à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade à fragmentation à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade à fragmentation à votre inventaire. <br><Bullet/> Devient une grenade à plasma après la recherche sur les grenades à plasma. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeFragGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade à fragmentation"
+LocLongDescription="Fabriquez une grenade à fragmentation à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade à fragmentation à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade à fragmentation à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>2</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une grenade à plasma après la recherche sur les grenades à plasma. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeAcidGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade acide"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade acide à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade acide à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade acide à votre inventaire. <br><Bullet/> Devient une bombe acide après la recherche sur les bombes acides. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeAcidGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade acide supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade acide à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade acide à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade acide à votre inventaire. <br><Bullet/> Devient une bombe acide après la recherche sur les bombes acides. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeAcidGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade acide"
+LocLongDescription="Fabriquez une grenade acide à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade acide à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade acide à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une bombe acide après la recherche sur les bombes acides. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeEMPGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade IEM"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade IEM à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade IEM à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade IEM à votre inventaire. <br><Bullet/> Devient une bombe IEM après la recherche sur les bombes IEM. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeEMPGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade IEM supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade IEM à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade IEM à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade IEM à votre inventaire. <br><Bullet/> Devient une bombe IEM après la recherche sur les bombes IEM. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeEMPGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade IEM"
+LocLongDescription="Fabriquez une grenade IEM à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade IEM à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade IEM à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une bombe IEM après la recherche sur les bombes IEM. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeFirebomb X2AbilityTemplate]
+LocFriendlyName="Grenade incendiaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade incendiaire à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade incendiaire à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade incendiaire à votre inventaire. <br><Bullet/> Devient une bombe incendiaire après la recherche sur les bombes incendiaires. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeFirebomb2 X2AbilityTemplate]
+LocFriendlyName="Grenade incendiaire supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade incendiaire à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade incendiaire à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade incendiaire à votre inventaire. <br><Bullet/> Devient une bombe incendiaire après la recherche sur les bombes incendiaires. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeFirebomb X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade incendiaire"
+LocLongDescription="Fabriquez une grenade incendiaire à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade incendiaire à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade incendiaire à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une bombe incendiaire après la recherche sur les bombes incendiaires. <br><Bullet/> Grenade avancée : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeNeurotoxinGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade neurotoxique"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade neurotoxique à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade neurotoxique à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade neurotoxique à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeNeurotoxin2Grenade X2AbilityTemplate]
+LocFriendlyName="Grenade neurotoxique supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade neurotoxique à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade neurotoxique à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade neurotoxique à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeNeurotoxinGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade neurotoxique"
+LocLongDescription="Fabriquez une grenade neurotoxique à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade neurotoxique à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade neurotoxique à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade avancée : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeGasGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade au gaz"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade au gaz à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade au gaz à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade au gaz à votre inventaire. <br><Bullet/> Devient une bombe au gaz après la recherche sur les bombes au gaz. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeGasGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade au gaz supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade au gaz à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade au gaz à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade au gaz à votre inventaire. <br><Bullet/> Devient une bombe au gaz après la recherche sur les bombes au gaz. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeGasGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade au gaz"
+LocLongDescription="Fabriquez une grenade au gaz à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade au gaz à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade au gaz à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une bombe au gaz après la recherche sur les bombes au gaz. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeFlashbangGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade aveuglante"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade aveuglante à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade aveuglante à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade aveuglante à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeFlashbangGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade aveuglante supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade aveuglante à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade aveuglante à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade aveuglante à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeFlashbangGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade aveuglante"
+LocLongDescription="Fabriquez une grenade aveuglante à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade aveuglante à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade aveuglante à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>2</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeRadGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade radioactive"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade radioactive à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade radioactive à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade radioactive à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeRadGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade radioactive supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade radioactive à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade radioactive à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade radioactive à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeRadGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade radioactive"
+LocLongDescription="Fabriquez une grenade radioactive à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade radioactive à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade radioactive à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade avancée : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeMagGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade magnétique"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade magnétique à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade magnétique à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade magnétique à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeMagGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade magnétique supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade magnétique à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade magnétique à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade magnétique à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeMagGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade magnétique"
+LocLongDescription="Fabriquez une grenade magnétique à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade magnétique à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade magnétique à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeLaserGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade laser"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade laser à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade laser à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade laser à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeLaserGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade laser supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade laser à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade laser à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade laser à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeLaserGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade laser"
+LocLongDescription="Fabriquez une grenade laser à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade laser à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade laser à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade avancée : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeVortexGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade vortex"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade vortex à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade vortex à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade vortex à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeVortexGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade vortex supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade vortex à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade vortex à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade vortex à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeVortexGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade vortex"
+LocLongDescription="Fabriquez une grenade vortex à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade vortex à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade vortex à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade avancée : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeXCOMConcussionGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade à concussion"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade à concussion à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade à concussion à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade à concussion à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeXCOMConcussionGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade à concussion supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade à concussion à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade à concussion à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade à concussion à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeXCOMConcussionGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade à concussion"
+LocLongDescription="Fabriquez une grenade à concussion à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade à concussion à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade à concussion à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>2</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRFreeBlackFlameGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade de flamme noire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade de flamme noire à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade de flamme noire à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade de flamme noire à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeBlackFlameGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade de flamme noire supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade de flamme noire à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade de flamme noire à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade de flamme noire à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeBlackFlameGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade de flamme noire"
+LocLongDescription="Fabriquez une grenade de flamme noire à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade de flamme noire à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade de flamme noire à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>0</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade supérieure : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeXCOMControlGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade de contrôle"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade de contrôle à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade de contrôle à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade de contrôle à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeXCOMControlGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade de contrôle supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade de contrôle à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade de contrôle à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade de contrôle à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeXCOMControlGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade de contrôle"
+LocLongDescription="Fabriquez une grenade de contrôle à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade de contrôle à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade de contrôle à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>1</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade avancée : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeFrostBomb X2AbilityTemplate]
+LocFriendlyName="Bombe de givre"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> bombe de givre à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> bombe de givre à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> bombe de givre à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeFrostBombGrenade2 X2AbilityTemplate]
+LocFriendlyName="Bombe de givre supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> bombe de givre à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> bombe de givre à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> bombe de givre à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeFrostBomb X2AbilityTemplate]
+LocFriendlyName="Improviser une bombe de givre"
+LocLongDescription="Fabriquez une bombe de givre à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une bombe de givre à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une bombe de givre à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>0</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Grenade supérieure : coûte <font color='#53B45E'>2</font> actions à fabriquer et met fin au tour."
+
+[PRFreeAPGrenade X2AbilityTemplate]
+LocFriendlyName="Grenade perforante"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade perforante à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade perforante à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade perforante à votre inventaire. <br><Bullet/> Devient une grenade en alliage après la recherche sur les grenades à plasma. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRFreeAPGrenade2 X2AbilityTemplate]
+LocFriendlyName="Grenade perforante supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> grenade perforante à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> grenade perforante à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> grenade perforante à votre inventaire. <br><Bullet/> Devient une grenade en alliage après la recherche sur les grenades à plasma. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[ImprovisePRFreeAPGrenade X2AbilityTemplate]
+LocFriendlyName="Improviser une grenade perforante"
+LocLongDescription="Fabriquez une grenade perforante à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Fabriquez une grenade perforante à partir de matériaux récupérés. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Fabriquez une grenade perforante à partir de matériaux récupérés. <br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s). <br><Bullet/> Utilisable <font color='#53B45E'>2</font> fois par mission. Obtient une charge supplémentaire aux grades de sergent et de sergent-chef. <br><Bullet/> Devient une grenade en alliage après la recherche sur les grenades à plasma. <br><Bullet/> Grenade simple : coûte <font color='#53B45E'>1</font> action à fabriquer et met fin au tour."
+
+[PRPA_StunMineMk1 X2AbilityTemplate]
+LocFriendlyName="Mine paralysante Pathfinder"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRPA_StunMineMk2 X2AbilityTemplate]
+LocFriendlyName="Mine paralysante Pathfinder supplémentaire"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PRPA_StunMineMk3 X2AbilityTemplate]
+LocFriendlyName="Mine paralysante Pathfinder gratuite"
+LocLongDescription="Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>1</font> mine paralysante Pathfinder à votre inventaire. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoute aucun poids à l'équipement."
+
+[PR_FireRocketLauncher X2AbilityTemplate]
+LocFriendlyName="PR_FireRocketLauncher"
+LocHelpText="PR_FireRocketLauncher"
+LocLongDescription="PR_FireRocketLauncher"
+LocPromotionPopupText="<Bullet/> PR_FireRocketLauncher"
+
+[PR_MasterOfImprov X2AbilityTemplate]
+LocFriendlyName="Maître de l'improvisation"
+LocLongDescription="Chaque fois que vous utilisez une capacité Grenade improvisée ou Roquette improvisée, vous fabriquez une grenade ou une roquette supplémentaire."
+LocHelpText="Chaque fois que vous utilisez une capacité Grenade improvisée ou Roquette improvisée, vous fabriquez une grenade ou une roquette supplémentaire."
+LocPromotionPopupText="<Bullet/> Chaque fois que vous utilisez une capacité Grenade improvisée ou Roquette improvisée, vous fabriquez une grenade ou une roquette supplémentaire."
+
+[PR_TripleFreeFrag X2AbilityTemplate]
+LocFriendlyName="IED de récupération"
+LocLongDescription="Ajoute <font color='#53B45E'>3</font> grenades à fragmentation à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>3</font> grenades à fragmentation à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>3</font> grenades à fragmentation à votre inventaire. <br><Bullet/> Deviennent des grenades à plasma après la recherche sur les grenades à plasma. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoutent aucun poids à l'équipement."
+
+[PR_TripleFreeAcid X2AbilityTemplate]
+LocFriendlyName="Débris corrosifs"
+LocLongDescription="Ajoute <font color='#53B45E'>3</font> grenades acides à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>3</font> grenades acides à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>3</font> grenades acides à votre inventaire. <br><Bullet/> Deviennent des bombes acides après la recherche sur les bombes acides. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoutent aucun poids à l'équipement."
+
+[PR_TripleFreeFirebomb X2AbilityTemplate]
+LocFriendlyName="Matériaux inflammables"
+LocLongDescription="Ajoute <font color='#53B45E'>3</font> grenades incendiaires à votre inventaire."
+LocHelpText="Ajoute <font color='#53B45E'>3</font> grenades incendiaires à votre inventaire."
+LocPromotionPopupText="<Bullet/> Ajoute <font color='#53B45E'>3</font> grenades incendiaires à votre inventaire. <br><Bullet/> Deviennent des bombes incendiaires après la recherche sur les bombes incendiaires. <br><Bullet/> Les compétences Kit complet et similaires n'augmentent pas le nombre de grenades ajoutées. <br><Bullet/> N'ajoutent aucun poids à l'équipement."

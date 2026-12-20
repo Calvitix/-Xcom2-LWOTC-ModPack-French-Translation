@@ -1,0 +1,2 @@
+[X2Ability_LootHunterAxe]
+AxeMessage="Recoved <XGParam:StrValue0/!AbilityName/> for <XGParam:StrValue1/!ItemName/>"

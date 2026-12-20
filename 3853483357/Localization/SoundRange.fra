@@ -1,0 +1,7 @@
+[UIArmory_LoadoutItemTooltip_SoundRange]
+; Armoury card of a weapon that keeps its full noise at the soldier and also lobs shells (the SPARK's Artillery Cannon): three rows.
+; Row 1: every shot that is not a lobbed shell (ordinary shot, overwatch, shells aimed at a unit, cone shells).
+m_strSoundOtherShots="SOUND, OTHER SHOTS"
+; Rows 2 and 3: a lobbed shell - the small noise where it is fired, the big noise where it bursts.
+m_strSoundLobLaunch="LOBBED: AT LAUNCH"
+m_strSoundLobImpact="LOBBED: AT IMPACT"

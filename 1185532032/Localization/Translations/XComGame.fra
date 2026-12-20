@@ -1,0 +1,5 @@
+[AssaultRifle_Central_Avatar X2WeaponTemplate]
+FriendlyName="Fusil de combat polyvalent"
+FriendlyNamePlural="Fusil de combat polyvalent"
+BriefSummary="Fusil d'assaut personnalisé fabriqué pour l'officier Bradford avec de l'armement de haute qualité récupéré."
+TacticalText="<Bullet/> Sans un entraînement spécifique, un tir avec l'arme principale met fin au tour d'un soldat."

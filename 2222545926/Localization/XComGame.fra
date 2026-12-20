@@ -1,0 +1,369 @@
+;*******************************************************************************************
+;  FILE:   Psionics Ex Machina. int                                 
+;  
+;	File created	25/08/22    09:45
+;	LAST UPDATED    25/08/22    11:57
+;
+;*******************************************************************************************
+
+;========================================================
+;   ADJUSTMENTS TO BASE GAME DESCRIPTIONS
+;========================================================
+[Psionics X2TechTemplate]
+DisplayName="Psionics Ex Machina"
+Summary="Bien que nous les ayons déjà vus manier des pouvoirs psioniques, nos récentes rencontres avec les extraterrestres nous ont vraiment montré comment ils sont capables de manipuler habilement le flux d'énergie psionique et de l'utiliser à leur avantage. Si nous pouvions la maîtriser aussi bien qu'eux, les applications potentielles dans ce domaine seraient illimitées. Plus d'expériences requises."
+CodeName="Cloista Geller"
+LongDescription="En examinant de près les moyens utilisés par les extraterrestres pour exploiter et manier l'énergie psionique, je crois que nous avons de bonnes chances d'avoir plus qu'assez de candidats viables pour servir d'agents psi. Cependant, avec les capacités psioniques avancées que nous avons observées chez les différentes espèces extraterrestres sur le terrain, cela pourrait ne pas être suffisant. Pour préparer la nouvelle classe de soldats, j'ai utilisé la puce prélevée sur le commandant pour étudier la technologie nécessaire pour concentrer et détourner l'énergie psionique. En combinant cela avec l'inspection des Amplis Psi des prêtres de l'ADVENT, j'ai été capable d'inverser les schémas pour le XCOM. Cependant, l'Ampli Psi du XCOM s'est avéré insuffisant même dans les mains de candidats psioniques forts. Avec le temps, le Meld de l'invasion s'est cristallisé et son pouvoir est devenu inerte. On peut le trouver dans sa nouvelle forme sous forme de ce qui ressemble à des pierres précieuses. Une vieille installation rouillée contenait des documents que nous avons découverts et nous avons découvert qu'il est également fusionné aux corps des résidents à long terme des zones perdues, et peut être récolté sur eux. J'ai appelé cette nouvelle forme le "Gemlike Energised Meld" (GEM). C'était une découverte purement accidentelle, mais la substance semble réagir fortement à nos amplis Psi, ce sera donc notre nouvelle méthode pour acquérir des pouvoirs psioniques. J'ai aussi réalisé que le GEM est le conduit parfait pour l'énergie psionique et qu'il pourrait s'insérer directement dans nos Amplis Psi. Certains de ces GEMs deviendraient très instables et nécessiteraient un cadre plus restrictif. Heureusement, l'intégration du GEM dans un stimulateur de combat personnel et son insertion directe dans l'esprit de nos soldats est un bon moyen de stabiliser ces puissants pouvoirs psioniques passifs. Bien que le potentiel d'effets secondaires négatifs soit élevé, je prévois la possibilité que nos soldats soient capables de pousser leurs nouveaux pouvoirs au-delà des limites de ce que nous pourrions considérer comme sûr. L'utilisation des pouvoirs psioniques est une expérience mentalement épuisante pour la plupart des gens, mais les Templiers semblent les utiliser sans trop d'efforts. Des tests sur le terrain sont nécessaires, commandant.\NR. Tygan."
+
+[PsiAmp_CV X2WeaponTemplate]
+FriendlyName="Amplificateur Psi de base".
+FriendlyNamePlural="Amplificateur psionique de base".
+BriefSummary="Cette version de l'amplificateur psionique canalise l'énergie psionique de l'utilisateur, permettant ainsi à nos agents d'effectuer des attaques psioniques. Des amplificateurs psioniques plus avancés peuvent augmenter la force psionique de l'agent et l'efficacité de ses capacités. A Psionic Amplifier offers little on it's own, allowing our Operatives to Syphon Will. They require additional GEMs to fully unlock the Operatives focus and potential."
+TacticalText="<Bullet/> Un Amplificateur Psi permet aux Opérateurs d'exécuter leurs capacités psioniques.</n<Bullet/> Les Amplificateurs Psi plus avancés peuvent augmenter la force psionique de l'Opérateur, et l'efficacité de certaines capacités.</br><Bullet> Un Amplificateur Psionique offre peu de choses en soi, permettant à nos Opérateurs de Syphoner la Volonté. Ils nécessitent des GEMs supplémentaires pour libérer pleinement la concentration et le potentiel de l'Opérateur."
+AbilityDescName="Amplificateur psionique"
+
+[PsiAmp_MG X2WeaponTemplate]
+FriendlyName="Amplificateur psionique Avancé"
+FriendlyNamePlural="Amplificateur psionique Avancés"
+BriefSummary="Cette version évoluée de l'amplificateur psionique canalise l'énergie psionique de l'utilisateur de manière beaucoup plus claire, permettant une plus grande offensive psionique chez nos agents. L'offensive psi et les dégâts d'attaque psionique de certaines capacités sont améliorés lorsqu'on porte cet amplificateur avancé.</br><Bullet>Un amplificateur psionique offre peu de choses en soi, permettant à nos Opérateurs de syphonner la volonté. Ils nécessitent des GEM supplémentaires pour libérer pleinement la concentration et le potentiel des opérateurs."
+TacticalText="<Bullet/> L'Amplificateur psionique avancé augmente l'attaque psionique d'un opérateur.</b><Bullet/> L'attaque psi détermine la puissance de plusieurs de vos capacités psychiques.</b> L'Amplificateur psionique avancé augmente également les dégâts infligés par de nombreuses attaques psioniques.</b><Bullet> Un Amplificateur psionique offre peu de choses en soi, permettant à nos opérateurs de syphonner la volonté. Ils nécessitent des GEM supplémentaires pour libérer pleinement la concentration et le potentiel des opérateurs."
+AbilityDescName="Amplificateur psionique"
+
+[PsiAmp_BM X2WeaponTemplate]
+FriendlyName="Amplificateur psionique Alien"
+FriendlyNamePlural="Amplificateur psioniques Aliens"
+BriefSummary="BriefSummary="Cette version évoluée de l'amplificateur psionique incorpore des artefacts provenant du puissant alien \"Gardien\" que nous avons rencontrés. Il mettra nos opérateurs expérimentés au même niveau que les forces psioniques les plus puissantes des aliens.</br><Bullet>Un amplificateur psionique n'offre pas grand-chose en soi, permettant à nos opérateurs de syphonner la volonté. Ils nécessitent des GEMs supplémentaires pour libérer pleinement la concentration et le potentiel des opérateurs."
+TacticalText="<Bullet/> Cet Amplificateur Psionique Alien augmente l'Offensive Psionique d'un Opérateur.</b><Bullet/> L'Offensive Psionique détermine la puissance de plusieurs de vos capacités psychiques.</b> L'Amplificateur psionique Alien augmente également les dégâts infligés par de nombreuses attaques psioniques.</b><Bullet> Un Amplificateur Psionique offre peu de choses en soi, permettant à nos Opérateurs de Syphonner la Volonté. Ils nécessitent des GEMs supplémentaires pour libérer pleinement la concentration et le potentiel des opérateurs."
+AbilityDescName="Amplificateur psionique"
+
+[TargetDefinition X2AbilityTemplate]
+LocFriendlyName="Définition de la cible"
+LocLongDescription="Toute unité vue par cette <Ability:ClassName/> reste visible en permanence."
+LocHelpText="Toute unité vue par cette <Ability:ClassName/> reste visible en permanence."
+LocPromotionPopupText="<Bullet/> Le repérage avec cette <Ability:ClassName/> permettra de suivre les ennemis même s'ils entrent dans le brouillard de guerre.<br/>"
+
+[TargetDefinitionPassive X2AbilityTemplate]
+LocFriendlyName="Définition de la cible"
+LocLongDescription="Toute unité vue par cette <Ability:ClassName/> reste visible en permanence."
+LocHelpText="Toute unité vue par cette <Ability:ClassName/> reste visible en permanence."
+
+[PaleHorse X2AbilityTemplate]
+LocFriendlyName="Récolte de l'âme"
+LocLongDescription="Les tirs mortels augmentent les chances de crit de <Ability:SOULHARVESTCRIT/>, jusqu'à un maximum de <Ability:SOULHARVESTMAX/>."
+LocHelpText="Les tirs mortels augmentent les chances d'obtenir un crit de <Ability:SOULHARVESTCRIT/>, jusqu'à un maximum de <Ability:SOULHARVESTMAX/>."
+LocFlyoverText="Récolte de l'âme"
+-LocPromotionPopupText="<Bullet/> S'applique uniquement aux tirs effectués avec le fusil Vektor.<br/>"
++LocPromotionPopupText="<Bullet/> S'applique uniquement aux tirs effectués avec un fusil, un fusil à pompe, un canon, un fusil de sniper, un bullpup, un fusil Vektor ou un fusil SPARK.<br/>"
+
+[Fuse X2AbilityTemplate]
+LocFriendlyName="Mèche"
+LocLongDescription="Si un ennemi porte des explosifs, ils peuvent être déclenchés à distance par l'Opérateur Psi. \n La mèche a un temps de recharge basé sur le niveau de l'ampli."
+LocHelpText="Si un ennemi porte des explosifs, ils peuvent être déclenchés à distance par l'Opérateur Psi. \n La mèche a un temps de recharge basé sur le niveau de l'ampli."
+LocFlyOverText="Mèche"
+LocPromotionPopupText="<Bullet/> La mèche a un temps de recharge basé sur le niveau de l'ampli."
+
+;========================================================
+;   NEW ITEMS - PSI PCS AND GEMS
+;========================================================
+
+;PCS and GEMS now dynamically copy their attached ability texts and promotion popup text and any pre-req abilities, eg soulfire + soulsteal
+
+[InertMeld X2ItemTemplate]
+FriendlyName="<font color = '#b6b3e3'>MÉLÉE cristallisée</font>"
+FriendlyNamePlural="<font color = '#b6b3e3'>MÉLÉE cristallisée</font>"
+BriefSummary="Un Morceau de MÉLÉE dans un état cristallisé et inerte. Les forces ADVENT semblent avoir pour instruction de récupérer des échantillons chaque fois qu'elles en trouvent. Notre premier échantillon a été utilisé comme presse-papier dans le laboratoire du Dr. Tygan."
+TacticalText="Un Morceau de MÉLÉE dans un état cristallisé et inerte. Les forces ADVENT semblent avoir pour instruction de récupérer des échantillons chaque fois qu'elles en trouvent. Notre premier échantillon a été utilisé comme presse-papier dans le laboratoire du Dr. Tygan."
+TinySummary="<font color = '#b6b3e3'>MÉLÉE cristallisée</font>"
+LootTooltip="Un Morceau de MÉLÉE dans un état cristallisé et inerte."
+;;Shows up in the resources bar with the below name
+AbilityDescName = "<font color = '#b6b3e3'>MÉLÉE</font>"
+
+;========================================================
+;   NEW ABILITIES - FOR THE COMBAT INTELLIGENCE GRADING
+;========================================================
+
+;Actually used for abilities that could not be converted
+[PexM_Meld X2AbilityTemplate]
+LocFriendlyName="MÉLÉE cristallisée"
+LocLongDescription="Un Morceau de MÉLÉE dans un état cristallisé et inerte."
+LocHelpText="Morceau de MÉLÉE à l'état cristallisé et inerte."
+LocPromotionPopupText="Morceau de MÉLÉE à l'état cristallisé et inerte."
+LootTooltip="Morceau de MÉLÉE à l'état cristallisé et inerte."
+LocFlyOverText=""
+
+;ACTIVE ABILITIES
+[PexM_SyphonWill X2AbilityTemplate]
+LocFriendlyName="Syphonner la volonté"
+LocLongDescription="Cette capacité psionique de base permet à une unité de transférer de la volonté. Il s'agit d'un transfert symbiotique entre la cible et le lanceur.\nEntre <Ability:PexMSyphonWillMin/>% et <Ability:PexMSyphonWillMax/>% de Volonté maximal est drainé et gagné. Cette capacité a un temps de recharge dynamique basé sur le niveau de l'ampli."
+LocPromotionPopupText="Cette capacité psionique de base permet à une unité de transférer de la volonté.<br/>Il s'agit d'un transfert symbiotique entre la cible et le lanceur.<br/>Entre <Ability:PexMSyphonWillMin/>% et <Ability:PexMSyphonWillMax/>% de Volonté maximal est drainé et gagné. Cette capacité a un temps de recharge dynamique basé sur le niveau de l'Amp."
+LocHelpText="Cette capacité psionique de base permet à une unité de gagner de la volonté de transfert.\NEntre <Ability:PexMSyphonWillMin/>% et <Ability:PexMSyphonWillMax/>% de la volonté maximale est drainée et gagnée."
+
+[RapidPsionics_STD X2AbilityTemplate]
+LocFriendlyName="Clarté d'esprit"
+LocLongDescription="Cette <Ability:ClassName/> est entraînée à contrôler ses capacités psioniques. Gagne une utilisation gratuite d'une compétence psionique et rembourse tous les cooldowns, charges et coûts psioniques. Rafraîchissant mentalement. Doit être paramétré/utilisé avant de faire quoi que ce soit d'autre, mais constitue une action gratuite.\NEntre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de la Volonté maximale".
+LocPromotionPopupText="Cette <Ability:ClassName/> a subi une gradation poussée pour les aider à contrôler leurs capacités psioniques. Grâce à la méditation, ils peuvent faire le vide dans leur esprit et recentrer leurs capacités psioniques. Rafraîchissant mentalement. Doit être paramétré/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre.\NEntre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de la volonté maximale".
+LocHelpText="Refocus les capacités psioniques de l'unité. La prochaine compétence psionique utilisée est gratuite.\NClarté mental, mais peut induire un petit coma.\NIl doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action gratuite.\NEntre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de la volonté maximale est gagné lors de l'utilisation"
+LocFlyOverText="Dios Ex: Standard"
+
+[RapidPsionics_AVG X2AbilityTemplate]
+LocFriendlyName="Clarté d'esprit"
+LocLongDescription="Cette <Ability:ClassName/> est entraîné à contrôler ses capacités psioniques. Gagne une utilisation gratuite d'une compétence psionique et rembourse tous les cooldowns, charges et coûts psioniques. Rafraîchissement mental. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocPromotionPopupText="Cette <Ability:ClassName/> a subi une formation poussée pour l'aider à contrôler ses capacités psioniques. Grâce à la méditation, ils peuvent vider leur esprit et recentrer leurs capacités psioniques. Rafraîchissant mentalement. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocHelpText="Recentre les capacités psioniques de l'unité. La prochaine compétence psionique utilisée est gratuite. Rafraîchissant mentalement, mais peut provoquer un petit coma. avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale est acquis lors de l'utilisation"
+LocFlyOverText="Dios Ex: Average"
+
+[RapidPsionics_GIF X2AbilityTemplate]
+LocFriendlyName="Clarté d'esprit"
+LocLongDescription="Cette <Ability:ClassName/> est entraîné à contrôler ses capacités psioniques. Gagne une utilisation gratuite d'une compétence psionique et rembourse tous les cooldowns, charges et coûts psioniques. Rafraîchissement mental. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocPromotionPopupText="Cette <Ability:ClassName/> a subi une formation poussée pour l'aider à contrôler ses capacités psioniques. Grâce à la méditation, ils peuvent vider leur esprit et recentrer leurs capacités psioniques. Rafraîchissant mentalement. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocHelpText="Recentre les capacités psioniques de l'unité. La prochaine compétence psionique utilisée est gratuite. Rafraîchissant mentalement, mais peut provoquer un petit coma. avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale est acquis lors de l'utilisation"
+LocFlyOverText="Dios Ex: Gifted"
+
+[RapidPsionics_GEN X2AbilityTemplate]
+LocFriendlyName="Clarté d'esprit"
+LocLongDescription="Cette <Ability:ClassName/> est entraîné à contrôler ses capacités psioniques. Gagne une utilisation gratuite d'une compétence psionique et rembourse tous les cooldowns, charges et coûts psioniques. Rafraîchissement mental. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocPromotionPopupText="Cette <Ability:ClassName/> a subi une formation poussée pour l'aider à contrôler ses capacités psioniques. Grâce à la méditation, ils peuvent vider leur esprit et recentrer leurs capacités psioniques. Rafraîchissant mentalement. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocHelpText="Recentre les capacités psioniques de l'unité. La prochaine compétence psionique utilisée est gratuite. Rafraîchissant mentalement, mais peut provoquer un petit coma. avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale est acquis lors de l'utilisation"
+LocFlyOverText="Dios Ex: Genius"
+
+[RapidPsionics_SAV X2AbilityTemplate]
+LocFriendlyName="Clarté d'esprit"
+LocLongDescription="Cette <Ability:ClassName/> est entraîné à contrôler ses capacités psioniques. Gagne une utilisation gratuite d'une compétence psionique et rembourse tous les cooldowns, charges et coûts psioniques. Rafraîchissement mental. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocPromotionPopupText="Cette <Ability:ClassName/> a subi une formation poussée pour l'aider à contrôler ses capacités psioniques. Grâce à la méditation, ils peuvent vider leur esprit et recentrer leurs capacités psioniques. Rafraîchissant mentalement. Doit être réglé/utilisé avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale"
+LocHelpText="Recentre les capacités psioniques de l'unité. La prochaine compétence psionique utilisée est gratuite. Rafraîchissant mentalement, mais peut provoquer un petit coma. avant de faire quoi que ce soit d'autre, mais c'est une action libre. Entre <Ability:PexMClarityWillMin/>% et <Ability:PexMClarityWillMax/>% de volonté maximale est acquis lors de l'utilisation"
+LocFlyOverText="Dios Ex: Savant"
+
+;PASSIVE ABILITIES
+[PexM_TestBoost_Std X2AbilityTemplate]
+LocFriendlyName="Grade Psionique I"
+LocLongDescription="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+LocPromotionPopupText="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. </br><Bullet> Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. </br><Bullet> Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+
+[PexM_TestBoost_Avg X2AbilityTemplate]
+LocFriendlyName="Grade Psionique II"
+LocLongDescription="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+LocPromotionPopupText="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. </br><Bullet> Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. </br><Bullet> Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+
+[PexM_TestBoost_Gif X2AbilityTemplate]
+LocFriendlyName="Grade Psionique III"
+LocLongDescription="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+LocPromotionPopupText="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. </br><Bullet> Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. </br><Bullet> Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+
+[PexM_TestBoost_Gen X2AbilityTemplate]
+LocFriendlyName="Grade Psionique IV"
+LocLongDescription="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+LocPromotionPopupText="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. </br><Bullet> Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. </br><Bullet> Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+
+[PexM_TestBoost_Sav X2AbilityTemplate]
+LocFriendlyName="Grade Psionique V"
+LocLongDescription="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+LocPromotionPopupText="Cette <Ability:ClassName/> a passé l'évaluation psi et a débloqué sa puissance psionique intérieure, recevant une augmentation de l'attaque psi. </br><Bullet> Ce boost se traduit par la possibilité de recentrer rapidement leur potentiel psionique. </br><Bullet> Can use psionic rifles, si XCOM les a. Ils peuvent utiliser des fusils psioniques, si XCOM en dispose et si leur formation de classe permet l'utilisation d'armes primaires à distance (à l'exception des pistolets). and their class training allows the use of ranged primary weapons (excluding pistols)."
+
+;Used for ERREURs in ability gifted by combat intelligence
+[PexM_TestBoost_Err X2AbilityTemplate]
+LocFriendlyName="<font color = '#6A1616'> ! ERREUR ! </font>"
+LocLongDescription="<font color = '#6A1616'> ! ERREUR ! </font>\nVous ne devriez pas lire ceci. Contactez l'auteur du mod avec une description des événements qui ont conduit à ce bug, des logs de lancement et des captures d'écran. <br />"<font color = '#6A1616'> ! ERREUR ! </font>"
+LocHelpText="<font color = '#6A1616'> ! ERREUR ! </font>\nVous ne devriez pas lire ceci. Contactez l'auteur du mod avec une description des événements qui ont conduit à ce bug, des logs de lancement et des captures d'écran. <br />"<font color = '#6A1616'> ! ERREUR ! </font>"
+LocPromotionPopupText="<font color = '#6A1616'> ! ERREUR ! </font>\nVous ne devriez pas lire ceci. Contactez l'auteur du mod avec une description des événements qui ont conduit à ce bug, des logs de lancement et des captures d'écran. <br />"<font color = '#6A1616'> ! ERREUR ! </font>"
+LootTooltip="<font color = '#6A1616'> ! ERREUR ! </font>"
+LocFlyOverText="<font color = '#6A1616'> ! ERREUR ! </font>"
+
+;========================================================
+;   NEW 'PEXM CHAMBER' TECHS
+;========================================================
+
+[Tech_PexM_PCS X2TechTemplate]
+DisplayName="SPC Psionique"
+Summary="En travaillant avec une substance cristalline extraterrestre provenant de l'invasion, nous avons découvert qu'elle pouvait être utilisée comme un conduit pour les énergies psioniques. Nous pouvons essayer d'activer les propriétés dormantes du Gemlike Energised Meld, ou GEM. Certains de ces GEM deviennent très instables, mais en les intégrant dans un cadre de stimulation de combat personnel, nous pouvons créer une stimulation de combat psionique stable. Bien que je ne puisse pas prédire ce qui en sortira exactement. \N- Tygan"
+
+[Tech_PexM_GEMS X2TechTemplate]
+DisplayName="GEM Psionique"
+Summary="En travaillant avec une substance cristalline extraterrestre provenant de l'invasion, nous avons découvert qu'elle pouvait être utilisée comme un conduit pour les énergies psioniques. Nous pouvons essayer d'activer les propriétés dormantes du Gemlike Energised Meld, ou GEM. Bien que je ne puisse pas prédire ce qui en sortira exactement. \N- Tygan"
+
+[Tech_PexM_CONVERT X2TechTemplate]
+DisplayName="Extraction de MELD"
+Summary="Commandant, je pense que nous avons découvert la vraie raison pour laquelle ADVENT envoie des escouades d'extermination dans les villes abandonnées. Il semble qu'ils récoltent le MÉLÉE cristallisée qui a été fusionné dans les corps des résidents et des êtres qui ont passé beaucoup de temps autour des capsules d'invasion. Si vous pouvez collecter assez de cadavres, nous devrions pouvoir en récolter pour notre propre usage. \N- Tygan"
+UnlockedDescription="Extrait <XGParam:StrValue0/!Quantity/> MELD"
+
+[Tech_PexM_Amps_Advanced X2TechTemplate]
+DisplayName="Étude psionique avancée"
+Summary="Une étude approfondie peut être réalisée sur les amplificateurs psioniques utilisés par les forces du prêtre ADVENT. Cela permettra à Shen de construire des amplificateurs plus avancés qui utilisent une meilleure gestion de la puissance. Grâce à ces techniques d'application avancées, il sera possible d'utiliser plus de GEM et d'augmenter la capacité des unités à concentrer leur attaque psionique. \N- Tygan"
+
+[Tech_PexM_Amps_Alien X2TechTemplate]
+DisplayName="Étude psionique éthérée"
+Summary="Une étude approfondie peut être réalisée sur les conduits psioniques de la coquille du gardien de porte. Cela permettra à Shen de construire des amplis "extraterrestres" plus performants qui utilisent une meilleure gestion de l'énergie. Grâce à ces techniques d'application améliorées, il sera possible d'utiliser plus de GEM et d'augmenter la capacité des unités à concentrer leur attaque psionique. \N- Tygan"
+
+;========================================================
+;   NEW FACILITY STUFFS - SEE ALSO MOD.INT
+;========================================================
+
+[PexMChamber X2FacilityTemplate]
+DisplayName="Psionique Experimentaux"
+CompletedSummary="Nous disposons désormais d'une installation dédiée à la production de composants psioniques. Nouveaux emplacements disponibles pour le personnel - Psionique expérimentale"
+Summary="Cette Psi Le laboratoire vous permettra de créer de puissants équipements psioniques. Nos soldats peuvent compléter leur entraînement standard par une épreuve mentale intense qui leur permettra d'affiner leur maîtrise de la psionique.."
+CantBeRemovedText="A des projets en cours"
+
+[PexMChamber_SecondCell X2FacilityUpgradeTemplate]
+DisplayName="Espace de travail convergent"
+FacilityName="Psionique Expérimentaux"
+Summary="Ajoutez un autre espace à la Psionique expérimentale, permettant au personnel de se concentrer sur la fabrication d'équipement psionique."
+
+[PexMChamber_TrainingCell X2FacilityUpgradeTemplate]
+DisplayName="Psionique de Gollop"
+FacilityName="Psionique Expérimentaux"
+Summary="Ajouter une autre zone à Psionique Expérimentaux, permettant un espace supplémentaire pour les soldats d'évaluer leur potentiel psionique et d'obtenir une augmentation de l'offensive psionique correspondant à leur intelligence innée, peut leur permettre d'équiper toute arme psionique unique que nous développons."
+
+[PexMChamberStaffSlot_Sci X2StaffSlotTemplate]
+EmptyText="OUVERT : SCIENTIFIQUE REQUIS"
+BonusEmptyText="Diminue le temps des projets Psi."
+BonusText="TEMPS DE PROJET -%AVENGERBONUS%"
+FilledText="La connaissance de la recherche psionique de %UNITNAME% augmente le taux de production des projets psioniques !"
+LockedText="VERROUILLÉ : ACHAT D'UNE MISE À NIVEAU"
+
+[PexMChamberStaffSlot_Eng X2StaffSlotTemplate]
+EmptyText="OPEN: INGÉNIEUR REQUIS"
+BonusEmptyText="Diminue le temps des projets Psi."
+BonusText="TEMPS DE PROJET -%AVENGERBONUS%"
+FilledText="Les connaissances en ingénierie psionique de %UNITNAME% augmentent le taux de production des projets psioniques !"
+LockedText="VERROUILLÉ : ACHAT MISE À NIVEAU"
+
+[PexMChamberStaffSlot_Sol X2StaffSlotTemplate]
+EmptyText="OUVERT : SOLDAT REQUIS"
+BonusEmptyText="EVALUATION : PSIONIQUE"
+BonusText="EVALUATION : PSIONIQUE"
+FilledText="subit une évaluation psionique intense."
+LockedText="VERROUILLÉ : ACHAT MISE À NIVEAU"
+
+;========================================================
+;   NEW BREAKTHROUGH TECHS
+;========================================================
+
+[BreakthroughPsiAmpWeaponUpgrade X2TechTemplate]
+DisplayName="Amplificateurs psioniques modulaires"
+Summary="Un nouveau système de châssis pour nos amplificateurs psioniques nous a permis d'insérer un emplacement d'amélioration GEM supplémentaire.."
+
+[BreakthroughPexMChamberCostReduction X2TechTemplate]
+DisplayName="Construction psionique"
+Summary="Les améliorations apportées au confinement de l'énergie psionique non liée réduiront désormais le coût de construction du laboratoire psionique de 1,5 million d'euros. %VALUE%."
+
+[BreakthroughPexMChamberSecondCellCostReduction X2TechTemplate]
+DisplayName="Construction d'un espace de travail convergent"
+Summary="Avec du temps et de l'équipement dédiés, nous pouvons nettoyer la zone arrière du Laboratoire psionique à un coût réduit de %VALUE%."
+
+[BreakthroughPexMChamberTrainingCellCostReduction X2TechTemplate]
+DisplayName="Construction psionique de Gollop"
+Summary="En y consacrant du temps et de l'équipement, nous pouvons dégager la zone latérale du Laboratoire psionique à un coût réduit de %VALUE%."
+
+;========================================================
+;   NEW POI FOR MELD
+;========================================================
+
+[Reward_Meld X2RewardTemplate]
+DisplayName="MÉLÉE cristallisée"
+RewardDetails="Nous avons trouvé une cachette de MELD. Nous n'avons aucune idée de la raison pour laquelle elle se trouvait ici, elle était dans un vieux conteneur rouillé."
+
+[POI_Meld X2PointOfInterestTemplate]
+DisplayNames[0]="MÉLÉE cristallisée"
+DisplayNames[1]="MÉLÉE cristallisée"
+DisplayNames[2]="MÉLÉE cristallisée"
+
+CompletedSummaries[0]="Une réserve de MELD a été trouvée ici."
+CompletedSummaries[1]="Une réserve de MELD a été trouvée ici."
+CompletedSummaries[2]="Un approvisionnement en MELD a été trouvé ici."
+
+POIImages[0]="img:///UILibrary_StrategyImages.X2StrategyMap.POI_DeadAdvent"
+POIImages[1]="img:///UILibrary_StrategyImages.X2StrategyMap.POI_StolenGoods"
+POIImages[2]="img:///UILibrary_StrategyImages.X2StrategyMap.POI_Bonfire"
+
+;========================================================
+;   NEW COVERT ACTION FOR MELD 
+;========================================================
+
+[CovertAction_GatherMeld X2CovertActionTemplate]
+ActionObjective="Collecte de MELD"
+
+[CovertAction_GatherMeld_Narrative_Skirmishers X2CovertActionNarrativeTemplate]
+ActionName="Collecte de MELD"
+ActionPreNarrative="Mon espèce a encore des souvenirs du temps passé au service des Anciens. Grâce à ces connaissances, nous pourrions être en mesure de collecter du MELD, mais nous aurons besoin de votre aide si nous voulons réussir."
+ActionPostNarrative="Nous avons beaucoup appris sur la collecte de cette substance."
+
+[CovertAction_GatherMeld_Narrative_Reapers X2CovertActionNarrativeTemplate]
+ActionName="Collecte de MELD"
+ActionPreNarrative="Mon peuple a le nez pour les bonnes informations, entre autres choses. Si vous pouvez fournir un peu d'appui-feu ici, nous pourrions être sur quelque chose d'utile. Quoi que nous trouvions, nous le partageons."
+ActionPostNarrative="Qu'est-ce que je vous ai dit ? Les aliens ne peuvent rien nous cacher."
+
+[CovertAction_GatherMeld_Narrative_Templars X2CovertActionNarrativeTemplate]
+ActionName="Collecte de MELD"
+ActionPreNarrative="Mes adeptes croient que nous pouvons extraire des informations de valeur des serviteurs d'ADVENT dans cette région, mais nous aurons besoin de votre aide pour sécuriser certaines ressources. Ensemble, nous apprendrons tout ce qu'ils veulent nous cacher !"
+ActionPostNarrative="C'est comme nous le pensions, ils ne peuvent pas protéger leur esprit du pouvoir des Templiers."
+
+;========================================================
+;   NEW OTHER STUFF 
+;========================================================
+
+[XComGame.UIInventory]
+[UIInventory_PexM]
+m_strTitle=STOCK DE PSIONIQUES
+m_strInventoryLabel=STOCK DE PSIONIQUES
+m_strTitleBig=STOCK DE PSIONIQUES
+m_strNoLoot=PAS DE STOCK DE PSIONIQUES DISPONIBLES
+
+;changing the name in case of Psionics Overhaul v3 integration by allowing the psi lab ?!?
+[XComGame.UIArmory_Loadout]
+[UIArmory_Loadout]
+m_strInventoryLabels[eInvSlot_PsiAmp]=PSIONIQUES
+
+[XComGame.UIAlert]
+[UIAlert]
+-m_strNegativeTraitAcquiredTitle=TRAIT NEGATIVE ACQUIS
+-m_strPositiveTraitAcquiredTitle=TRAIT POSITIVE ACQUIS
+
++m_strNegativeTraitAcquiredTitle=NOUV. TRAIT ACQUIS
++m_strPositiveTraitAcquiredTitle=NOUV. TRAIT ACQUIS
+
+[XComGame.XGLocalizedData]
+[XGLocalizedData]
+-TraitAcquiredFormatString="<XGParam:StrValue0/!UnitName/> a acquis un trait négatif : <XGParam:StrValue1/!TraitName/>."
++TraitAcquiredFormatString="<XGParam:StrValue0/!UnitName/> a acquis un nouveau trait : <XGParam:StrValue1/!TraitName/>."
+
+;========================================================
+;   - ENCYLOPEDIA -
+;========================================================
+
+;XcomEnclopedia.ini
+;+-EncyclopediaNames    // [thispart X2EncyclopediaTemplate]
+;ListCategory;		    // Internal name of the category to which this header/entry belong to
+;bCategoryHeader;	    // If true, this entry functions as a category header; if false, this entry functions as a regular entry.
+;SortingPriority;	    // The priority of this entry relative to others in the same category (lower priority sorts higher in the list).
+;Requirements;		    // Requirements to show up in the archive
+;ListImagePath;		    // The URL to the image that should be displayed as part of the list entry if this is a header.
+;DescriptionImagePath;  // The URL to the image that should be displayed as part of the list entry if this is not a header.
+
+;this file
+;ListTitle;			 // Player facing name of this entry/header.
+;DescriptionTitle;   // Player facing description title that appears when selected.
+;DescriptionEntry;   // Player facing description body that appears when selected.
+
+[Header_FACILITYDATA X2EncyclopediaTemplate]
+[PexMChamber_Facility X2EncyclopediaTemplate]
+ListTitle="Psioniques Expérimentaux"
+DescriptionTitle="Psioniques Expérimentaux"
+DescriptionEntry="Permet l'accès à la gradation psionique pour les agents XCOM. Ce laboratoire psionique vous permettra de créer de puissants équipements psioniques. Nos soldats peuvent remplacer l'entraînement militaire standard par l'épreuve mentale intense qui débloquera leurs talents psioniques latents. Bien que nous les ayons déjà vus manier des pouvoirs psioniques, nos récentes rencontres avec les extraterrestres nous ont vraiment montré comment ils sont capables de manipuler habilement le flux d'énergie psionique et de l'utiliser à leur avantage. Si nous pouvions la maîtriser aussi bien qu'eux, les applications potentielles dans ce domaine seraient illimitées. Plus d'expériences requises."
+
+[Header_PEXM X2EncyclopediaTemplate]
+ListTitle="PSIONIQUES EXPERIMENTAUX"
+
+[InertMeld X2EncyclopediaTemplate]
+ListTitle="<font color = '#b6b3e3'>MÉLÉE cristallisée</font>"
+DescriptionTitle="<font color = '#b6b3e3'>MÉLÉE cristallisée</font>"
+DescriptionEntry="Un Morceau de MÉLÉE dans un état cristallisé et inerte. Les forces ADVENT semblent avoir reçu l'ordre de récupérer des échantillons chaque fois qu'elles en trouvent. Notre premier échantillon a été utilisé comme presse-papier dans le laboratoire du Dr. Tygan."
+
+[PexMMana X2EncyclopediaTemplate]
+ListTitle="Volonté comme Mana"
+DescriptionTitle="Volonté comme Mana"
+DescriptionEntry="Le système de "Volonté comme Mana" est <VALUEBOOL/>.<br/><br/>&nbsp; Psionics are an immensely powerful force for our units to use. Pour la plupart des utilisateurs, cela demande une quantité extrême d'énergie mentale. Cette is represented as a drain to a users <font color='#3CEDD4'>will</font>.\n\nThe users <font color='#3CEDD4'>will</font> is converted to psionic <font color='#3CEDD4'>mana</font> to perform psionic abilities. The <font color='#3CEDD4'>will</font> drain per Psionic Cast is set to <VALUEMIN/><VALUEMAX/>, also some Psi Casts have a Max Cost Multiplier.\n\n&nbsp;Most of our Amplificateur psionique technology also comes with a way to replenish <font color='#3CEDD4'>will/mana</font> by using the Syphon ability. Keeping our soldiers in top form should help to prevent them becoming shaken or tired.<br/><br/>&nbsp; It is possible that not all Psionic Abilities have a <font color='#3CEDD4'>will/mana</font> cost. Cela sera au commandant de découvrir, de se souvenir, de planifier et de prendre note.<br/><br/>Les classes suivantes sont exemptées du drain en <font color='#3CEDD4'>volonté / mana</font>:<CLASSES/><br/><PERKS/>"
+
+[PexMChamber X2EncyclopediaTemplate]
+ListTitle="Psioniques Expérimentaux"
+DescriptionTitle="Psioniques Expérimentaux"
+DescriptionEntry="Permet l'accès à la gradation psionique pour les agents XCOM. Ce laboratoire psi vous permettra de créer de puissants équipements psioniques. Nos soldats peuvent remplacer l'entraînement militaire standard par une épreuve mentale intense qui débloquera leurs talents psioniques latents. Bien que nous les ayons déjà vus manier des pouvoirs psioniques, nos récentes rencontres avec les aliens nous ont vraiment montré comment ils sont capables de manipuler habilement le flux d'énergie psionique et de l'utiliser à leur avantage. Si nous pouvions la maîtriser aussi bien qu'eux, les applications potentielles dans ce domaine seraient illimitées. Plus d'expériences requises."

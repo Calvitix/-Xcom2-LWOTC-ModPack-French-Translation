@@ -1,0 +1,65 @@
+[PR_DestroyerShredderGun X2AbilityTemplate]
+LocFriendlyName="Destroyer Shredder Gun"
+LocHelpText="A mid range cone attack that shreds armor and destroys cover."
+LocLongDescription="A mid range cone attack that shreds armor and destroys cover. Usable <Ability:SelfCharges/> time(s) per mission."
+LocPromotionPopupText="<Bullet/> A mid range cone attack that shreds armor and destroys cover. <br><Bullet/> Usable <Ability:SelfCharges/> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>2</font> - <font color='#53B45E'>4</font> Damage and <font color='#53B45E'>3</font> Shred <br><Bullet/> Magnetic: <font color='#53B45E'>4</font> - <font color='#53B45E'>6</font> Damage and <font color='#53B45E'>4</font> Shred <br><Bullet/> Beam: <font color='#53B45E'>6</font> - <font color='#53B45E'>8</font> Damage and <font color='#53B45E'>5</font> Shred"
+
+[PR_DestroyerMicroRocket X2AbilityTemplate]
+LocFriendlyName="Destroyer Micro Rocket"
+LocHelpText="A long range targeted rocket with a small radius that is guaranteed to hit. Useable from squadsight."
+LocLongDescription="A long range targeted rocket with a small radius that is guaranteed to hit. Useable from squadsight. Usable <Ability:SelfCharges/> time(s) per mission."
+LocPromotionPopupText="<Bullet/> A long range targeted rocket with a small radius that is guaranteed to hit. Useable from squadsight. <br><Bullet/> Usable <Ability:SelfCharges/> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>1</font> - <font color='#53B45E'>3</font> Damage and <font color='#53B45E'>1</font> Shred <br><Bullet/> Magnetic: <font color='#53B45E'>3</font> - <font color='#53B45E'>5</font> Damage and <font color='#53B45E'>2</font> Shred <br><Bullet/> Beam: <font color='#53B45E'>5</font> - <font color='#53B45E'>7</font> Damage and <font color='#53B45E'>3</font> Shred"
+
+[PR_DestroyerRoust X2AbilityTemplate]
+LocFriendlyName="Destroyer Roust"
+LocHelpText="A short range cone of fire that causes enemies hit to reposition."
+LocLongDescription="A short range cone of fire that causes enemies hit to reposition. Usable <Ability:SelfCharges/> time(s) per mission."
+LocPromotionPopupText="<Bullet/> A short range cone of fire that causes enemies hit to reposition. <br><Bullet/> Usable <Ability:SelfCharges/> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>1</font> - <font color='#53B45E'>3</font> Damage <br><Bullet/> Magnetic: <font color='#53B45E'>3</font> - <font color='#53B45E'>5</font> Damage <br><Bullet/> Beam: <font color='#53B45E'>5</font> - <font color='#53B45E'>7</font>"
+
+[PR_DestroyerRocket X2AbilityTemplate]
+LocFriendlyName="Destroyer Rocket"
+LocHelpText="A perfectly accurate scatter-free mid range rocket with heavy cover destruction."
+LocLongDescription="A perfectly accurate scatter-free mid range rocket with heavy cover destruction. Usable <Ability:SelfCharges/> time(s) per mission."
+LocPromotionPopupText="<Bullet/> A perfectly accurate scatter-free mid range rocket with heavy cover destruction. <br><Bullet/> Usable <Ability:SelfCharges/> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>3</font> - <font color='#53B45E'>5</font> Damage and <font color='#53B45E'>1</font> Shred <br><Bullet/> Magnetic: <font color='#53B45E'>5</font> - <font color='#53B45E'>7</font> Damage and <font color='#53B45E'>2</font> Shred <br><Bullet/> Beam: <font color='#53B45E'>7</font> - <font color='#53B45E'>9</font> Damage and <font color='#53B45E'>3</font> Shred"
+
+[PR_DestroyerPlasmaBlaster X2AbilityTemplate]
+LocFriendlyName="Destroyer Plasma Blaster"
+LocHelpText="A long range line of plasma that deals damage and ruptures enemies hit."
+LocLongDescription="A long range line of plasma that deals damage and ruptures enemies hit. Usable <Ability:SelfCharges/> time(s) per mission."
+LocPromotionPopupText="<Bullet/> A long range line of plasma that deals damage and ruptures enemies hit. <br><Bullet/> Usable <Ability:SelfCharges/> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>3</font> - <font color='#53B45E'>5</font> Damage and <font color='#53B45E'>1</font> Rupture <br><Bullet/> Magnetic: <font color='#53B45E'>5</font> - <font color='#53B45E'>7</font> Damage and <font color='#53B45E'>2</font> Rupture <br><Bullet/> Beam: <font color='#53B45E'>7</font> - <font color='#53B45E'>9</font> Damage and <font color='#53B45E'>3</font> Rupture"
+
+[PR_DestroyerShredderGunExtend X2AbilityTemplate]
+LocFriendlyName="Extinction Reach"
+LocLongDescription="Increases the range of the Destroyer Shredder Gun and Destroyer Roust by <font color='#53B45E'>1</font> and the width of Destroyer Plasma Blaster by <font color='#53B45E'>1</font>."
+LocHelpText="Increases the range of the Destroyer Shredder Gun and Destroyer Roust by <font color='#53B45E'>1</font> and the width of Destroyer Plasma Blaster by <font color='#53B45E'>1</font>."
+LocPromotionPopupText="<Bullet/> Increases the range of the Destroyer Shredder Gun and Destroyer Roust by <font color='#53B45E'>1</font> and the width of Destroyer Plasma Blaster by <font color='#53B45E'>1</font>."
+
+[PR_DestroyerMicroRocketRadius X2AbilityTemplate]
+LocFriendlyName="Orbital Spread"
+LocLongDescription="Increases the radius of Destroyer Micro Rockets and Destroyer Rockets by <font color='#53B45E'>2</font>."
+LocHelpText="Increases the radius of Destroyer Micro Rockets and Destroyer Rockets by <font color='#53B45E'>2</font>."
+LocPromotionPopupText="<Bullet/> Increases the radius of Destroyer Micro Rockets and Destroyer Rockets by <font color='#53B45E'>2</font>."
+
+[PR_DestroyerMicroRocketCharges X2AbilityTemplate]
+LocFriendlyName="Maximum Payload"
+LocLongDescription="Gain <font color='#53B45E'>1</font> additional charge of Destroyer Micro Rocket and Destroyer Rocket."
+LocHelpText="Gain <font color='#53B45E'>1</font> additional charge of Destroyer Micro Rocket and Destroyer Rocket."
+LocPromotionPopupText="<Bullet/> Gain <font color='#53B45E'>1</font> additional charge of Destroyer Micro Rocket and Destroyer Rocket."
+
+[PR_DestroyerShredderGunCharges X2AbilityTemplate]
+LocFriendlyName="Total Annihilation"
+LocLongDescription="Gain <font color='#53B45E'>1</font> additional charge of Destroyer Shredder Gun, Destroyer Roust, and Destroyer Plasma Blaster."
+LocHelpText="Gain <font color='#53B45E'>1</font> additional charge of Destroyer Shredder Gun, Destroyer Roust, and Destroyer Plasma Blaster."
+LocPromotionPopupText="<Bullet/> Gain <font color='#53B45E'>1</font> additional charge of Destroyer Shredder Gun, Destroyer Roust, and Destroyer Plasma Blaster."
+
+[PR_LordOfDestruction X2AbilityTemplate]
+LocFriendlyName="Lord Of Destruction"
+LocLongDescription="Gain <font color='#53B45E'>1</font> additional charge of Destroyer Micro Rocket, Destroyer Rocket, Destroyer Shredder Gun, Destroyer Roust, and Destroyer Plasma Blaster."
+LocHelpText="Gain <font color='#53B45E'>1</font> additional charge of Destroyer Micro Rocket, Destroyer Rocket, Destroyer Shredder Gun, Destroyer Roust, and Destroyer Plasma Blaster."
+LocPromotionPopupText="<Bullet/> Gain <font color='#53B45E'>1</font> additional charge of Destroyer Micro Rocket, Destroyer Rocket, Destroyer Shredder Gun, Destroyer Roust, and Destroyer Plasma Blaster."
+
+
+
+
+
+

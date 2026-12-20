@@ -1,0 +1,9 @@
+[UIOverrides]
+; Small-ish tweaks appended directly to existing GTS descriptions.
+UIOverride_HareArcOverheat = "$desc Deals base thrower damage. Hits robotic enemies twice, bypassing armor."
+UIOverride_HareShockLance = "$desc Does not deal any extra damage against robotic enemies, but still bypasses armor."
+UIOverride_Hare_InsideTheVeil = "$desc Free action."
+
+; Full GTS-side overrides or rewrites.
+; Rebrand Pelt Away a little so it works as a holotargeter perk. Should be good fun.
+UIOverride_Hare_PeltAway = "Your holotargeter passively scans enemies, allowing most of your damaging attacks to shred <font color='#FFA500'><Ability:Hare_PeltShred/></font> additional armor as a separate tick, regardless of the weapon used."

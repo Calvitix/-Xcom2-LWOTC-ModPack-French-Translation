@@ -1,0 +1,9 @@
+[X2DownloadableContentInfo_CoreRoomSlots]
+BarUnstaffedTitle="Will Recovery Complete"
+BarUnstaffedDesc="<XGParam:StrValue0/!UnitName/> has fully recovered their will and left the bar."
+BarForcedUnstaffedTitle="Will Recovery Modified"
+BarForcedUnstaffedDesc="<XGParam:StrValue0/!UnitName/> has left the bar due to other tasks."
+
+[UIFacility_LQBondSlot]
+m_strLQBondSoldiersDialogTitle="CREATE SOLDIER BOND"
+m_strLQBondSoldiersDialogText=<XGParam:StrValue0/!UnitName/> and <XGParam:StrValue1/!UnitName/> can create their Bond by having R&R in the Living Quarters, gaining additional tactical benefits, but they will be unavailable for combat for <XGParam:IntValue0/!DaysToTrain/> days during the training process. Do you want to proceed?

@@ -1,0 +1,14 @@
+[X2DownloadableContentInfo_CI_OfficerSkillsRework]
+TakeThisFriendlyName="You'll Need This"
+TakeThisLongDescription="Give an ADJACENT civilian a spare conventional pistol and two Smoke Grenades for the mission. Free action, one charge."
+TakeThisHelpText="Give an ADJACENT civilian a spare conventional pistol and two Smoke Grenades for the mission. Free action, one charge."
+TakeThisPromotionPopupText="<Bullet/> Hand an adjacent civilian ally a spare conventional pistol and two Smoke Grenades for the mission.<br/><Bullet/> Free action, one charge. The target must not already carry a pistol.<br/><Bullet/> This ability will not appear in your Tactical ability icons unless you can use it."
+
+[UICIOfficerPicker]
+strPickerTitle="MISSION OFFICER"
+strPickerTooltip="Choose which officer commands this mission. Only the chosen officer takes their officer abilities - command aura, Command charges and the rest - into the field. The other officers deploy as ordinary soldiers."
+strAutoSuffix="- highest rank"
+
+[X2Helper_CIBrigadier]
+BrigadierRankName="Brigadier"
+BrigadierShortName="Brig"

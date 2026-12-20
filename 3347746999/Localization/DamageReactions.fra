@@ -1,0 +1,26 @@
+[X2Ability_DamageReactions]
+ExhaustionTitle="Réactions épuisées"
+ExhaustionDescription="Cette unité ne peut plus réagir aux dégâts jusqu'au début de son prochain tour."
+ExhaustedAdded="Dernière réaction"
+ExhaustedRemoved="Réactions rechargées"
+
+ReelingTitle = "Ébranlé"
+ReelingDescription = "Cette unité ne peut pas réagir aux dégâts. Cet effet prend automatiquement fin au début de son tour ou si elle subit des dégâts qui auraient déclenché une réaction.<Ability:REELING_DELAYED_TRIGGERS_CONDITIONAL_MESSAGE/>Nombre d'instances de dégâts restantes avant la fin de l'effet : <Ability:REELING_CURRENT_AMOUNT/>"
+ReelingCurrentReeling = "Ébranlé :"
+ReelingRemoved = "Effet Ébranlé supprimé"
+
+QuickFortifyTitle = "Renforcement rapide"
+QuickFortifyDesc = "Cette unité bénéficie de <Ability:DR_CURRENT_QUICK_FORTIFY_STATS/> contre les attaques. Chaque dégât subi réduit l'efficacité de cet effet, jusqu'à sa suppression. Tout état d'altération le supprime immédiatement. <Ability:DR_QUICK_FORTIFY_HIT_CHECK/>"
+QuickFortifyRemoved="Effet Renforcement rapide supprimé"
+
+PrepareRemoved="Effet Préparation supprimé"
+
+[X2Effect_Reeling]
+ReelingMessage = "Ébranlé :"
+
+[X2Effect_QuickFortify]
+QuickFortifyWeakened = "Renforcement rapide affaibli"
+
+[X2DownloadableContentInfo_DamageReactions]
+TimesSingular = "fois"
+TimesPlural = "fois"

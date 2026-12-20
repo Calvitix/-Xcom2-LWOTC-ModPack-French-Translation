@@ -1,0 +1,6 @@
+; Manual update to Ability Interaction Fixes -- 1129878719
+[AWCCostFixW_MCMScreen]
+; original:
+;FIX_ANNIHILATE_Tip='Annihlate' only triggers when a shot from 'Banish' actually gets the kill. This allows 'Annihilate' to continue to the next target if the death is caused for other reasons (eg 'Homing Mine' or collateral damage explosions), or even if the original target is not killed but can no longer be targeted (eg Stasis or falls out of sight due to floor damage).
+Changed:
+FIX_ANNIHILATE_Tip='Annihlate' only triggers when a shot from 'Banish' actually gets the kill. This allows 'Annihilate' to continue to the next target if the death is caused for other reasons (eg 'Homing Mine' or splash damage explosions), or even if the original target is not killed but can no longer be targeted (eg Stasis or falls out of sight due to floor damage).

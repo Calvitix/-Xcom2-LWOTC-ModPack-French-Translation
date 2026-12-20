@@ -1,0 +1,170 @@
+; Contient les chaînes de localisation utilisées par l'interface de déverrouillage de l'École des tactiques de guérilla.
+
+[UIUnlockComponents]
+; Les titres de déverrouillage de l'École des tactiques de guérilla suivent ces formats :
+; - Emplacement spécifique, arme spécifique :		"Pistolet principal : Course et tir" (format fixe)
+; - Tous les emplacements, toutes les armes :		"Tous les objets : Course et tir"
+; - Emplacement spécifique, toutes les armes :		"N'importe quelle arme principale : Course et tir"
+; - Tous les emplacements, arme spécifique :		"Pistolet : Course et tir (n'importe quel emplacement)"
+; TitleAnySlotLeading n'est utilisé que si TitleAnySlotTrailing est vide. ("")
+TitleAllItems = "Tous les objets"
+TitleAnyCategory = "N'importe quel"
+TitleAnySlotTrailing = "(n'importe quel emplacement)"
+TitleAnySlotLeading = ""
+
+; Lorsque le joker de catégorie est utilisé, remplacer les catégories d'armes spécifiques par ceci.
+DescNoSpecificCategory = "arme"
+; Si une description fait référence à la classe d'un soldat, remplacer cette référence par ceci.
+; (Ex. : "toutes les capacités de Ranger qui font X..." > "toutes les capacités de soldat qui font X...")
+DescClassReplacement = "soldat"
+; Indique les grades auxquels le déverrouillage s'applique. (par défaut : "S'applique à : Capitaine+")
+DescRankMessage = "S'applique à : $rank+"
+
+
+[UIWeaponCategories]
+; Mélange de noms personnalisés et de définitions provenant de divers autres mods. (principalement Amalgamation)
+; Signalez-nous si vous souhaitez utiliser une catégorie qui ne figure pas encore ici : nous pourrons l'ajouter au mod principal.
+AHWTeslaRifle = "Fusil Tesla"
+ArcThrower = "Lanceur d'arcs"
+baton = "Matraque"
+BattleRifle = "Fusil de combat"
+bioamp = "Amplificateur biologique"
+BoltCaster = "Lance-carreaux"
+bow = "Arc"
+bullpup = "Fusil bullpup"
+canister = "Réservoir"
+cannon = "Canon"
+chemthrower = "Lance-produits chimiques"
+claymore = "Claymore"
+combatknife = "Couteau de combat"
+customflame = "Gantelet lance-flammes personnalisé"
+Cyborgweapon = "Fusil de cyborg"
+doomsword = "Épée maudite"
+Doomweapon = "Arme maudite"
+Exv_StunBaton = "Matraque paralysante"
+ForceLightningPrimary = "Éclair de Force principal"
+ForcePushPrimary = "Poussée de Force principale"
+ForcePushSecondary = "Poussée de Force secondaire"
+ForceShockSecondary = "Décharge de Force secondaire"
+gauntlet = "Gantelets à éclats"
+Gremlin = "GREMLIN"
+grenade_launcher = "Lance-grenades"
+heavy = "Arme lourde"
+holocron = "Holocron"
+holotargeter = "Cibleur holographique"
+HunterRifle = "Fusil de chasseur"
+iri_disposable_launcher = "Lanceur jetable"
+iri_handcannon = "Pistolet lourd"
+iri_kinetic_strike_module = "Module de frappe cinétique"
+iri_ordnance_launcher = "Lance-munitions SPARK"
+iri_rocket_launcher = "Lance-roquettes"
+Jammerware_JSRC_WeaponCat_SpireGun = "Fusil Spire"
+katana = "Katana"
+lightsaber = "Sabre laser"
+lw_gauntlet = "Gantelet"
+MysticStaff = "Bâton mystique"
+necrostaff = "Bâton de nécromancien"
+pistol = "Pistolet"
+psiamp = "Amplificateur psi"
+psiamp_pm = "Amplificateur psi Puella"
+psijack = "Lame psi"
+replace_psiamp = "Éclat psi"
+rifle = "Fusil d'assaut"
+saberstaff = "Double sabre laser"
+sawedoffshotgun = "Fusil à canon scié"
+Shield = "Bouclier"
+shotgun = "Fusil à pompe"
+sidearm = "Pistolet automatique"
+smg = "Mitraillette"
+sniper_rifle = "Fusil de précision"
+sparkbit = "BIT SPARK"
+sparkrifle = "Fusil SPARK"
+spark_shield = "Bouclier SPARK"
+stimgun = "Pistolet stimulant"
+StrikeRifle = "Fusil de tir"
+supercomputer = "Superordinateur"
+sword = "Épée"
+travellight = "Voyageur léger"
+UBGL_grenadier = "Lance-grenades UB"
+UBS_secondary = "Fusil à pompe UB"
+Unarmed = "À mains nues"
+vektor_rifle = "Fusil Vektor"
+wristblade = "Lame ripjack"
+
+; Traduction approximative, probablement issu du soldat lourd Escarmoucheur.
+wrist7 = "Lame de poignet lourde"
+
+; Supposition au mieux, le mod parent n'a pas encore été identifié.
+iri_spark_gun_rack = "Support d'armes SPARK"
+
+; Catégorie de bonus de Mobilité, à ne pas confondre avec un véritable emplacement. Formulation peu naturelle, mais nécessaire.
+Empty = "Objet vide"
+
+; Catégorie générique utilisée comme joker. Contexte : "Arme principale (n'importe laquelle) : Course et tir"
+; Modifié en interne lorsque nécessaire.
+any = "(n'importe lequel)"
+
+
+[UISlotNames]
+; Utilisé lors de la création des titres de déverrouillage. (Ex. : "Fusil à pompe principal : Course et tir")
+; Certains noms sont nécessairement peu élégants et beaucoup ne seront probablement jamais utilisés, mais ils sont répertoriés ici !
+Unknown = "Inconnu"
+Armor = "Armure"
+Primary = "Principal"
+Secondary = "Secondaire"
+Utility = "Équipement"
+Mission = "Mission"
+Backpack = "Sac à dos"
+Loot = "Butin"
+GrenadePocket = "Emplacement de grenade"
+CombatSim = "Simulation de combat"
+AmmoPocket = "Emplacement de munitions"
+Tertiary = "Tertiaire"
+Quaternary = "Quaternaire"
+Quinary = "Quinaire"
+Senary = "Senaire"
+Septenary = "Septénaire"
+Vest = "Gilet"
+AugmentationHead = "Augmentation : tête"
+AugmentationTorso = "Augmentation : torse"
+AugmentationArms = "Augmentation : bras"
+AugmentationLegs = "Augmentation : jambes"
+CombatDrugs = "Drogues de combat"
+Decorations = "Décorations"
+Plating = "Blindage"
+ExtraSecondary = "Arme secondaire supplémentaire"
+PrimaryPayload = "Charge utile principale"
+SecondaryPayload = "Charge utile secondaire"
+ExtraRocket1 = "Roquette supplémentaire 1"
+ExtraRocket2 = "Roquette supplémentaire 2"
+ExtraRocket3 = "Roquette supplémentaire 3"
+ExtraRocket4 = "Roquette supplémentaire 4"
+Wings = "Ailes"
+ExtraBackpack = "Sac à dos supplémentaire"
+SparkGrenadePocket = "Emplacement de grenade SPARK"
+Auxiliary = "Auxiliaire"
+AModMedical = "Modification médicale"
+ArmorMod = "Modification d'armure"
+TacticalGadget = "Gadget tactique"
+MZAux = "Auxiliaire MZ"
+TemplateMaster = "Maître des modèles"
+ViperMAW = "MAW de Vipère"
+SparkComputer = "Ordinateur SPARK"
+SparkActuator = "Actionneur SPARK"
+SparkModule = "Module SPARK"
+ExtraGrenadePocket = "Emplacement de grenade supplémentaire"
+
+; Formulations peu élégantes, mais nécessaires pour distinguer ces emplacements des catégories d'armes en anglais.
+Heavy = "Emplacement d'arme lourde"
+SparkLauncher = "Emplacement de lanceur SPARK"
+Pistol = "Emplacement de pistolet"
+PsiAmp = "Emplacement d'amplificateur psi"
+
+
+[UIOverrides]
+; Définir ici les remplacements de descriptions. Format du nom : UIOverride_NomDuModèleDeCapacité
+; Utiliser $desc pour inclure la description originale, \n pour un saut de ligne et \n\n pour un nouveau paragraphe.
+; Lorsqu'une description existante est directement prolongée ou précédée d'un texte, ne pas oublier d'ajouter un espace !
+; Les balises de police sont prises en charge. Exemple : <font color='#FF0000'>Ce texte est entièrement rouge !</font>
+; Lors de l'utilisation de $desc, essayer d'inclure les mêmes langues que celles fournies à l'origine. L'anglais sera utilisé par défaut.
+UIOverride_ExampleOverride = "$desc\n\nCe paragraphe distinct est ajouté après la description originale d'une capacité !"

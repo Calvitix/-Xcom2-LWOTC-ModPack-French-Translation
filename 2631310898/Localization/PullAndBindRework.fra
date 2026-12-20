@@ -1,0 +1,3 @@
+[X2Ability_ViperBindRework]
+StrengthPenaltyEffectFriendlyName="Weakened"
+StrengthPenaltyEffectFriendlyDesc="Failing an escape attempt has weakened this unit's strength by <Ability:STRENGTH_PENALTY/>."

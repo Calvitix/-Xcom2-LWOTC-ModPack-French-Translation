@@ -1,0 +1,215 @@
+[PRPA_DeployableFrostDroid X2AbilityTemplate]
+LocFriendlyName="Deployable Frost Droid"
+LocHelpText="Deploy a Frost Droid that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocLongDescription="Deploy a Frost Droid that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Deploy a Frost Droid that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>60</font> Aim, <font color='#53B45E'>4</font> Health, <font color='#53B45E'>0</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>0</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Magnetic: <font color='#53B45E'>70</font> Aim, <font color='#53B45E'>6</font> Health, <font color='#53B45E'>0</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>1</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Beam: <font color='#53B45E'>80</font> Aim, <font color='#53B45E'>8</font> Health, <font color='#53B45E'>0</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>2</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Costs <font color='#53B45E'>2</font> Actions."
+
+[PRPA_DeployableFrostMec X2AbilityTemplate]
+LocFriendlyName="Deployable Frost Mec"
+LocHelpText="Deploy a Frost Mec that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocLongDescription="Deploy a Frost Mec that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Deploy a Frost Mec that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>60</font> Aim, <font color='#53B45E'>4</font> Health, <font color='#53B45E'>0</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>0</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Magnetic: <font color='#53B45E'>70</font> Aim, <font color='#53B45E'>6</font> Health, <font color='#53B45E'>0</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>1</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Beam: <font color='#53B45E'>80</font> Aim, <font color='#53B45E'>8</font> Health, <font color='#53B45E'>0</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>2</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Costs <font color='#53B45E'>2</font> Actions."
+
+[PR_BitterfrostAirDrop X2AbilityTemplate]
+LocFriendlyName="Bitterfrost Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Bitterfrost Grenade."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Bitterfrost Grenade."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Bitterfrost Grenade. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_SmokeAirDrop X2AbilityTemplate]
+LocFriendlyName="Smoke Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Smoke Grenade."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Smoke Grenade."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Smoke Grenade. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_FlashbangAirDrop X2AbilityTemplate]
+LocFriendlyName="Flashbang Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Flashbang Grenade."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Flashbang Grenade."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Flashbang Grenade. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_IncendiaryAirDrop X2AbilityTemplate]
+LocFriendlyName="Incendiary Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally an Incendiary Grenade."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally an Incendiary Grenade."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally an Incendiary Grenade. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_EMPAirDrop X2AbilityTemplate]
+LocFriendlyName="EMP Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally an EMP Grenade."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally an EMP Grenade."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally an EMP Grenade. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_FrostbombAirDrop X2AbilityTemplate]
+LocFriendlyName="Frostbomb Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Frostbomb."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Frostbomb."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Frostbomb. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_ControlAirDrop X2AbilityTemplate]
+LocFriendlyName="Control Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Control Grenade."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Control Grenade."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Control Grenade. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_ConcussionAirDrop X2AbilityTemplate]
+LocFriendlyName="Concussion Air Drop"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Concussion Grenade."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Concussion Grenade."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> to give you or an ally a Concussion Grenade. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+
+[PR_BitterfrostProtocol X2AbilityTemplate]
+LocFriendlyName="Bitterfrost Protocol"
+LocHelpText="Send your Gremlin to deal Frost Damage, with +1 damage per Chill tier on the target."
+LocLongDescription="Send your Gremlin to deal Frost Damage, with +1 damage per Chill tier on the target. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your Gremlin to deal Frost Damage, with +1 damage per Chill tier on the target. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>2</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Magnetic: <font color='#53B45E'>4</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Beam: <font color='#53B45E'>6</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Deals additional damage against Chilled targets"
+
+[PR_BlackIceProtocol X2AbilityTemplate]
+LocFriendlyName="Black Ice Protocol"
+LocHelpText="Send your Gremlin to deal Frost Damage, with +2 damage per Chill tier on the target."
+LocLongDescription="Send your Gremlin to deal Frost Damage, with +2 damage per Chill tier on the target. Deals higher base damage than Bitterfrost Protocol. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your Gremlin to deal Frost Damage, with +2 damage per Chill tier on the target. Deals higher base damage than Bitterfrost Protocol. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>3</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Magnetic: <font color='#53B45E'>5</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Beam: <font color='#53B45E'>6</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Deals additional damage against Chilled targets"
+
+[PR_FrostBlossomProtocol X2AbilityTemplate]
+LocFriendlyName="Frost Blossom Protocol"
+LocHelpText="Send your Gremlin to place a Homing Frost Mine on a target that detonates when they take damage, applying Freeze to nearby enemies."
+LocLongDescription="Send your Gremlin to place a Homing Frost Mine on a target that detonates when they take damage, applying Freeze to nearby enemies. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your Gremlin to place a Homing Frost Mine on a target that detonates when they take damage, applying Freeze to nearby enemies. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>2</font> - <font color='#53B45E'>4</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Magnetic: <font color='#53B45E'>4</font> - <font color='#53B45E'>6</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Beam: <font color='#53B45E'>6</font> - <font color='#53B45E'>8</font> Frost Damage, <font color='#53B45E'>10</font> Pierce<br><Bullet/> Applies Freeze in detonation area<br><Bullet/> <font color='#53B45E'>1</font> Charge"
+
+[PR_FreezeProtocol X2AbilityTemplate]
+LocFriendlyName="Freeze Protocol"
+LocHelpText="Send your Gremlin to apply Freeze to a target."
+LocLongDescription="Send your Gremlin to apply Freeze to a target. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your Gremlin to apply Freeze to a target. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_GuidanceProtocol X2AbilityTemplate]
+LocFriendlyName="Guidance Protocol"
+LocHelpText="Send your <Ability:BOUND_WEAPON_NAME/> to Guide a target putting them on Overwatch."
+LocLongDescription="Send your <Ability:BOUND_WEAPON_NAME/> to Guide a target putting them on Overwatch. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your <Ability:BOUND_WEAPON_NAME/> to Guide a target putting them on Overwatch. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> May not work on units with special overwatches or on sniper rifle users."
+
+[PR_GuidedDefense X2AbilityTemplate]
+LocFriendlyName="Guided Defense"
+LocHelpText="Whenever you Guide a target, you will also grant them a small amount of temporary Ablative scaling with gremlin tier. Lasts <font color='#53B45E'>1</font> turn."
+LocLongDescription="Whenever you Guide a target, you will also grant them a small amount of temporary Ablative scaling with gremlin tier. Lasts <font color='#53B45E'>1</font> turn."
+LocPromotionPopupText="<Bullet/> Whenever you Guide a target, you will also grant them a small amount of temporary Ablative scaling with gremlin tier. Lasts <font color='#53B45E'>1</font> turn. Scales with gremlin tier <font color='#53B45E'>2</font>/<font color='#53B45E'>4</font>/<font color='#53B45E'>6</font>"
+
+[PR_GuidedOffense X2AbilityTemplate]
+LocFriendlyName="Guided Offense"
+LocHelpText="Whenever you Guide a target, you will also grant them a small amount of temporary Aim scaling with gremlin tier. Lasts <font color='#53B45E'>1</font> turn."
+LocLongDescription="Whenever you Guide a target, you will also grant them a small amount of temporary Aim scaling with gremlin tier. Lasts <font color='#53B45E'>1</font> turn."
+LocPromotionPopupText="<Bullet/> Whenever you Guide a target, you will also grant them a small amount of temporary Aim scaling with gremlin tier. Lasts <font color='#53B45E'>1</font> turn. Scales with gremlin tier <font color='#53B45E'>10</font>/<font color='#53B45E'>15</font>/<font color='#53B45E'>20</font>"
+
+[PR_AbsoluteGuidance X2AbilityTemplate]
+LocFriendlyName="Absolute Guidance"
+LocHelpText="Whenever you Guide a target, you will also grant them the perk Sentinel temporarily. Lasts <font color='#53B45E'>1</font> turn."
+LocLongDescription="Whenever you Guide a target, you will also grant them the perk Sentinel temporarily. Lasts <font color='#53B45E'>1</font> turn."
+LocPromotionPopupText="<Bullet/> Whenever you Guide a target, you will also grant them the perk Sentinel temporarily. Lasts <font color='#53B45E'>1</font> turn."
+
+[PR_VigilanceProtocol X2AbilityTemplate]
+LocFriendlyName="Vigilance Protocol"
+LocHelpText="Send your <Ability:BOUND_WEAPON_NAME/> to a target area putting all allies in the radius on Overwatch."
+LocLongDescription="Send your <Ability:BOUND_WEAPON_NAME/> to a target area putting all allies in the radius on Overwatch. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your <Ability:BOUND_WEAPON_NAME/> to a target area putting all allies in the radius on Overwatch. Does not benefit from guidance perks. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_FadeProtocol X2AbilityTemplate]
+LocFriendlyName="Fade Protocol"
+LocHelpText="Sends your <Ability:BOUND_WEAPON_NAME/> out to give an ally Concealment that lasts until they move or attack. <font color='#53B45E'>3</font> Charges."
+LocLongDescription="Sends your <Ability:BOUND_WEAPON_NAME/> out to give an ally Concealment that lasts until they move or attack. <font color='#53B45E'>3</font> Charges."
+LocPromotionPopupText="<Bullet/> Sends your <Ability:BOUND_WEAPON_NAME/> out to give an ally Concealment that lasts until they move or attack. <font color='#53B45E'>3</font> Charges."
+
+[PR_ConcussionProtocol X2AbilityTemplate]
+LocFriendlyName="Concussion Protocol"
+LocHelpText="Send your <Ability:BOUND_WEAPON_NAME/> to an enemy and deal a small amount of guaranteed damage that disorients them. Has a <font color='#53B45E'>25</font>% chance to stun for <font color='#53B45E'>2</font> actions."
+LocLongDescription="Send your <Ability:BOUND_WEAPON_NAME/> to an enemy and deal a small amount of guaranteed damage that disorients them. Has a <font color='#53B45E'>25</font>% chance to stun for <font color='#53B45E'>2</font> actions. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your <Ability:BOUND_WEAPON_NAME/> to an enemy and deal a small amount of guaranteed damage that disorients them. Has a <font color='#53B45E'>25</font>% chance to stun for <font color='#53B45E'>2</font> actions. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>1</font> - <font color='#53B45E'>2</font> Damage. <br><Bullet/> Magnetic: <font color='#53B45E'>3</font> - <font color='#53B45E'>4</font> Damage. <br><Bullet/> Beam: <font color='#53B45E'>5</font> - <font color='#53B45E'>6</font> Damage."
+
+[PR_ScatterProtocol X2AbilityTemplate]
+LocFriendlyName="Scatter Protocol"
+LocHelpText="Send your <Ability:BOUND_WEAPON_NAME/> to a target area dealing a moderate amount of guaranteed damage to enemies in the radius and forcing them to move."
+LocLongDescription="Send your <Ability:BOUND_WEAPON_NAME/> to a target area dealing a moderate amount of guaranteed damage to enemies in the radius and forcing them to move. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your <Ability:BOUND_WEAPON_NAME/> to a target area dealing a moderate amount of guaranteed damage to enemies in the radius and forcing them to move. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>4</font> - <font color='#53B45E'>5</font> Damage. <br><Bullet/> Magnetic: <font color='#53B45E'>7</font> - <font color='#53B45E'>8</font> Damage. <br><Bullet/> Beam: <font color='#53B45E'>10</font> - <font color='#53B45E'>11</font> Damage."
+
+[PR_IgnitionProtocol X2AbilityTemplate]
+LocFriendlyName="Ignition Protocol"
+LocHelpText="Send your <Ability:BOUND_WEAPON_NAME/> to an enemy and deal a moderate amount of guaranteed damage that burns them."
+LocLongDescription="Send your <Ability:BOUND_WEAPON_NAME/> to an enemy and deal a moderate amount of guaranteed damage that burns them. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your <Ability:BOUND_WEAPON_NAME/> to an enemy and deal a moderate amount of guaranteed damage that burns them. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>4</font> - <font color='#53B45E'>5</font> Damage. <br><Bullet/> Magnetic: <font color='#53B45E'>7</font> - <font color='#53B45E'>8</font> Damage. <br><Bullet/> Beam: <font color='#53B45E'>10</font> - <font color='#53B45E'>11</font> Damage."
+
+[PR_Multitasking X2AbilityTemplate]
+LocFriendlyName="Self-Guidance"
+LocHelpText="Whenever you Guide a target, you will also benefit from the Guide."
+LocLongDescription="Whenever you Guide a target, you will also benefit from the Guide."
+LocPromotionPopupText="<Bullet/> Whenever you Guide a target, you will also benefit from the Guide."
+
+[PR_CombatScanner X2AbilityTemplate]
+LocFriendlyName="Combat Scanner"
+LocHelpText="Scan a small target area, revealing enemies and reducing their defense."
+LocLongDescription="Scan a small target area, revealing enemies and reducing their defense. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Scan a small target area, revealing enemies and reducing their defense. <br><Bullet/> <font color='#F7941E'>Conventional</font>: Reduces Defense By <font color='#53B45E'>10</font> <br><Bullet/> <font color='#F7941E'>Magnetic</font>: Reduces Defense By <font color='#53B45E'>15</font> <br><Bullet/> <font color='#F7941E'>Beam</font>: Reduces Defense By <font color='#53B45E'>20</font> <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+
+[PR_AimAssistanceProtocol X2AbilityTemplate]
+LocFriendlyName="Aim Assistance Protocol"
+LocHelpText="Send your gremlin to assist in an allied units aim and critical strike for 1 turn."
+LocLongDescription="Send your gremlin to assist in an allied units aim and critical strike for 1 turn. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Send your gremlin to assist in an allied units aim and critical strike for 1 turn. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> <font color='#F7941E'>Conventional</font>: Increases Aim By <font color='#53B45E'>10</font> and Crit By <font color='#53B45E'>10</font>. <br><Bullet/> <font color='#F7941E'>Magnetic</font>: Increases Aim By <font color='#53B45E'>15</font> and Crit By <font color='#53B45E'>15</font>. <br><Bullet/> <font color='#F7941E'>Beam</font>: Increases Aim By <font color='#53B45E'>20</font> and Crit By <font color='#53B45E'>20</font>."
+
+[PR_SnowballProtocol X2AbilityTemplate]
+LocFriendlyName="Snowball Protocol"
+LocHelpText="Plant a bitterfrost mine on a target that will detonate when the target is damaged."
+LocLongDescription="Plant a bitterfrost mine on a target that will detonate when the target is damaged. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <font color='#53B45E'><Ability:SelfCharges/></font> Charges."
+LocPromotionPopupText="<Bullet/> Plant a bitterfrost mine on a target that will detonate when the target is damaged. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> <font color='#F7941E'>Conventional</font>: <font color='#53B45E'>3</font> - <font color='#53B45E'>4</font> Frost Damage, <font color='#53B45E'>1</font> Pierce. <br><Bullet/> <font color='#F7941E'>Magnetic</font>: <font color='#53B45E'>5</font> - <font color='#53B45E'>6</font> Frost Damage, <font color='#53B45E'>2</font> Pierce. <br><Bullet/> <font color='#F7941E'>Beam</font>: <font color='#53B45E'>7</font> - <font color='#53B45E'>8</font> Frost Damage, <font color='#53B45E'>3</font> Pierce. <br><Bullet/> <font color='#53B45E'><Ability:SelfCharges/></font> Charges."
+
+[PR_DeployableDrone X2AbilityTemplate]
+LocFriendlyName="Deployable Drone"
+LocHelpText="Deploy a Drone that has stats based on Gremlin tier."
+LocLongDescription="Deploy a Drone that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Deploy a Drone that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>60</font> Aim, <font color='#53B45E'>3</font> Health, <font color='#53B45E'>10</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>0</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Magnetic: <font color='#53B45E'>70</font> Aim, <font color='#53B45E'>5</font> Health, <font color='#53B45E'>10</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>1</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Beam: <font color='#53B45E'>80</font> Aim, <font color='#53B45E'>7</font> Health, <font color='#53B45E'>10</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>2</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Costs <font color='#53B45E'>2</font> Actions. <br><Bullet/> The Drone has the perks to Drone Shock, Stunner, and Repair."
+
+[PR_DeployableResistanceMec X2AbilityTemplate]
+LocFriendlyName="Deployable Resistance Mec"
+LocHelpText="Deploy a Resistance Mec that has stats based on Gremlin tier."
+LocLongDescription="Deploy a Resistance Mec that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Deploy a Resistance Mec that has stats based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Conventional: <font color='#53B45E'>60</font> Aim, <font color='#53B45E'>4</font> Health, <font color='#53B45E'>20</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>0</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Magnetic: <font color='#53B45E'>70</font> Aim, <font color='#53B45E'>6</font> Health, <font color='#53B45E'>20</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>1</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Beam: <font color='#53B45E'>80</font> Aim, <font color='#53B45E'>8</font> Health, <font color='#53B45E'>20</font> Defense, <font color='#53B45E'>0</font> Dodge, <font color='#53B45E'>2</font> Armor, <font color='#53B45E'>15</font> Mobility. <br><Bullet/> Costs <font color='#53B45E'>2</font> Actions. <br><Bullet/> The Resistance Mec has the perks to Suppression, and Micro Missle."
+
+[PR_AcidMineProtocol X2AbilityTemplate]
+LocFriendlyName="Acid Mine Protocol"
+LocHelpText="Plant an Acid Mine on a target that will detonate when the target is damaged dealing Acid Damage, apply Acid burning, and Shred armor to enemies caught in the detonation."
+LocLongDescription="Plant an Acid Mine on a target that will detonate when the target is damaged dealing Acid Damage, apply Acid burning, and Shred armor to enemies caught in the detonation. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Plant an Acid Mine on a target that will detonate when the target is damaged dealing Acid Damage, apply Acid burning, and Shred armor to enemies caught in the detonation. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>2 - 5</font> Acid Damage, <font color='#53B45E'>3</font> Shred. <br><Bullet/> Magnetic: <font color='#53B45E'>4 - 6</font> Acid Damage, <font color='#53B45E'>4</font> Shred. <br><Bullet/> Beam: <font color='#53B45E'>6 - 8</font> Acid Damage, <font color='#53B45E'>5</font> Shred. <br><Bullet/> Applies Acid Burning. <br><Bullet/> 1 Action Turn Ending. <br><Bullet/> First shot against a target with a mine on them will be a guaranteed hit."
+
+[PR_CausticProtocol X2AbilityTemplate]
+LocFriendlyName="Caustic Protocol"
+LocHelpText="Send your Gremlin to deal Acid Damage, apply Acid burning, and Shred Armor."
+LocLongDescription="Send your Gremlin to deal Acid Damage, apply Acid burning, and Shred Armor. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Send your Gremlin to deal Acid Damage, apply Acid burning, and Shred Armor. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>1 - 3</font> Acid Damage, <font color='#53B45E'>2</font> Shred. <br><Bullet/> Magnetic: <font color='#53B45E'>3 - 5</font> Acid Damage, <font color='#53B45E'>3</font> Shred. <br><Bullet/> Beam: <font color='#53B45E'>5 - 7</font> Acid Damage, <font color='#53B45E'>4</font> Shred. <br><Bullet/> Applies Acid Burning. <br><Bullet/> 1 Action Non-Turn Ending."
+
+[PR_ArmorProtocol X2AbilityTemplate]
+LocFriendlyName="Armor Protocol"
+LocHelpText="Send your Gremlin to protect an ally temporarily increasing their Armor and Dodge but reducing Defense for <font color='#53B45E'>1</font> Turn. Free Action."
+LocLongDescription="Send your Gremlin to protect an ally temporarily increasing their Armor and Dodge but reducing Defense for <font color='#53B45E'>1</font> Turn. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. Free Action."
+LocPromotionPopupText="<Bullet/> Send your Gremlin to protect an ally temporarily increasing their Armor and Dodge but reducing Defense for <font color='#53B45E'>1</font> Turn. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>3</font> Armor, <font color='#53B45E'>50</font> Dodge, <font color='#53B45E'>-50</font> Defense.<br><Bullet/> Magnetic: <font color='#53B45E'>4</font> Armor, <font color='#53B45E'>70</font> Dodge, <font color='#53B45E'>-50</font> Defense.<br><Bullet/> Beam: <font color='#53B45E'>5</font> Armor, <font color='#53B45E'>90</font> Dodge, <font color='#53B45E'>-50</font> Defense. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. Free Action."
+
+[PR_HotwireProtocol X2AbilityTemplate]
+LocFriendlyName="Hotwire Protocol"
+LocHelpText="Supercharge an allied Mechanical unit giving them a Standard Action Point this turn."
+LocLongDescription="Supercharge an allied Mechanical unit giving them a Standard Action Point this turn. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Supercharge an allied Mechanical unit giving them a Standard Action Point this turn. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. <br><Bullet/> Non-Turn Ending."
+
+[PR_AcidGrenadeAirdrop X2AbilityTemplate]
+LocFriendlyName="Acid Grenade Airdrop"
+LocHelpText="Send your gremlin to an ally or yourself and add <font color='#53B45E'>1</font> Acid Grenade to their inventory. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocLongDescription="Send your gremlin to an ally or yourself and add <font color='#53B45E'>1</font> Acid Grenade to their inventory. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Send your gremlin to an ally or yourself and add <font color='#53B45E'>1</font> Acid Grenade to their inventory. <br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Upgrades to Acid Bomb once Acid Bombs are researched. <br><Bullet/> Non-Turn Ending."
+
+[PR_CausticEngineer X2AbilityTemplate]
+LocFriendlyName="Caustic Engineer"
+LocHelpText="Caustic Protocol, Acid Grenade Airdrop, and Acid Mine Protocol all gain <font color='#53B45E'>1</font> charge."
+LocLongDescription="Caustic Protocol, Acid Grenade Airdrop, and Acid Mine Protocol all gain <font color='#53B45E'>1</font> charge."
+LocPromotionPopupText="Caustic Protocol, Acid Grenade Airdrop, and Acid Mine Protocol all gain <font color='#53B45E'>1</font> charge."
+
+[PR_MechanicalSupremacy X2AbilityTemplate]
+LocFriendlyName="Mechanical Supremacy"
+LocHelpText="Supercharge an allied mechanical unit increasing their Aim, Crit, Defense, Dodge, Armor, and Mobility based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocLongDescription="Supercharge an allied mechanical unit increasing their Aim, Crit, Defense, Dodge, Armor, and Mobility based on Gremlin tier. Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission."
+LocPromotionPopupText="<Bullet/> Supercharge an allied mechanical unit increasing their Aim, Crit, Defense, Dodge, Armor, and Mobility based on Gremlin tier.<br><Bullet/> Usable <font color='#53B45E'><Ability:SelfCharges/></font> time(s) per mission. <br><Bullet/> Conventional: <font color='#53B45E'>10</font> Aim, <font color='#53B45E'>10</font> Crit, <font color='#53B45E'>10</font> Defense, <font color='#53B45E'>20</font> Dodge, <font color='#53B45E'>2</font> Armor, <font color='#53B45E'>4</font> Mobility. <br><Bullet/> Magnetic: <font color='#53B45E'>15</font> Aim, <font color='#53B45E'>15</font> Crit, <font color='#53B45E'>15</font> Defense, <font color='#53B45E'>30</font> Dodge, <font color='#53B45E'>3</font> Armor, <font color='#53B45E'>6</font> Mobility.<br><Bullet/> Beam: <font color='#53B45E'>20</font> Aim, <font color='#53B45E'>20</font> Crit, <font color='#53B45E'>20</font> Defense, <font color='#53B45E'>40</font> Dodge, <font color='#53B45E'>4</font> Armor, <font color='#53B45E'>8</font> Mobility.<br><Bullet/> Non-Turn Ending. <br><Bullet/> The buff lasts for <font color='#53B45E'>4</font> turns. <br><Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."

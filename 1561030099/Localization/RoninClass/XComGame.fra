@@ -1,0 +1,239 @@
+[MZRoninProficency X2AbilityTemplate]
+LocFriendlyName="Threefold Path"
+LocLongDescription="As a practioner of three distinct styles, the <ability:CLASSNAME/> continuously hones thier skill with the sword."
+LocHelpText="As a practioner of three distinct styles, the <ability:CLASSNAME/> continuously hones thier skill with the sword."
+LocFlyOverText="Threefold Path"
+LocPromotionPopupText="<font color='#CA7200'>LEVEL I</font> (gained at <Ability:RANKNAME1/> rank [1])<br/><Bullet/> Gain <font color='#53b45e'>+10</font> to hit with melee attacks.<br/><br/><font color='#CA7200'>LEVEL II</font> (gained at <Ability:RANKNAME3/> rank [3])<br/><Bullet/> Critical Damage with sword skills increased by <font color='#53b45e'>1</font>.<br/><Bullet/> Gain a free action, <font color='#aca68a'>Force Boost: Musou</font>.<br/><Bullet/> When used, Musou extends the duration of the current stance by <font color='#53b45e'>1</font>.<br/><Bullet/> Additionally, on the turn Musou is used, stance duration will not be reduced by sword skills.<br/><Bullet/> Musou has a <font color='#53b45e'>3</font> turn cooldown.<br/><br/><font color='#CA7200'>LEVEL III</font> (gained at <Ability:RANKNAME6/> rank [6])<br/><Bullet/> Critical Damage with sword skills increased by an additional <font color='#53b45e'>1</font>, for a total of <font color='#53b45e'>2</font>.<br/><Bullet/> Gain a finisher, <font color='#aca68a'>Force Break: Issen</font>.<br/><Bullet/> Issen can only be used during Musou.<br/><Bullet/> When used, Issen attacks all enemies in target area, attempting to instantly kill them. <br/><Bullet/> Using Issen will break Musou, rendering it unuseable for the rest of the battle."
+
+[MZRoninMusou X2AbilityTemplate]
+LocFriendlyName="Force Boost: Musou"
+LocLongDescription="Free Action. Any Stance. Extends the current stance by one turn, and sword skills will not expend additional turns."
+LocHelpText="Free Action. Any Stance. Extends the current stance by one turn, and sword skills will not expend additional turns."
+LocFlyOverText="Force Boost: Musou"
+LocPromotionPopupText="<Bullet/> Using a finisher while Musou is active will not consume the current stance, but the <Ability:CLASSNAME/> will still be exhausted on the following turn."
+
+[MZRoninKaiten X2AbilityTemplate]
+LocFriendlyName="Kaiten"
+LocLongDescription="During Musou, sword skills will crit regardless of stance."
+LocHelpText="During Musou, sword skills will crit regardless of stance"
+LocFlyOverText="Kaiten"
+
+[MZRoninIbuki X2AbilityTemplate]
+LocFriendlyName="Ibuki"
+LocLongDescription="Activating Musou heals the <Ability:CLASSNAME/> for a portion of thier missing health."
+LocHelpText="Activating Musou heals the <Ability:CLASSNAME/> for a portion of thier missing health."
+LocFlyOverText="Ibuki"
+
+[MZRoninMikiri X2AbilityTemplate]
+LocFriendlyName="Mikiri"
+LocLongDescription="On activating Musou or any Finisher, prepare to avoid the next incoming attack."
+LocHelpText="On activating Musou or any Finisher, prepare to avoid the next incoming attack."
+LocFlyOverText="Mikiri"
+
+[MZRoninFullProficency X2AbilityTemplate]
+LocFriendlyName="Full Proficiency"
+LocLongDescription="Enhances the effect of all stance effects and abilities that scale with proficiency."
+LocHelpText="Enhances the effect of all stance effects and abilities that scale with proficiency."
+LocFlyOverText="Full Proficiency"
+LocPromotionPopupText="<Bullet/> Threefold Path: Critical Damage bonus is incread by <font color='#53b45e'>1</font>, for a total of <font color='#53b45e'>3</font>.<br/><Bullet/> Upper Stance: Accuracy bonus increased by <font color='#53b45e'>5</font>, for a total of <font color='#53b45e'>25</font>.<br/><Bullet/> Clear Stance: Barrier is increased by <font color='#53b45e'>1</font>, for a total of <font color='#53b45e'>5</font>.<br/><Bullet/> Armour Piercer: Shred is increased by <font color='#53b45e'>1</font>, for a total of <font color='#53b45e'>4</font>."
+
+
+[MZRoninUpperSlash X2AbilityTemplate]
+LocFriendlyName="Upward Slash"
+LocLongDescription="Slash any enemy within movement range, then assume Upper Stance. Critical Hit while in Upper Stance."
+LocHelpText="Slash any enemy within movement range, then assume Upper Stance. Critical Hit while in Upper Stance."
+LocFlyOverText="Upward Slash"
+LocPromotionPopupText="<font color='#CA7200'>UPPER STANCE I</font> (gained at <Ability:RANKNAME1/> rank [1])<br/><Bullet/> Upper Stance increases to hit with sword skills by <font color='#53b45e'>10</font>. <br/><Bullet/> Certain sword skills will recieve <font color='#53b45e'>+100</font> Critical Chance while in Upper Stance.<br/><Bullet/> Sword skills performed in Upper Stance cannot be countered or reflected.<br/><Bullet/> Automatically avoid certain retaliation skills triggered by damaging enemies.<br/><Bullet/> Upper Stance is primarily associated with sword skills that do increased damage or bypass certain defenses.<br/><Bullet/> Upper Stance lasts <font color='#53b45e'>5</font> turns.<br/><br/><font color='#CA7200'>UPPER STANCE II</font> (gained at <Ability:RANKNAME3/> rank [3])<br/><Bullet/> To hit bonus increased by <font color='#53b45e'>5</font>, for a total of <font color='#53b45e'>15</font>. <br/><Bullet/> Gain immunity to Acid, Fire and Poison during Upper Stance.<br/><br/><font color='#CA7200'>UPPER STANCE III</font> (gained at <Ability:RANKNAME6/> rank [6])<br/><Bullet/> To hit bonus increased by <font color='#53b45e'>5</font>, for a total of <font color='#53b45e'>20</font>. <br/><Bullet/> Gain immunity to Explosion damage during Upper Stance."
+
+[MZRoninHelmSplitter X2AbilityTemplate]
+LocFriendlyName="Helm Splitter"
+LocLongDescription="Any Stance. Powerful overhead slash deals <Ability:MZAddElemTargetDamage/> damage but has reduced accuracy against mobile targets. Critical Hit while in Upper Stance."
+LocHelpText="Any Stance. Powerful overhead slash deals <Ability:MZAddElemTargetDamage/> damage but has reduced accuracy against mobile targets. Critical Hit while in Upper Stance."
+LocFlyOverText="Helm Splitter"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by two turns.<br/><Bullet/> Helm Splitter's to hit penalty depends on the target's current mobility.<br/><Bullet/> Recieves double the critical damage bonus from Threefold Path."
+
+[MZRoninFireSlash X2AbilityTemplate]
+LocFriendlyName="Flame Grater"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Deals <Ability:MZAddElemTargetDamage/> damage coverted to Fire. Critical Hit while in Upper Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Deals <Ability:MZAddElemTargetDamage/> damage coverted to Fire. Critical Hit while in Upper Stance."
+LocFlyOverText="Flame Grater"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by one turn.<br/><Bullet/> Any weakness, resistance or immunity to melee damage will not apply."
+
+[MZRoninArmourPierce X2AbilityTemplate]
+LocFriendlyName="Armour Piercer"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Pierces and Shreds armour. Critical Hit while in Upper Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Pierces and Shreds armour. Critical Hit while in Upper Stance."
+LocFlyOverText="Armour Piercer"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by one turn.<br/><Bullet/> Pierces all armour.<br/><Bullet/> Shreds 1~3 armour depending on proficiency."
+
+[MZRoninDemonSlayer X2AbilityTemplate]
+LocFriendlyName="Hamanoha"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Bypasses shields and sustain. Critical Hit while in Upper Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Bypasses shields and sustain. Critical Hit while in Upper Stance."
+LocFlyOverText="Hamanoha"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by one turn."
+
+[MZRoninSwallowSoar X2AbilityTemplate]
+LocFriendlyName="Swallow Soar"
+LocLongDescription="Finisher. Charge a single enemy and slash them three times for <Ability:MZAddElemTargetDamage/> damage. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Upper Stance."
+LocHelpText="Finisher. Charge a single enemy and slash them three times for <Ability:MZAddElemTargetDamage/> damage. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Upper Stance."
+LocFlyOverText="Swallow Soar"
+LocPromotionPopupText="<Bullet/> Ends the current stance, regardless of turns remaining.<br/><Bullet/> Exhaustion reduces available action points on the next turn to 1, and prevents the use of sword skills."
+
+[MZRoninChargeThrust X2AbilityTemplate]
+LocFriendlyName="Charging Thrust"
+LocLongDescription="Slash any enemy within movement range, then assume Clear Stance. Critical Hit while in Clear Stance."
+LocHelpText="Slash any enemy within movement range, then assume Clear Stance. Critical Hit while in Clear Stance."
+LocFlyOverText="Charging Thrust"
+LocPromotionPopupText="<font color='#CA7200'>CLEAR STANCE I</font> (gained at <Ability:RANKNAME1/> rank [1])<br/><Bullet/> When using sword skills in Clear Stance, gain a barrier that can absorb <font color='#53b45e'>2</font> damage.<br/><Bullet/> Sword skills that cause Clear Stance to end early will not cancel the barrier.<br/><Bullet/> While in Clear Stance, the <Ability:CLASSNAME/> cannot be criticaly hit.<br/><Bullet/> Certain sword skills will recieve <font color='#53b45e'>+100</font> Critical Chance while in Clear Stance.<br/><Bullet/> Clear Stance is primarily associated with sword skills that apply crowd control effects.<br/><Bullet/> Clear Stance lasts <font color='#53b45e'>5</font> turns.<br/><br/><font color='#CA7200'>CLEAR STANCE II</font> (gained at <Ability:RANKNAME3/> rank [3])<br/><Bullet/> Clear Stance Barrier can absorb an additional point of damage, for a total of <font color='#53b45e'>3</font>.<br/><br/><font color='#CA7200'>CLEAR STANCE III</font> (gained at <Ability:RANKNAME6/> rank [6])<br/><Bullet/> Clear Stance Barrier can absorb an additional point of damage, for a total of <font color='#53b45e'>4</font>."
+
+[MZRoninHazeSlash X2AbilityTemplate]
+LocFriendlyName="Haze Slash"
+LocLongDescription="Any Stance. Slash any enemy within movement range, dealing <Ability:MZAddElemTargetDamage/> damage and inflicting sleep. Critical Hit while in Clear Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range, dealing <Ability:MZAddElemTargetDamage/> damage and inflicting sleep. Critical Hit while in Clear Stance."
+LocFlyOverText="Haze Slash"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by two turns.<br/><Bullet/> Sleeping enemies lose all actions if not awoken before thier turn starts.<br/><Bullet/> If a sleeping target is hit, they take increased damage and wake up."
+
+[MZRoninLightningStab X2AbilityTemplate]
+LocFriendlyName="Lightning Stab"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Damage is converted to Electric, and inflicts Disoriented. Critical Hit while in Clear Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Damage is converted to Electric, and inflicts Disoriented. Critical Hit while in Clear Stance."
+LocFlyOverText="Lightning Stab"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by one turn.<br/><Bullet/> Any weakness, resistance or immunity to melee damage will not apply.<br/><Bullet/> If the target is already disoriented, they will be stunned instead."
+
+[MZRoninArmStrike X2AbilityTemplate]
+LocFriendlyName="Arm Strike"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Disables the target's primary weapon. Critical Hit while in Clear Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Disables the target's primary weapon. Critical Hit while in Clear Stance."
+LocFlyOverText="Arm Strike"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by one turn."
+
+[MZRoninDeftThrust X2AbilityTemplate]
+LocFriendlyName="Deft Thrust"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Provokes target. Critical Hit while in Clear Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Provokes target. Critical Hit while in Clear Stance."
+LocFlyOverText="Deft Thrust"
+LocPromotionPopupText="<Bullet/> Unlike most sword skills, Deft Thrust does not reduce stance duration."
+
+[MZRoninMirrorMoon X2AbilityTemplate]
+LocFriendlyName="Mirror Moon"
+LocLongDescription="Any Stance. Prepare to slash any enemy that moves or attacks from close range. Critical Hit while in Clear Stance."
+LocHelpText="Any Stance. Prepare to slash any enemy that moves or attacks from close range. Critical Hit while in Clear Stance."
+LocFlyOverText="Mirror Moon Readied!"
+LocPromotionPopupText="<Bullet/> Each attack made reduces the duration of the current stance by one turn.<br/><Bullet/> If the current stance's duration expires, no further attacks will be made."
+[MZRoninMirrorMoonAttack X2AbilityTemplate]
+LocFriendlyName="Mirror Moon"
+LocFlyOverText="Mirror Moon"
+
+[MZRoninStoneThrust X2AbilityTemplate]
+LocFriendlyName="Stone Thrust"
+LocLongDescription="Finisher. Slash any enemy within movement range, imprisioning it in stasis. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Clear Stance."
+LocHelpText="Finisher. Slash any enemy within movement range, imprisioning it in stasis. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Clear Stance."
+LocFlyOverText="Stone Thrust"
+LocPromotionPopupText="<Bullet/> Ends the current stance, regardless of turns remaining.<br/><Bullet/> Exhaustion reduces available action points on the next turn to 1, and prevents the use of sword skills."
+
+[MZRoninSheathStrike X2AbilityTemplate]
+LocFriendlyName="Sheath Strike"
+LocLongDescription="Slash any enemy within movement range, then assume Draw Stance. Critical Hit while in Draw Stance."
+LocHelpText="Slash any enemy within movement range, then assume Draw Stance. Critical Hit while in Draw Stance."
+LocFlyOverText="Sheath Strike"
+LocPromotionPopupText="<font color='#CA7200'>DRAW STANCE I</font> (gained at <Ability:RANKNAME1/> rank [1])<br/><Bullet/> When using sword skills in Draw Stance, gain a move-only action point.<br/><Bullet/> Mobility is reduced for the turn when the action point is granted.<br/><Bullet/> Certain sword skills will recieve <font color='#53b45e'>+100</font> Critical Chance while in Draw Stance.<br/><Bullet/> Draw Stance is primarily associated with sword skills that hit multiple targets.<br/><Bullet/> Draw Stance lasts <font color='#53b45e'>5</font> turns.<br/><br/><font color='#CA7200'>DRAW STANCE II</font> (gained at <Ability:RANKNAME3/> rank [3])<br/><Bullet/> Gain Shadowstep during Draw Stance.<br/><br/><font color='#CA7200'>DRAW STANCE III</font> (gained at <Ability:RANKNAME6/> rank [6])<br/><Bullet/> Mobility is no longer reduced when the action point is granted."
+
+[MZRoninHorizontalSlice X2AbilityTemplate]
+LocFriendlyName="Horizontal Slice"
+LocLongDescription="Any Stance. Slice through an enemy within movement range, damaging enemies in a cone behind them. Critical Hit while in Draw Stance."
+LocHelpText="Any Stance. Slice through an enemy within movement range, damaging enemies in a cone behind them. Critical Hit while in Draw Stance."
+LocFlyOverText="Horizontal Slice"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by two turns.<br/><Bullet/> Deals <Ability:MZAddElemMultiDamage/> base damage to secondary targets."
+
+[MZRoninAirBlade X2AbilityTemplate]
+LocFriendlyName="Air Blade"
+LocLongDescription="Any Stance. Slash an enemy at medium range without moving. Critical Hit while in Any Stance."
+LocHelpText="Any Stance. Slash an enemy at medium range without moving. Critical Hit while in Any Stance."
+LocFlyOverText="Air Blade"
+LocPromotionPopupText="<Bullet/> Unlike most sword skills, Air Blade does not reduce stance duration.<br/><Bullet/> Primarily useful when it is too dangerous to get close to the target.<br/><Bullet/> If used against a flanked target, Air Blade will often critically hit even outside of Draw Stance."
+
+[MZRoninSnowWind X2AbilityTemplate]
+LocFriendlyName="Snow Wind"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Damage is coverted to Cold, and applies holotargeting. Critical Hit while in Draw Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Damage is coverted to Cold, and applies holotargeting. Critical Hit while in Draw Stance."
+LocFlyOverText="Snow Wind"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by one turn.<br/><Bullet/> Any weakness, resistance or immunity to melee damage will not apply."
+
+[MZRoninFootSweep X2AbilityTemplate]
+LocFriendlyName="Foot Sweep"
+LocLongDescription="Any Stance. Slash any enemy within movement range. Immobilizes the target. Critical Hit while in Draw Stance."
+LocHelpText="Any Stance. Slash any enemy within movement range. Immobilizes the target. Critical Hit while in Draw Stance."
+LocFlyOverText="Foot Sweep"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by one turn."
+
+[MZRoninWhirlwind X2AbilityTemplate]
+LocFriendlyName="Whirlwind Assault"
+LocLongDescription="Any Stance. Slash multiple enemies in target area. Critical Hit while in Draw Stance."
+LocHelpText="Any Stance. Slash multiple enemies in target area. Critical Hit while in Draw Stance."
+LocFlyOverText="Whirlwind Assault"
+LocPromotionPopupText="<Bullet/> Reduces the duration of the current stance by two turns.<br/><Bullet/> Number of enemies attacked is limited by the remaining duration of the current stance."
+
+[MZRoninPetalScatter X2AbilityTemplate]
+LocFriendlyName="Petal Scatter"
+LocLongDescription="Finisher. Slash an enemy in movement range, damaging all foes near them. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Draw Stance."
+LocHelpText="Finisher. Slash an enemy in movement range, damaging all foes near them. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Draw Stance."
+LocFlyOverText="Petal Scatter"
+LocPromotionPopupText="<Bullet/> Ends the current stance, regardless of turns remaining.<br/><Bullet/> Exhaustion reduces available action points on the next turn to 1, and prevents the use of sword skills.<br/><Bullet/> Deals an additional hit if striking 3 or fewer targets.<br/><Bullet/> This bonus hit deals reduced base damage."
+
+[MZRoninUpperStanceConcealBreak X2AbilityTemplate]
+LocFriendlyName="Upper Initiative"
+LocLongDescription="Assume Upper Stance when breaking concealment if not already in a stance."
+LocHelpText="Assume Upper Stance when breaking concealment if not already in a stance."
+LocFlyOverText="Upper Initiative"
+LocPromotionPopupText="<Bullet/> Upper Stance lasts only 3 turns when triggered this way."
+[MZRoninUpperBreakPassive X2AbilityTemplate]
+LocFriendlyName="Upper Initiative"
+LocLongDescription="Assume Upper Stance when breaking concealment if not already in a stance."
+LocHelpText="Assume Upper Stance when breaking concealment if not already in a stance."
+LocFlyOverText="Upper Initiative"
+
+[MZRoninClearStanceConcealBreak X2AbilityTemplate]
+LocFriendlyName="Clear Initiative"
+LocLongDescription="Assume Clear Stance when breaking concealment if not already in a stance."
+LocHelpText="Assume Clear Stance when breaking concealment if not already in a stance."
+LocFlyOverText="Clear Initiative"
+LocPromotionPopupText="<Bullet/> Clear Stance lasts only 3 turns when triggered this way."
+[MZRoninClearBreakPassive X2AbilityTemplate]
+LocFriendlyName="Clear Initiative"
+LocLongDescription="Assume Clear Stance when breaking concealment if not already in a stance."
+LocHelpText="Assume Clear Stance when breaking concealment if not already in a stance."
+LocFlyOverText="Clear Initiative"
+
+[MZRoninDrawStanceConcealBreak X2AbilityTemplate]
+LocFriendlyName="Draw Initiative"
+LocLongDescription="Assume Draw Stance when breaking concealment if not already in a stance."
+LocHelpText="Assume Draw Stance when breaking concealment if not already in a stance."
+LocFlyOverText="Draw Initiative"
+LocPromotionPopupText="<Bullet/> Draw Stance lasts only 3 turns when triggered this way."
+[MZRoninDrawBreakPassive X2AbilityTemplate]
+LocFriendlyName="Draw Initiative"
+LocLongDescription="Assume Draw Stance when breaking concealment if not already in a stance."
+LocHelpText="Assume Draw Stance when breaking concealment if not already in a stance."
+LocFlyOverText="Draw Initiative"
+
+[MZRoninSensei X2AbilityTemplate]
+LocFriendlyName="Sensei"
+LocLongDescription="Any Stance. Grant an extra action to a squadmate. Additional effect depending on current stance."
+LocHelpText="Any Stance. Grant an extra action to a squadmate. Additional effect depending on current stance."
+LocFlyOverText="Sensei"
+LocPromotionPopupText="<Bullet/> Sensei can be used to get squadmates out of tough situations where they need an extra attack or move.<br/><Bullet/> In Upper Stance, grant temporary immunity to Acid, Fire and Poison.<br/><Bullet/> In Clear Stance, grant Clear Stance Barrier to both the squadmate and the <ability:CLASSNAME/>. <br/><Bullet/> In Draw Stance, grant the squadmate Shadowstep for one turn."
+
+[MZRoninIssen X2AbilityTemplate]
+LocFriendlyName="Force Break: Issen"
+LocLongDescription="Force Break Finisher. Slash all enemies in target area, attempting to instantly kill them. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Any Stance."
+LocHelpText="Force Break Finisher. Slash all enemies in target area, attempting to instantly kill them. Exhausts the <Ability:CLASSNAME/>. Critical Hit while in Any Stance."
+LocFlyOverText="Force Break: Issen"
+LocPromotionPopupText="<Bullet/> Only usable during Musou. <br/><Bullet/> Once Issen has been used, Musou will not be usable again during this battle.<br/><Bullet/>Ends Musou and the current stance, regardless of turns remaining.<br/><Bullet/> Exhaustion reduces available action points on the next turn to 1, and prevents the use of sword skills."
+
+[MZRoninSereneMind X2AbilityTemplate]
+LocFriendlyName="Serene Mind"
+LocLongDescription="While in a stance, gain immunity to most mental ailments."
+LocHelpText="While in a stance, gain immunity to most mental ailments."
+LocFlyOverText="Serene Mind"
+LocPromotionPopupText="<Bullet/> Grants immunity to Disorient, Mental, Panic, Stun, and Unconcious."

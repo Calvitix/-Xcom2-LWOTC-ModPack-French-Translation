@@ -1,0 +1,16 @@
+; Surcharges pour les entrées du BESTIAIRE DE L'UFOPÉDIA
+
+[UIPersonnel_DropDown_Bestiary]
+[UIPersonnel_DropDown_Bestiary_MOCX]
+m_strTitle=EXAMEN DES SOLDATS ENNEMIS
+m_strScientistTab=EXAMEN DES SOLDATS ENNEMIS
+
+[UIBestiary_MainMenu]
+[UIBestiary_MainMenu_MOCX]
+m_strNumKilledLabel=UNITÉS XCOM ÉLIMINÉES
+DismissButtonLabel="ÉLIMINER L'UNITÉ"
+DismissButtonText="Vous ne pouvez pas éliminer <XGParam:StrValue0/!UnitName/> des forces ennemies ici.\nVeuillez retrouver cette unité sur le champ de bataille et utiliser la fonction « Éliminer » (définitivement) disponible sur place, autrement dit, TUEZ-LA."
+
+[UISL_AvengerHUD_Shortcuts_Bestiary_MOCX]
+LabelShortcut_BarracksMOCX=Examen des SOLDATS ENNEMIS
+TooltipShortcut_BarracksMOCX="Accéder au menu d'examen des SOLDATS ENNEMIS"

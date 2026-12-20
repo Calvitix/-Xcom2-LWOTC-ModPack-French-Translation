@@ -1,0 +1,7 @@
+[X2DownloadableContentInfo_WOTC_AccurateCoveringFire]
+
+LocCoveringFireAimEffectName="Covering Fire"
+LocCoveringFireAimEffectDesc="This unit has been targeted by an overwatching unit with the Covering Fire ability, conferring <font color='#CA7200'><Ability:COVERING_FIRE_APPLIED_AIM_PENALTY/></font> to aim for the rest of the turn."
+
+LocCoveringFireCoverAbilityDesc = ", and reaction shots ignore <font color='#3ABD23'><Ability:COVERING_FIRE_COVER_DEFENSE_MULTIPLIER/>%</font> of the target's defense granted from cover"
+LocCoveringFireAimAbilityDesc = "Reaction shots also apply a <font color='#CA7200'><Ability:COVERING_FIRE_APPLIED_AIM_PENALTY/></font> Aim penalty to the target for one turn."

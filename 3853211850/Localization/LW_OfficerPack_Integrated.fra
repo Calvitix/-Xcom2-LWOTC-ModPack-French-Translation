@@ -1,0 +1,21 @@
+; Officer rank names, 0-7 exactly as LWOTC ships them, + rank 8 (Brigadier).
+[LWOfficerUtilities]
+LWOfficerRankNames[0]="NCO"
+LWOfficerRankNames[1]="2nd Lieutenant"
+LWOfficerRankNames[2]="1st Lieutenant"
+LWOfficerRankNames[3]="Captain"
+LWOfficerRankNames[4]="Major"
+LWOfficerRankNames[5]="Lieutenant Colonel"
+LWOfficerRankNames[6]="Colonel"
+LWOfficerRankNames[7]="Field Commander"
+LWOfficerRankNames[8]="Brigadier"
+
+LWOfficerShortNames[0]="NCO"
+LWOfficerShortNames[1]="2Lt"
+LWOfficerShortNames[2]="1Lt"
+LWOfficerShortNames[3]="Capt"
+LWOfficerShortNames[4]="Maj"
+LWOfficerShortNames[5]="LtC"
+LWOfficerShortNames[6]="Col"
+LWOfficerShortNames[7]="Cmdr"
+LWOfficerShortNames[8]="Brig"

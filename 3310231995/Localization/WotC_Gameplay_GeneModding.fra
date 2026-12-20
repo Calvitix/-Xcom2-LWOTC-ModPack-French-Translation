@@ -1,0 +1,38 @@
+[GM_IRI_BerserkGenes X2GeneModTemplate]
+Summary="Taking damage (20% chance) or panicking will cause this soldier to enter berserker rage and attack enemies in sight. Soldier becomes uncontrollable and will start shooting at enemies in their line of sight, will even reload to continue assault, frenzied unit will gain multiple action points and much stronger action economy, letting them do things that they normally shouldnt be capable of doing. "
+
+[MZ_AdrenalNeurosympathy X2GeneModTemplate]
+DisplayName="Adrenal Neurosympathy"
+Summary="Grants a Combat Pheromones boost. Combat Pheromones boost increases Aim (+10), Crit Chance (+10), and mobility (+1) to surrounding friendly units."
+
+[MZ_NeuralDamping X2GeneModTemplate]
+DisplayName="Neural Damping"
+Summary="Grants immunity to mental afflictions and 50% resistance to damage from psionic attacks."
+
+[MZ_NeuralFeedback X2GeneModTemplate]
+DisplayName="Neural Feedback"
+Summary="Causes 4 damage to psi attackers and puts all of their psi abilities on cooldown. Does not reduce the attacker's chance of success. Has cataclysmic feedback effect if enemy with solace aura or bastion tries to approach the soldier."
+
+[MZ_PsyberInterface X2GeneModTemplate]
+DisplayName="Implanted Psyber Lens"
+Summary="A tiny implanted cybernetic lens calculates information that assists with hacking and targeting robotic foes (+15 hack, + 7 aim)."
+
+[MZ_RegenPheremones X2GeneModTemplate]
+DisplayName="Regen Pheromones"
+Summary="Grants a Combat Pheromones boost that cleanses damaging statuses and regenerates the health of nearby soldiers when killing an enemy. Regenerates 1 health for 3 turns, can be activated over and over again."
+
+[MZ_ViperBlood X2GeneModTemplate]
+DisplayName="Viper Blood"
+Summary="Immunity to poison and bleed poison when damaged."
+
+[MZ_DepthPerception X2GeneModTemplate]
+DisplayName="Depth Perception"
+Summary="Gives bonus aim and crit when the soldier has height advantage.(+5 aim, +5 dodge penetration, +5 critical chance)"
+
+[MZ_HyperreactivePupils X2GeneModTemplate]
+DisplayName="Hyperreactive Pupils"
+Summary="Grants an aim bonus after missing a shot (+10 aim)."
+
+[GM_BioelectricSkin X2GeneModTemplate]
+DisplayName="Bioelectric Skin"
+Summary="Detect the presence of hidden enemies within a moderate distance. Will automatically reveal Faceless and burrowed Chryssalids."

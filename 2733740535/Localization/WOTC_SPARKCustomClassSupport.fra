@@ -1,0 +1,31 @@
+;;===================================================================================================
+;;	File created by -bg- before	25/01/22	19:00	
+;;	LAST UPDATED by RustyDios	25/01/22	22:30
+;;
+;;	EXPOSING THE UI STRINGS TO LOCALISATION
+;;
+;;===================================================================================================
+
+;OLD BOX STYLE SCREEN
+[UI_SelectSparkClasses]
+ChooseTitle		= "SPARK Chassis Created"
+ChooseSubTitle	= "Select New Class Data"
+ClassTitle		= "CLASS:"
+ClassSummary	= "SUMMARY:"
+ChooseSPARK		= "SPARK"
+ChooseLater		= "LATER"
+
+;NEW CMC STYLE SCREEN
+[UI_SelectSparkClasses_CMC]
+m_strTitle			= "SPARK Chassis Created"
+m_strSubTitleTitle	= "Select New Class Data"
+
+[X2EventListener_ArmoryMenu_CMCSParks]
+strCMCMenuOption="Promotion: Program Spark"
+strCMCTooltip="Assign SPARK Core Code"
+CMCListItemDescription="Choose a class program for this chassis, gains access to new skills and abilities."
+
+[XComGame.UIAlert]
+[UISL_SPARKChooseClassInArmory]
+m_strRefuseTitle = "Unprogrammed SPARK Unit"
+m_strRefuseText = "This SPARK Unit requires programming with custom class data.\nThe unit can not be selected for a combat mission.\n\nPlease return to the armoury and promote the unit."

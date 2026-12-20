@@ -1,0 +1,282 @@
+[Header_BMR_AIR_DEFENSE X2EncyclopediaTemplate]
+ListTitle="<p align='CENTER'><font color='#F6A536'>Défense aérienne</font></p>"
+
+[BMR_REGIONAL_AIR_DEFENSE X2EncyclopediaTemplate]
+ListTitle="Présentation du système de défense aérienne"
+DescriptionTitle="Défense aérienne régionale"
+DescriptionEntry="La défense aérienne régionale relie les stations radar de la Résistance, les batteries antiaériennes, les ateliers et les pistes d'atterrissage dissimulées au sein d'un réseau unique. Les régions contactées peuvent exploiter leurs propres intercepteurs. Laisser les activités des OVNI se poursuivre sans intervenir ou échouer à les intercepter entraînera diverses pénalités."
+
+[BMR_CRASHED_UFO_RECOVERY X2EncyclopediaTemplate]
+ListTitle="Récupération d'un OVNI écrasé"
+DescriptionTitle="Récupération d'un OVNI écrasé"
+DescriptionEntry="Les OVNI abattus peuvent être récupérés pendant une durée limitée. XCOM peut déployer directement ses soldats pour sécuriser des composants précieux, ou laisser les équipes locales de récupération de la Résistance s'occuper de l'épave et recevoir une partie des ressources récupérées."
+
+[BMR_UFO_SMALL_SCOUT X2EncyclopediaTemplate]
+ListTitle="Petit éclaireur"
+DescriptionTitle="Petit OVNI éclaireur"
+DescriptionEntry="Un OVNI de reconnaissance léger doté d'un armement limité. C'est le plus petit OVNI rencontré par le réseau régional de défense aérienne et une cible relativement facile à neutraliser."
+
+[BMR_UFO_LARGE_SCOUT X2EncyclopediaTemplate]
+ListTitle="Grand éclaireur"
+DescriptionTitle="Grand OVNI éclaireur"
+DescriptionEntry="Un OVNI de reconnaissance de taille moyenne à grande, bien plus résistant que le petit éclaireur. Il surpasse son homologue plus petit en matière de résistance comme de puissance de feu, mais sa destruction permet également de récupérer beaucoup plus de matériel."
+
+[BMR_UFO_ABDUCTOR X2EncyclopediaTemplate]
+ListTitle="Ravisseur"
+DescriptionTitle="OVNI ravisseur"
+DescriptionEntry="Un OVNI lourdement blindé, conçu à l'origine pendant la première invasion pour enlever des sujets humains. Son blindage, sa puissance de feu et ses armes à rayon le rendent bien plus dangereux que les modèles éclaireurs. En contrepartie, sa récupération peut nous fournir des technologies extraterrestres d'une valeur considérable."
+
+[BMR_CrashedUFOShock X2SitRepTemplate]
+FriendlyName="CONSÉQUENCES DU CRASH D'OVNI"
+Description="L'appareil extraterrestre s'est écrasé avec une violence telle qu'il a éventré des structures, rompu des conduites de carburant et dispersé des débris en flammes sur tout le site. Une partie de l'équipage a péri lors de l'impact ; les autres se déplacent encore parmi les décombres."
+
+[BMR_CrashedUFOShockEffect X2SitRepEffectTemplate]
+FriendlyName="TRAUMATISMES DU CRASH"
+Description="Les forces ADVENT et extraterrestres survivantes commencent la mission avec 10 à 50 % de leurs PV maximum déjà perdus. Au début du premier tour de XCOM, les débris instables tuent un survivant éligible de chaque groupe ennemi."
+
+[BMR_DamagedAlienNavigation X2ItemTemplate]
+FriendlyName="Unité de navigation extraterrestre détruite"
+FriendlyNamePlural="Unités de navigation extraterrestres détruites"
+BriefSummary="Les dégâts causés par le crash et ceux subis pendant les combats ont grillé les circuits internes de l'unité de navigation et brisé plusieurs composants majeurs. Nos soldats l'ont récupérée dans l'épave, mais il ne reste malheureusement pas suffisamment d'informations intactes pour permettre des recherches. Malgré tout, son châssis en alliage extraterrestre et ses circuits inhabituels devraient encore se vendre à bon prix au Marché noir."
+TacticalText="Trop endommagée pour la recherche. Peut uniquement être vendue ou démantelée pour récupérer des matériaux."
+
+[BMR_IntactAlienNavigation X2ItemTemplate]
+FriendlyName="Unité de navigation extraterrestre"
+FriendlyNamePlural="Unités de navigation extraterrestres"
+BriefSummary="Nos soldats ont combattu à travers l'OVNI et sécurisé la section de contrôle de vol avant qu'elle ne subisse d'autres dégâts, préservant ainsi l'unité de navigation intacte. Même posée sur un établi, elle continue de calculer la position et le déplacement des objets à proximité, et corrige sa trajectoire bien plus rapidement que n'importe quel ordinateur de vol conventionnel."
+TacticalText="Un artefact de contrôle de vol intact, pouvant servir à la recherche sur la navigation extraterrestre."
+
+[BMR_DamagedUFOPowerSource X2ItemTemplate]
+FriendlyName="Source d'énergie d'OVNI détruite"
+FriendlyNamePlural="Sources d'énergie d'OVNI détruites"
+BriefSummary="L'impact et les explosions survenues à l'extérieur de l'assemblage ont provoqué l'effondrement de la structure de confinement de la source d'énergie et gravement endommagé ses systèmes à l'Élerium. Elle a été récupérée au prix de risques considérables, mais elle n'est malheureusement plus en état de servir aux recherches. Malgré tout, les alliages extraterrestres et les matériaux rares encore présents devraient se vendre à bon prix au Marché noir."
+TacticalText="Trop endommagée pour la recherche. Peut uniquement être vendue ou démantelée pour récupérer des matériaux."
+
+[BMR_IntactUFOPowerSource X2ItemTemplate]
+FriendlyName="Source d'énergie d'OVNI"
+FriendlyNamePlural="Sources d'énergie d'OVNI"
+BriefSummary="Nos soldats ont réussi à extraire la source d'énergie de l'épave instable de l'OVNI sans la détruire. Le noyau d'Élerium intact reste stable à l'intérieur de son champ de confinement et, malgré sa petite taille, semble fournir une puissance largement suffisante pour la propulsion et l'armement. Tygan a ordonné que l'unité reste scellée jusqu'à ce que nous comprenions sa conception."
+TacticalText="Un assemblage énergétique extraterrestre intact, pouvant servir à la recherche sur les sources d'énergie d'OVNI."
+
+[BMR_Aircraft_Raven X2ItemTemplate]
+FriendlyName="Raven"
+FriendlyNamePlural="Ravens"
+BriefSummary="On se souvient encore que XCOM utilisait un intercepteur appelé Raven comme principal appareil de défense aérienne pendant la première invasion, mais aucun de ses plans ni aucune donnée de recherche n'ont survécu. Notre Raven est un successeur conçu de zéro par les ingénieurs de Shen, qui reprend l'ancien nom et le même rôle. Ils ont combiné des systèmes avioniques et énergétiques que nous pouvons fabriquer aujourd'hui avec une technologie de navigation extraterrestre récupérée par nos soldats dans un OVNI. Le résultat est un nouvel intercepteur pouvant être exploité depuis les pistes d'atterrissage de la Résistance partout dans le monde."
+TacticalText="Un nouvel intercepteur régional, conçu pour reprendre le nom et le rôle du Raven de XCOM pendant la première invasion."
+
+[BMR_Aircraft_Firestorm X2ItemTemplate]
+FriendlyName="Firestorm"
+FriendlyNamePlural="Firestorms"
+BriefSummary="Nous savons que XCOM a achevé et déployé le Firestorm vers la fin de la première invasion en utilisant des technologies extraterrestres, mais aucun des plans ni aucune donnée de recherche nécessaires à la reproduction de cet appareil n'ont survécu. Le nouveau Firestorm de Shen est un successeur conçu de toutes pièces à partir de l'analyse de l'unité de navigation et de la source d'énergie extraterrestres intactes récupérées par nos soldats dans un OVNI. Les ingénieurs ont également consulté les données récupérées sur les épaves de Firestorm encore présentes sur quelques anciens champs de bataille. Il porte le même nom et remplit la même fonction que l'original, mais nous ne pouvons pas prétendre qu'il s'agit d'une restauration à l'identique."
+TacticalText="Un nouvel intercepteur haute performance, conçu pour reprendre le nom et le rôle du Firestorm de XCOM pendant la première invasion."
+
+[BMR_AirWeapon_PhoenixCannon X2ItemTemplate]
+FriendlyName="Canon Phoenix"
+FriendlyNamePlural="Canons Phoenix"
+BriefSummary="La seule chose qui nous soit parvenue est que le premier XCOM utilisait une arme aérienne appelée canon Phoenix ; ses plans et ses données de recherche ont disparu. Shen a repris ce nom pour un nouveau canon à courte portée reposant sur l'accélération magnétique d'ADVENT et des obus conventionnels. Sa conception est entièrement nouvelle, mais son objectif est simple : réduire la distance et continuer à envoyer des obus lourds dans la coque d'un appareil extraterrestre jusqu'à ce qu'il cesse de voler."
+TacticalText="Un nouveau canon d'intercepteur à tir rapide et à courte portée, qui reprend le nom du canon Phoenix de la première invasion."
+
+[BMR_AirWeapon_LaserCannon X2ItemTemplate]
+FriendlyName="Canon laser"
+FriendlyNamePlural="Canons laser"
+BriefSummary="Nous savons que XCOM a déployé des canons laser montés sur ses appareils pendant la première invasion, mais les plans et les données de recherche de cette arme ont disparu. Le canon laser actuel de Shen est une conception entièrement nouvelle, fondée sur les systèmes optiques d'ADVENT et sur les technologies énergétiques et de contrôle des champs que nous avons récupérées pendant cette guerre. Ses impulsions extrêmement concentrées atteignent presque instantanément leur cible et peuvent brûler à répétition la même section de coque dans leur portée efficace."
+TacticalText="Un nouveau canon à énergie dirigée et à tir rapide à courte portée, qui reprend l'ancien nom."
+
+[BMR_AirWeapon_PlasmaCannon X2ItemTemplate]
+FriendlyName="Canon à plasma"
+FriendlyNamePlural="Canons à plasma"
+BriefSummary="Les fusils à plasma de nos soldats doivent limiter la chaleur et la puissance à des niveaux qu'un être humain peut supporter. Une arme destinée à un intercepteur n'a pas les mêmes contraintes. Une alimentation dédiée en Élerium génère une charge massive de plasma, la confine dans une puissante enveloppe magnétique et maintient cette enveloppe stable dans l'atmosphère jusqu'à sa portée efficace. Le résultat est une puissance de feu colossale à longue portée."
+TacticalText="Une arme lourde à plasma à longue portée, conçue pour percer les blindages avancés des OVNI avant d'engager le combat rapproché."
+
+[BMR_AirWeapon_EMPCannon X2ItemTemplate]
+FriendlyName="Canon IEM"
+FriendlyNamePlural="Canons IEM"
+BriefSummary="Parfois, neutraliser une cible est plus intéressant que la détruire. Le canon IEM tire un projectile spécialement conçu pour libérer une énorme impulsion électromagnétique à l'impact. Celle-ci désactive temporairement le système de navigation et grille les circuits qui acheminent l'énergie dans l'appareil. Un impact direct à courte portée peut abattre un OVNI sans lui infliger de dégâts physiques importants."
+TacticalText="Une arme neutralisante à courte portée, conçue pour préserver les systèmes de navigation, les sources d'énergie et les autres technologies récupérables des OVNI."
+
+[BMR_AirWeapon_FusionLance X2ItemTemplate]
+FriendlyName="Lance à fusion"
+FriendlyNamePlural="Lances à fusion"
+BriefSummary="Nous savons que les Firestorm embarquaient une arme lourde appelée lance à fusion vers la fin de la première invasion, mais aucun de ses plans ni aucune donnée de recherche n'ont survécu. La nouvelle lance à fusion utilise la source d'énergie d'OVNI installée à bord du Firestorm pour déclencher instantanément un réacteur à fusion compact dans l'arme, puis dirige dans une seule direction l'immense énergie libérée par cette réaction. Il s'agit en pratique d'un réacteur utilisé comme une arme. Seul le Firestorm peut donc supporter la puissance requise, les contraintes de refroidissement et les charges structurelles qui en découlent."
+TacticalText="Une arme lourde à longue portée pour Firestorm, qui transforme directement la puissance d'un réacteur à fusion compact en une décharge concentrée."
+
+[BMR_AirConsumable_UplinkTargeting X2ItemTemplate]
+FriendlyName="Ciblage par liaison montante"
+FriendlyNamePlural="Modules de ciblage par liaison montante"
+BriefSummary="Un module à usage unique qui applique les méthodes de calcul de l'unité de navigation extraterrestre récupérée au contrôle de tir. Il combine les changements de vitesse et de direction détectés par les radars régionaux, calcule le prochain passage probable de l'OVNI et transmet les mêmes données de ciblage à toutes les armes alliées engagées. Le processeur grille sous la charge, mais ce bref avantage suffit largement à submerger l'ennemi.\n\n<font color='#53b45e'><b>Effet :</b> Module d'interception à usage unique. Garantit que les deux prochains tirs de XCOM toucheront leur cible.</font>\n<font color='#53b45e'>Chaque module ne peut être utilisé qu'une fois par bataille d'interception.</font>"
+TacticalText="Module d'interception à usage unique. Garantit que les deux prochains tirs de XCOM toucheront leur cible.\nChaque module ne peut être utilisé qu'une fois par bataille d'interception."
+
+[BMR_AirConsumable_DefenseMatrix X2ItemTemplate]
+FriendlyName="Matrice de défense"
+FriendlyNamePlural="Modules de matrice de défense"
+BriefSummary="La matrice de défense amène chaque capteur de l'OVNI à calculer une position future différente pour nos appareils. Elle joue un rôle similaire à celui des leurres utilisés dans les anciens combats aériens : tandis qu'un champ d'Élerium de courte durée déforme les signatures électromagnétiques et thermiques, l'émetteur injecte de fausses informations dans les calculs de suivi de l'OVNI ennemi. Pendant les quelques secondes précédant la destruction du régulateur, le système de contrôle de tir adverse est suffisamment perturbé pour devenir inutilisable.\n\n<font color='#53b45e'><b>Effet :</b> Module d'interception à usage unique. Toutes les attaques des OVNI échouent pendant <Ability:BMR_DEFENSE_MATRIX_SECONDS/> secondes.</font>\n<font color='#53b45e'>Chaque module ne peut être utilisé qu'une fois par bataille d'interception.</font>"
+TacticalText="Module d'interception à usage unique. Toutes les attaques des OVNI échouent pendant <Ability:BMR_DEFENSE_MATRIX_SECONDS/> secondes.\nChaque module ne peut être utilisé qu'une fois par bataille d'interception."
+
+[BMR_AirConsumable_UFOTracking X2ItemTemplate]
+FriendlyName="Suivi des OVNI"
+FriendlyNamePlural="Modules de suivi des OVNI"
+BriefSummary="Les couloirs aériens d'ADVENT sont conçus pour permettre aux appareils de disparaître rapidement derrière des zones de brouillage et de relais qui se chevauchent. Ce module transforme temporairement le réseau de communications de la Résistance, normalement utilisé pour les contacts clandestins, en un réseau de suivi aérien. Chaque relais transmet à l'intercepteur la trajectoire de fuite prévue de l'appareil ennemi, ce qui permet de garder l'OVNI en vue un peu plus longtemps.\n\n<font color='#53b45e'><b>Effet :</b> Module d'interception à usage unique. Prolonge le contact actuel avec l'OVNI de cinq secondes.</font>\n<font color='#53b45e'>Chaque module ne peut être utilisé qu'une fois par bataille d'interception.</font>"
+TacticalText="Module d'interception à usage unique. Prolonge le contact actuel avec l'OVNI de cinq secondes.\nChaque module ne peut être utilisé qu'une fois par bataille d'interception."
+
+[BMRProject_DeconstructIntactNavigation X2TechTemplate]
+DisplayName="Démantèlement de l'unité de navigation extraterrestre"
+Summary="<Bullet/>Même en dehors d'un OVNI, cet assemblage de navigation continue de réagir aux mouvements à proximité, comme s'il s'attendait à être réinstallé dans une coque à tout moment. Si nous n'avons plus besoin de préserver l'unité intacte, Shen préfère la démonter ici plutôt que de laisser disparaître sur le marché une pièce d'ingénierie extraterrestre encore fonctionnelle."
+CodeName="RÉCUPÉRATION DE NAVIGATION"
+LongDescription="<Bullet/>L'assemblage de navigation continue de corriger sa trajectoire en fonction des mouvements autour de lui, alors même qu'il n'y a plus de vaisseau à guider. Le laboratoire ne peut pas apprendre grand-chose de plus en étudiant uniquement l'unité physique. Une fois que nous aurons préservé les éléments essentiels, Shen pourra la démanteler dans des conditions contrôlées plutôt que de la traiter comme une simple épave."
+UnlockedDescription="Shen estime qu'un assemblage de navigation intact peut être soigneusement démantelé dès lors que nous n'avons plus besoin de préserver le spécimen."
+
+[BMRProject_DeconstructDamagedNavigation X2TechTemplate]
+DisplayName="Démantèlement de l'unité de navigation extraterrestre détruite"
+Summary="<Bullet/>Cette unité a été gravement endommagée pendant les combats et n'a pratiquement plus aucune valeur en tant que spécimen de recherche. À moins que nous ne soyons suffisamment désespérés pour la vendre immédiatement contre des ravitaillements, Shen pense que nous pouvons la conserver ici, la démonter nous-mêmes et récupérer tout ce qui a survécu."
+CodeName="FERRAILLE DE NAVIGATION"
+LongDescription="<Bullet/>La majeure partie du matériel de guidage a été écrasée ou grillée avant que nos hommes ne puissent l'atteindre. Il n'en reste pas suffisamment pour que le laboratoire puisse reconstituer le fonctionnement de l'appareil, mais cela ne signifie pas que l'épave est totalement inutile. Le terrain d'essai peut la démonter pièce par pièce et conserver tout ce qui a survécu aux dégâts."
+UnlockedDescription="L'unité de navigation détruite pourrait encore nous rapporter davantage entre les mains de Shen que si nous la vendions comme ferraille."
+
+[BMRProject_DeconstructIntactPowerSource X2TechTemplate]
+DisplayName="Démantèlement de la source d'énergie d'OVNI"
+Summary="<Bullet/>Le réseau de confinement est toujours intact et le noyau conserve une charge stable. Si nous n'avons plus besoin de préserver l'assemblage comme spécimen complet, Shen peut le démonter dans des conditions contrôlées plutôt que de céder à un acheteur une pièce aussi précieuse d'ingénierie extraterrestre."
+CodeName="RÉCUPÉRATION DE LA SOURCE D'ÉNERGIE"
+LongDescription="<Bullet/>Même à l'arrêt, la source d'énergie est loin d'être inerte. Son champ de confinement continue de circuler autour de l'assemblage central et plusieurs sous-systèmes restent alimentés. Shen insiste : si nous devons la démonter, autant le faire lentement au terrain d'essai, où chaque composant encore fonctionnel pourra être isolé avant l'ouverture du boîtier."
+UnlockedDescription="Shen peut démanteler une source d'énergie d'OVNI intacte dès que nous décidons que l'assemblage complet ne nous est plus nécessaire."
+
+[BMRProject_DeconstructDamagedPowerSource X2TechTemplate]
+DisplayName="Démantèlement de la source d'énergie d'OVNI détruite"
+Summary="<Bullet/>Le crash et les combats ont réduit cet assemblage énergétique en morceaux, et il ne reste pas suffisamment d'éléments intacts pour que le laboratoire puisse en tirer grand-chose. Plutôt que de vendre toute l'épave comme ferraille, Shen peut la démonter ici et trier tout ce qui mérite encore d'être conservé."
+CodeName="FERRAILLE DE SOURCE D'ÉNERGIE"
+LongDescription="<Bullet/>Le système de confinement a subi une défaillance violente et la majeure partie du matériel de contrôle est irrécupérable. Ce qui reste est instable, carbonisé et inutilisable comme spécimen de recherche, mais certains matériaux ont survécu à la rupture. Un démontage minutieux devrait permettre à Shen de récupérer les éléments utiles sans traiter l'ensemble comme un déchet."
+UnlockedDescription="La source d'énergie détruite n'est plus utile comme spécimen, mais Shen peut encore récupérer tout ce qui a survécu dans l'épave."
+
+[BMRTech_AlienNavigation X2TechTemplate]
+DisplayName="Navigation extraterrestre"
+Summary="<Bullet/>Nos soldats ont réussi à récupérer cet appareil intact pendant les combats à l'intérieur de l'OVNI, avant que les systèmes de contrôle de vol ne soient détruits. On sait que XCOM a étudié des systèmes de navigation extraterrestres similaires pendant la première invasion, mais aucune des analyses ni aucune des données de recherche de l'époque n'ont été conservées. Cette fois, nous devrons analyser un appareil fonctionnel depuis le début. Même après son retrait de l'OVNI, la vitesse à laquelle il calcule en temps réel le déplacement des objets à proximité et ajuste sa trajectoire est particulièrement impressionnante."
+CodeName="Vecteur"
+LongDescription="<Bullet/>Le principal problème rencontré par notre équipe de recherche au début a été le chiffrement des données contenues dans le système de navigation, qui utilisait un format ADVENT. Heureusement, mon expérience au sein d'une installation ADVENT m'a permis de séparer et d'interpréter les différentes couches de communication. Nous avons ainsi réussi à distinguer les informations relatives au terrain et au ciblage de la véritable logique de calcul du contrôle de vol. \n\nEn collaboration avec Shen, nous avons converti les signaux de sortie dans un format lisible par nos propres systèmes. Bien que l'utilisation directe de l'appareil extraterrestre dépasse encore nos capacités, nous pouvons désormais appliquer ses méthodes de calcul aux systèmes de contrôle de vol d'un nouvel intercepteur. Grâce à ces données, nous pourrions dépasser le simple stade des canons antiaériens et concevoir un nouvel intercepteur capable de poursuivre activement les OVNI ennemis et de les engager. -Richard Tygan"
+UnlockedDescription="L'ingénierie peut désormais construire un nouveau Raven, qui reprend le nom et le rôle de son homologue de la première invasion."
+
+[BMRTech_UFOPowerSource X2TechTemplate]
+DisplayName="Source d'énergie d'OVNI"
+Summary="<Bullet/>Nos soldats ont affronté les dangers de l'épave instable de l'OVNI et ont réussi à récupérer ce système énergétique intact sans le détruire. On sait que XCOM a utilisé une technologie énergétique extraterrestre pour créer le Firestorm pendant la première invasion, mais les données de recherche et les techniques de production de l'époque ont été perdues. Maintenant que nos recherches sur l'Élerium sont terminées, nous pouvons commencer à étudier comment ce spécimen fonctionnel peut fournir, malgré sa petite taille, l'énorme puissance nécessaire à la propulsion et à l'armement."
+CodeName="Soleil capturé"
+LongDescription="<Bullet/>Les problèmes ont commencé dès que nous avons brisé le sceau. Comme Shen le craignait, cette source d'énergie est un système bien plus avancé qu'un simple noyau d'Élerium. Le noyau d'Élerium et plusieurs régulateurs de champ sont intégrés de manière organique, presque comme des engrenages imbriqués. Même tenter de séparer un seul circuit suffisait à rendre la puissance de sortie instable. Nous avons donc dû étudier l'appareil sans le démonter : enregistrer les variations de charge de chaque régulateur à l'aide d'instruments sans contact, connecter tour à tour des charges temporaires simulant la propulsion, les armes et les systèmes auxiliaires, puis observer l'intérieur avec des équipements de balayage. \n\nNous avons ainsi confirmé que cette source d'énergie peut redistribuer instantanément sa puissance au moyen de champs, partout où elle est nécessaire, tout en maintenant la stabilité du noyau. Après avoir enregistré et analysé ce processus de redistribution, Shen a proposé que la même méthode de contrôle puisse être reproduite avec nos systèmes actuels de distribution d'énergie à l'Élerium. Peut-être... pourrons-nous enfin concevoir un intercepteur équipé du système théorique de propulsion par champ que nous n'avons jamais réussi à réaliser jusqu'à présent, faute de puissance et de résistance structurelle suffisantes. Si nous y parvenons, les progrès qui en résulteront pourraient rendre presque dérisoires toutes les avancées de l'humanité dans le domaine de l'aviation jusqu'à aujourd'hui. -Richard Tygan"
+UnlockedDescription="La technologie extraterrestre de contrôle de l'énergie nécessaire au développement du nouveau Firestorm et de la matrice de défense est désormais disponible."
+
+[BMRTech_Firestorm X2TechTemplate]
+DisplayName="Développement du Firestorm"
+Summary="<Bullet/>Nous savons que le premier XCOM a achevé et déployé un intercepteur appelé Firestorm, mais il ne nous reste que la connaissance de l'existence de cet appareil. Aucun plan ni dossier de recherche ne permet de le reproduire. En revanche, nous disposons des principes découverts grâce à une unité de navigation et une source d'énergie extraterrestres intactes. En nous appuyant sur ces technologies et sur les matériaux et moyens de fabrication dont nous disposons aujourd'hui, nous devrions pouvoir créer un véritable successeur."
+CodeName="FIRESTORM"
+LongDescription="<Bullet/>Le premier prototype disposait de bien assez de puissance, mais sa cellule ne pouvait pas la supporter. Lors du premier essai d'accélération rapide, les commandes n'ont pas réussi à suivre la réaction du système énergétique extraterrestre. La charge structurelle s'est concentrée sur un côté et l'appareil s'est retourné. Heureusement, les systèmes de sécurité ont fonctionné et le pilote volontaire n'a pas été gravement blessé. Nous avons utilisé cet accident comme point de départ de la nouvelle conception. Nous avons intégré à l'ordinateur de vol la méthode de contrôle prédictif issue du projet de navigation, afin que les charges soient redistribuées au moment même où le pilote effectue une manœuvre, puis reconstruit les principales jonctions structurelles avec des alliages extraterrestres. Nous avons également ajouté un contrôleur de distribution d'énergie indépendant pour maintenir une tension stable lorsque la propulsion et les armes exigent simultanément une puissance maximale. L'appareil révisé a pu transporter des armes lourdes de manière fiable, même lors de manœuvres brutales. Il ne s'agit pas d'une restauration du Firestorm de la première invasion, mais je pense que nous pouvons le considérer comme un nouveau successeur capable de remplir la même mission. -Lily Shen"
+UnlockedDescription="L'ingénierie peut désormais construire de nouveaux Firestorm pour leur déploiement régional."
+
+[BMRTech_PhoenixCannon X2TechTemplate]
+DisplayName="Canon Phoenix"
+Summary="<Bullet/>Les missiles Avalanche sont suffisamment fiables pour équiper tous nos intercepteurs en tant qu'arme standard, mais leur puissance de feu reste insuffisante contre les blindages les plus lourds des OVNI. Nous savons que le premier XCOM utilisait une arme aérienne appelée canon Phoenix, même si rien ne nous est parvenu sur sa conception. Grâce à notre technologie actuelle d'accélération magnétique, nous pourrions combiner des obus conventionnels avec un système de tir à courte portée beaucoup plus puissant."
+CodeName="PHOENIX"
+LongDescription="<Bullet/>Au départ, je pensais qu'il suffirait d'ajouter des bobines d'accélération au canon existant. Mais le projectile devenait moins stable lorsque l'expansion des gaz propulseurs et l'accélération électromagnétique agissaient simultanément. En répartissant les bobines en plusieurs étages et en ajustant la séquence d'allumage pour que le projectile soit d'abord attiré vers l'avant avant que la poudre ne brûle complètement, nous avons considérablement réduit le recul et les contraintes exercées sur le canon. Nous avons également ajouté de nouvelles corrections au système de contrôle de tir pour maintenir un groupement serré pendant les manœuvres à grande vitesse. Sa portée est inférieure à celle de l'Avalanche, mais dans sa zone d'efficacité, il peut envoyer des obus beaucoup plus puissants sur la cible à des intervalles bien plus courts. Nous n'avons pas reproduit la conception interne de l'ancienne arme, mais nous avons créé un nouveau canon Phoenix qui en reprend le nom et le rôle. -Lily Shen"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des canons Phoenix pour les intercepteurs régionaux."
+
+[BMRTech_LaserCannon X2TechTemplate]
+DisplayName="Canon laser"
+Summary="<Bullet/>Nous savons que le premier XCOM utilisait des canons laser montés sur ses appareils, mais aucune de leurs conceptions n'a survécu. Nous disposons aujourd'hui de condensateurs à haut rendement, de systèmes de contrôle de champ précis et de composants optiques récupérés sur ADVENT. Une nouvelle arme à impulsions, qui atteint presque instantanément sa cible sans nécessiter de projectile ni de système de guidage, pourrait donner un avantage considérable à nos intercepteurs à courte portée."
+CodeName="LANCE VERTE"
+LongDescription="<Bullet/>Le premier problème rencontré n'était pas la puissance, mais la chaleur. Les lentilles de focalisation expérimentales se déformaient après seulement quelques tirs et le faisceau commençait à se disperser. Réduire la puissance nous aurait laissés avec une arme à peine meilleure que le canon Phoenix. Nous avons donc remplacé le faisceau continu par de brèves impulsions à haute puissance et modifié le cycle de décharge des condensateurs afin que le système de focalisation puisse refroidir entre deux impulsions. La révision des composants optiques d'ADVENT nous a également permis de simplifier le trajet de focalisation. Les pertes dans l'atmosphère dispersent toujours rapidement l'énergie à longue portée, mais dans la zone d'efficacité, chaque impulsion atteint presque instantanément sa cible et peut faire fondre à répétition la même section de coque. Nous pouvons désormais maintenir une puissance de feu supérieure à celle du Phoenix sans transporter de munitions. -Lily Shen"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des canons laser pour les intercepteurs régionaux."
+
+[BMRTech_PlasmaCannon X2TechTemplate]
+DisplayName="Canon à plasma"
+Summary="<Bullet/>Les armes à plasma de l'infanterie sont limitées par la chaleur et la puissance qu'un soldat peut transporter en toute sécurité. Un intercepteur peut accueillir un générateur et un système de refroidissement bien plus importants. Si nous parvenons à agrandir l'enveloppe de confinement sans perdre sa stabilité en vol, les mêmes principes pourraient nous fournir une arme à longue portée capable d'attaquer le blindage des OVNI avant que nos pilotes n'aient à s'approcher."
+CodeName="LANCE-SOLEIL"
+LongDescription="<Bullet/>Agrandir l'arme n'a pas été particulièrement difficile. Le problème était de maintenir le plasma cohérent après sa sortie du canon. Les premiers projectiles expérimentaux perdaient leur enveloppe magnétique sous l'effet des turbulences atmosphériques et se dispersaient avant d'atteindre leur cible. Plutôt que d'utiliser un champ unique et fixe, nous avons divisé l'enveloppe en plusieurs étages magnétiques qui corrigent continuellement sa forme pendant le vol, alimentant directement ces bobines de contrôle grâce au système énergétique de l'intercepteur. Le circuit de refroidissement a également été complètement séparé de celui des armes d'infanterie, afin que la chaleur résiduelle après chaque tir puisse être dissipée par l'appareil. Le projectile révisé conserve désormais son enveloppe de manière fiable à des distances proches de celles de l'Avalanche, tout en délivrant beaucoup plus d'énergie thermique. Nous pouvons maintenant affronter de front les OVNI avancés à longue portée. -Richard Tygan"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des canons à plasma pour les intercepteurs régionaux."
+
+[BMRTech_EMPCannon X2TechTemplate]
+DisplayName="Canon IEM"
+Summary="<Bullet/>Abattre un OVNI ne présente pas grand intérêt si les systèmes de navigation et d'énergie que nous espérions étudier sont détruits avec lui. Les armes Bluescreen nous ont déjà montré comment les machines extraterrestres réagissent aux perturbations électromagnétiques. En appliquant ces connaissances à une arme aérienne, nous pourrions être capables de neutraliser le contrôle de vol et la transmission d'énergie sans déchiqueter l'ensemble de l'appareil."
+CodeName="CIEL SILENCIEUX"
+LongDescription="<Bullet/>Nos premiers essais partaient du principe qu'une impulsion électromagnétique suffisamment puissante suffirait, mais les circuits des OVNI isolaient immédiatement la section endommagée et redirigeaient l'énergie autour de celle-ci. Une impulsion plus puissante ne faisait qu'augmenter le risque de griller les équipements que nous cherchions à préserver. Nous avons donc repensé le projectile spécial : sa première impulsion déclenche volontairement certains mécanismes de protection de la cible, puis une seconde impulsion est émise après un délai, lorsque le réseau électrique ouvre une voie de dérivation. L'efficacité du couplage chute fortement avec la distance, ce qui oblige l'intercepteur à s'approcher dangereusement. Cependant, lorsque le tir atteint correctement sa cible, les systèmes de navigation et d'énergie peuvent être neutralisés sans provoquer de dégâts structurels majeurs. Nous disposons désormais d'un moyen pratique de récupérer intactes les technologies des OVNI. -Richard Tygan"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des canons IEM pour les intercepteurs régionaux."
+
+[BMRTech_FusionLance X2TechTemplate]
+DisplayName="Lance à fusion"
+Summary="<Bullet/>Les rapports datant de la fin de la première invasion indiquent que les Firestorm embarquaient une arme lourde appelée lance à fusion, mais aucun de ses plans ni aucun dossier de recherche n'a survécu. Grâce à notre technologie de plasma lourd et à ce que nous avons appris sur le contrôle de l'énergie extraterrestre, nous pourrions aller plus loin que la simple création d'un canon à plasma plus imposant : installer un réacteur à fusion compact à bord du Firestorm, l'allumer pendant un instant seulement et utiliser l'énergie de la réaction elle-même comme une arme."
+CodeName="YAMATO"
+LongDescription="<Bullet/>Le premier réacteur expérimental s'est bien allumé, mais le champ de confinement s'est effondré avant que la réaction de fusion ne puisse se stabiliser, faisant fondre ensemble la chambre de réaction et le système de focalisation. Heureusement, personne n'a été blessé, mais il était évident que notre méthode de maintien de la réaction devait être repensée. Nous avons abandonné l'idée de tirer une puissance continue comme avec un réacteur classique et avons conçu une chambre à précharge, capable d'allumer la fusion pendant un instant extrêmement bref avant d'interrompre immédiatement la réaction. Au moment de l'allumage, les principes de contrôle de champ issus du projet énergétique extraterrestre maintiennent la réaction, tandis que le canal de focalisation extrait l'énergie juste avant que le réacteur n'atteigne un état stable. La réaction est alors interrompue. Cela nous permet de libérer presque toute la puissance avant que la chambre ne se détruise. En contrepartie, le cycle de tir est long : après chaque tir, le réacteur doit refroidir et son champ de confinement doit être reconstitué. La demande instantanée en énergie et les contraintes structurelles dépassent largement ce qu'un Raven pourrait supporter. Le prototype monté sur Firestorm a effectué plusieurs cycles d'allumage de manière fiable, et une seule décharge a infligé des dégâts catastrophiques à une cloison en alliage de plusieurs mètres d'épaisseur. Au sens propre, nous avons transformé un réacteur à fusion compact entier en arme. -Lily Shen"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des lances à fusion pour les intercepteurs Firestorm."
+
+[BMRTech_UplinkTargeting X2TechTemplate]
+DisplayName="Ciblage par liaison montante"
+Summary="<Bullet/>La navigation extraterrestre ne se contente pas de suivre une position actuelle : elle calcule en permanence les variations de vitesse et de direction afin d'anticiper la prochaine manœuvre. Si nous adaptons cette méthode au contrôle de tir, les batteries régionales et les intercepteurs pourraient viser un point prédit unique, au lieu de poursuivre chacun un écho radar différent."
+CodeName="VECTEUR"
+LongDescription="<Bullet/>Le calcul en lui-même était plus simple que de faire parvenir la même réponse à toutes les unités de défense aérienne au même instant. Les radars régionaux se mettent à jour à des fréquences différentes et, lors des premiers essais, chaque arme tirait sur une position différente. Nous avons modifié le système afin que les données brutes des capteurs soient collectées par un seul processeur, synchronisées sur une référence temporelle commune, traitées à l'aide des calculs de navigation extraterrestres, puis que seules les données de guidage finales soient transmises sur le réseau de la Résistance. Le problème est qu'un module monté sur un intercepteur doit rester compact et que, même avec un refroidissement dédié, le matériel ne peut pas supporter un tel débit plus de quelques secondes. Nous avons résolu ce problème en rendant le module jetable et en le faisant volontairement fonctionner au-delà de sa limite de refroidissement pendant une brève période. Le processeur grille après une seule utilisation, mais il fournit suffisamment de données de ciblage communes pour garantir que nos tirs atteignent leur cible pendant l'engagement. -Lily Shen"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des modules de ciblage par liaison montante jetables."
+
+[BMRTech_DefenseMatrix X2TechTemplate]
+DisplayName="Matrice de défense"
+Summary="<Bullet/>Les systèmes de contrôle de champ de la source d'énergie d'OVNI ne servent pas uniquement à distribuer l'énergie. Si nous parvenons à déformer brièvement la signature électromagnétique et thermique d'un intercepteur, nous pourrions transmettre aux capteurs extraterrestres des informations contradictoires sur sa distance et sa vitesse, et ainsi faire échouer leur solution de tir sans avoir à arrêter directement les projectiles entrants."
+CodeName="CIEL VIDE"
+LongDescription="<Bullet/>Lors des premiers essais, augmenter la puissance du champ brouillait aussi bien les capteurs et les communications de notre propre intercepteur que ceux de l'ennemi. Nous étions invisibles à leurs yeux, mais nous ne voyions plus rien non plus. Nous avons abandonné l'idée de maintenir un champ unique autour de l'ensemble de l'appareil et avons opté pour des changements de phase à intervalles très courts, tandis que l'émetteur produit délibérément de fausses signatures thermiques et radar inspirées des leurres utilisés par les anciens avions de combat. Les essais du système avec l'unité de navigation extraterrestre récupérée ont montré que les capteurs recevaient des mesures différentes et ne parvenaient pas à les combiner en une solution de tir cohérente. Comme un module embarqué sur un intercepteur doit rester compact, le régulateur à Élerium ne peut pas supporter la charge très longtemps et le dispositif reste jetable. Mais pendant les quelques secondes où il fonctionne, il devrait suffire à brouiller complètement le système de tir de la cible. -Richard Tygan"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des modules de matrice de défense jetables."
+
+[BMRTech_UFOTracking X2TechTemplate]
+DisplayName="Suivi des OVNI"
+Summary="<Bullet/>Les interceptions les plus frustrantes sont celles où nous disposons encore d'une puissance de feu suffisante, mais où l'OVNI disparaît derrière le brouillage d'ADVENT. En combinant la prédiction de trajectoire de la navigation extraterrestre avec les commandes à haut rendement de la source d'énergie récupérée, nous pourrions transformer temporairement les relais de la Résistance à proximité en un réseau de suivi unique et conserver le contact un peu plus longtemps."
+CodeName="POURSUITE PROLONGÉE"
+LongDescription="<Bullet/>Lors des premiers essais, augmenter simplement la puissance des relais régionaux a aggravé les choses : leurs signaux interféraient les uns avec les autres et augmentaient les erreurs de suivi, tandis qu'une transmission prolongée risquait de révéler les positions des relais de la Résistance à ADVENT. Avec ce module, l'unité de navigation prédit la direction de fuite la plus probable de l'OVNI et attribue à chaque relais un petit secteur de recherche sans chevauchement. En poussant les émetteurs au-delà de leur puissance normale uniquement au moment nécessaire et en faisant se chevaucher les signaux dans un ordre précis, nous pouvons maintenir le contact tout en réduisant au minimum la durée d'exposition de chaque relais. Comme le module de génération de signal et le relais de communication doivent être miniaturisés pour être transportés à bord d'un intercepteur, le système est épuisé après une seule utilisation. Il peut néanmoins prolonger légèrement le contact actuel avec l'OVNI. -Richard Tygan"
+LongDescription="<Bullet/>Lors des premiers essais, augmenter simplement la puissance des relais régionaux a aggravé les choses : leurs signaux interféraient les uns avec les autres et augmentaient les erreurs de suivi, tandis qu'une transmission prolongée risquait de révéler les positions des relais de la Résistance à ADVENT. Avec ce module, l'unité de navigation prédit la direction de fuite la plus probable de l'OVNI et attribue à chaque relais un petit secteur de recherche sans chevauchement. En poussant les émetteurs au-delà de leur puissance normale uniquement au moment nécessaire et en faisant se chevaucher les signaux dans un ordre précis, nous pouvons maintenir le contact tout en réduisant au minimum la durée d'exposition de chaque relais. Comme le module de génération de signal et le relais de communication doivent être miniaturisés pour être transportés à bord d'un intercepteur, le système est épuisé après une seule utilisation. Il peut néanmoins prolonger légèrement le contact actuel avec l'OVNI. -Richard Tygan"
+UnlockedDescription="L'ingénierie peut désormais fabriquer des modules de suivi des OVNI jetables."
+
+[BMR_CrashedUFOShockEffect X2SitRepEffect_ModifyTacticalStartState]
+FriendlyName="CONSÉQUENCES DU CRASH"
+Description="Certains soldats ennemis ont été tués sur le coup lors du crash. Les survivants commencent la mission blessés et désorientés."
+
+[BMR_CrashedUFOTraumaGrantEffect X2SitRepEffect_BMRCrashTraumaGrant]
+FriendlyName="TRAUMATISMES DU CRASH"
+Description="Les ennemis survivants commencent la mission avec l'effet négatif Traumatisme du crash."
+
+[BMRSmallScoutUFORecovery X2MissionTemplate]
+DisplayName="Sécuriser le petit OVNI éclaireur"
+Briefing="Sécurisez le petit OVNI éclaireur"
+PostMissionType="Récupération du petit OVNI éclaireur"
+BriefingImage="img:///BLACKMARKET_AIR.UI.Alert_AttackSuccess"
+ObjectiveTextPools[0]="Neutralisez toutes les cibles ennemies"
+ObjectiveTextPools[1]="Sécurisez le petit OVNI éclaireur en vue de sa récupération"
+PreMissionNarratives[0]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_01"
+PreMissionNarratives[1]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_02"
+PreMissionNarratives[2]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_03"
+PreMissionNarratives[3]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_04"
+PreMissionNarratives[4]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_05"
+
+[BMRLargeScoutUFORecovery X2MissionTemplate]
+DisplayName="Sécuriser le grand OVNI éclaireur"
+Briefing="Sécurisez le grand OVNI éclaireur"
+PostMissionType="Récupération du grand OVNI éclaireur"
+BriefingImage="img:///BLACKMARKET_AIR.UI.Alert_AttackSuccess"
+ObjectiveTextPools[0]="Neutralisez toutes les cibles ennemies"
+ObjectiveTextPools[1]="Sécurisez le grand OVNI éclaireur en vue de sa récupération"
+PreMissionNarratives[0]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_01"
+PreMissionNarratives[1]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_02"
+PreMissionNarratives[2]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_03"
+PreMissionNarratives[3]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_04"
+PreMissionNarratives[4]="X2NarrativeMoments.TACTICAL.SecureUFO.T_Secure_UFO_Narrative_Wrappers_05"
+
+[BMRAbductorUFORecovery X2MissionTemplate]
+DisplayName="Sécuriser l'OVNI ravisseur"
+Briefing="Sécurisez l'OVNI ravisseur"
+PostMissionType="Récupération de l'OVNI ravisseur"
+BriefingImage="img:///BLACKMARKET_AIR.UI.Alert_AttackSuccess"
+ObjectiveTextPools[0]="Neutralisez toutes les cibles ennemies"
+ObjectiveTextPools[1]="Sécurisez l'OVNI ravisseur en vue de sa récupération"
+
+[ResAct_BMRUFOsShotDown X2ResistanceActivityTemplate]
+DisplayName="OVNI abattus"
+
+[ResAct_BMRInterceptorsLost X2ResistanceActivityTemplate]
+DisplayName="Intercepteurs perdus"
+
+[ResAct_BMRUFOActivities X2ResistanceActivityTemplate]
+DisplayName="Opérations contre les OVNI terminées"
+
+[WeaponFragment X2ItemTemplate]
+FriendlyName="Fragment d'arme"
+FriendlyNamePlural="Fragments d'arme"
+BriefSummary="Des fragments récupérés sur des armes ADVENT et extraterrestres endommagées. Ils peuvent être vendus au Marché noir. Ils pourraient bien nous être utiles un jour..."
+LootTooltip="Fragments récupérés sur des armes ADVENT et extraterrestres endommagées."

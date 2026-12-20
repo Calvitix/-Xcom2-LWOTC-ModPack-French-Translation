@@ -1,0 +1,42 @@
+﻿[Header_BMR_BLACK_MARKET X2EncyclopediaTemplate]
+ListTitle="<p align='CENTER'><font color='#F6A536'>Black Market</font></p>"
+
+[BMR_BLACK_MARKET_NETWORK X2EncyclopediaTemplate]
+ListTitle="Broker Exchange"
+DescriptionTitle="The Invisible Trade Network"
+DescriptionEntry="The broker network is a distributed market made up of smugglers, forgers, informants, and quartermasters. It has no single leadership or headquarters, and every contact receives only the information needed for a specific transaction.\n\nBroker Credit measures how much risk these cells are willing to accept on XCOM's behalf. Higher trust opens access to rarer equipment, personnel channels, and specialized operations."
+
+[BMR_SPECIAL_PROCUREMENT X2EncyclopediaTemplate]
+ListTitle="Contract Manufacturing"
+DescriptionTitle="Outside Industrial Capacity"
+DescriptionEntry="Contract manufacturing connects XCOM with outside workshops and abandoned industrial facilities. XCOM supplies the designs and production methods, while brokers arrange the facilities, labor, materials, and delivery. Outside crews lack the Avenger engineering team's specialist experience, so setup, rework, and material losses add to the price. Available orders depend on XCOM's research capability and Broker Trust."
+
+[BMR_BROKER_OPERATIONS X2EncyclopediaTemplate]
+ListTitle="Broker Covert Actions"
+DescriptionTitle="Requests Beyond the Exchange"
+DescriptionEntry="Once the remote network is established, Broker covert actions are added to the Resistance Ring. They cover smuggling routes, prisoner returns, seized cargo, and personnel transfers that established Resistance factions cannot easily undertake in public.\n\nHigher Broker Trust opens assignments with greater risk and greater rewards."
+
+[BMR_SHADOW_LEDGER X2EncyclopediaTemplate]
+ListTitle="Enemy Activity Countermeasure System"
+DescriptionTitle="Enemy Activity Countermeasure System"
+DescriptionEntry="The Enemy Activity Countermeasure System is a post-activation framework for tracing the support infrastructure behind active Dark Events.\n\nCompleting an intelligence search and the dedicated facility-trace action reveals the support site. XCOM must then destroy that facility directly before the Dark Event is neutralized."
+
+[BMRShadowFacility X2MissionTemplate]
+DisplayName="Destroy the Dark Event Support Facility"
+Briefing="Dark Event Support Facility Assault"
+PostMissionType="Dark Event Support Facility Destroyed"
+BriefingImage="img:///UILibrary_StrategyImages.X2StrategyMap.Alert_Advent_Facility"
+ObjectiveTextPools[0]="Plant X4 at the Dark Event support facility"
+ObjectiveTextPools[1]="Evacuate all XCOM soldiers"
+PreMissionNarratives[0]="X2NarrativeMoments.TACTICAL.Sabotage.T_Sabotage_Narrative_Wrappers_01"
+PreMissionNarratives[1]="X2NarrativeMoments.TACTICAL.Sabotage.T_Sabotage_Narrative_Wrappers_02"
+PreMissionNarratives[2]="X2NarrativeMoments.TACTICAL.Sabotage.T_Sabotage_Narrative_Wrappers_03"
+PreMissionNarratives[3]="X2NarrativeMoments.TACTICAL.Sabotage.T_Sabotage_Narrative_Wrappers_04"
+PreMissionNarratives[4]="X2NarrativeMoments.TACTICAL.Sabotage.T_Sabotage_Narrative_Wrappers_05"
+
+[Faction_BlackMarketBroker X2ResistanceFactionTemplate]
+FactionTitle="Black Market"
+FactionHQDisplayName="Black Market Network"
+LeaderQuote="Business moves through trusted channels."
+InfluenceMediumQuote="The network is expanding."
+InfluenceHighQuote="We operate this market together."

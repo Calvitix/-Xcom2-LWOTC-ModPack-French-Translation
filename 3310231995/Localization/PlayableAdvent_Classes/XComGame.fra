@@ -1,0 +1,59 @@
+[PRPA_StunlancerClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Stun Lancer</font>"
+
+[PRPA_PriestClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Priest</font>"
+
+[PRPA_OfficerClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Officer</font>"
+
+[PRPA_ShieldbearerClass X2SoldierClassTemplate]
++DisplayName="<font color='#2DF5FF'>Shieldbearer</font>"
+
+[PRPA_PurifierClass X2SoldierClassTemplate]
++DisplayName="<font color='#2DF5FF'>Purifier</font>"
+
+[PRPA_BarrierTrooperClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Bio Barrier Trooper</font>"
+
+[PRPA_BioAssaultTrooperClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Bio Assault Trooper</font>"
+
+[PRPA_BioCaptainClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Bio Captain</font>"
+
+[PRPA_FrostCaptainClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Frost Captain</font>"
+
+[PRPA_FrostHardlinerClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Frost Hardliner</font>"
+
+[PRPA_FrostLancerClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Frost Lancer</font>"
+
+[PRPA_FrostPurifierClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Frost Purifier</font>"
+
+[PRPA_FrostTechnicianClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Frost Technician</font>"
+
+[PRPA_RaptorCommandoClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Raptor Commando</font>"
+
+[PRPA_WraithCommandoClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Wraith Commando</font>"
+
+[PRPA_DestroyerCommandoClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Destroyer Commando</font>"
+
+[PRPA_AssaultTrooperClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Assault Trooper</font>"
+
+[PRPA_PathfinderClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Pathfinder</font>"
+
+[PRPA_PathfinderHunterClass X2SoldierClassTemplate]
+DisplayName="<font color='#2DF5FF'>Pathfinder Hunter</font>"
+
+[PRPA_ShockTrooperClass X2SoldierClassTemplate]
++DisplayName="<font color='#2DF5FF'>Shock Trooper</font>"

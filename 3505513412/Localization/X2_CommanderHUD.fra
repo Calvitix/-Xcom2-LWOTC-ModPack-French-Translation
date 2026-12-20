@@ -1,0 +1,5 @@
+[UIInfoIcon]
+InfoHoverText = "Inspect Unit"
+
+[UIPauseIcon]
+PauseHoverText = "Pause Menu"

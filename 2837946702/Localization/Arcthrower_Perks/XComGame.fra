@@ -1,0 +1,53 @@
+[PR_Zap X2AbilityTemplate]
+LocFriendlyName="Décharge"
+LocHelpText="Électrocutez une cible avec votre lanceur d'arcs, lui infligeant des dégâts et la désorientant."
+LocLongDescription="Électrocutez une cible avec votre lanceur d'arcs, lui infligeant des dégâts et la désorientant."
+LocPromotionPopupText="<Bullet/> Électrocutez une cible avec votre lanceur d'arcs, lui infligeant des dégâts et la désorientant.<br><Bullet/> Fonctionne avec Décharge rapide."
+
+[PR_ArcLance X2AbilityTemplate]
+LocFriendlyName="Lance électrique"
+LocHelpText="Électrocutez toutes les cibles sur une ligne, infligeant <font color='#53B45E'>50%</font> de dégâts supplémentaires et les désorientant."
+LocLongDescription="Électrocutez toutes les cibles sur une ligne, infligeant <font color='#53B45E'>50%</font> de dégâts supplémentaires et les désorientant. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Électrocutez toutes les cibles sur une ligne, infligeant <font color='#53B45E'>50%</font> de dégâts supplémentaires et les désorientant.<br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s).<br><Bullet/> Fonctionne avec Décharge rapide."
+
+[PR_FanZap X2AbilityTemplate]
+LocFriendlyName="Décharge en rafale"
+LocHelpText="Électrocutez une cible <font color='#53B45E'>3</font> fois et désorientez-la."
+LocLongDescription="Électrocutez une cible <font color='#53B45E'>3</font> fois et désorientez-la. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Électrocutez une cible <font color='#53B45E'>3</font> fois et désorientez-la.<br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s).<br><Bullet/> Fonctionne avec Décharge rapide."
+
+[PR_FaceZap X2AbilityTemplate]
+LocFriendlyName="Décharge générale"
+LocHelpText="Électrocutez tous les ennemis visibles et désorientez-les."
+LocLongDescription="Électrocutez tous les ennemis visibles et désorientez-les. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Électrocutez tous les ennemis visibles et désorientez-les.<br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s).<br><Bullet/> Fonctionne avec Décharge rapide."
+
+[PR_Zapslinger X2AbilityTemplate]
+LocFriendlyName="Tireur électrique"
+LocHelpText="Activez cette capacité pour effectuer une attaque de réaction avec le lanceur d'arcs contre toute cible qui se déplace ou attaque dans un rayon de <font color='#53B45E'>6</font> cases. Le tir touche à coup sûr. Ne provoque pas de désorientation."
+LocLongDescription="Activez cette capacité pour effectuer une attaque de réaction avec le lanceur d'arcs contre toute cible qui se déplace ou attaque dans un rayon de <font color='#53B45E'>6</font> cases. Le tir touche à coup sûr. Ne provoque pas de désorientation. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Activez cette capacité pour effectuer une attaque de réaction avec le lanceur d'arcs contre toute cible qui se déplace ou attaque dans un rayon de <font color='#53B45E'>6</font> cases.<br><Bullet/> Le tir touche à coup sûr. Ne provoque pas de désorientation.<br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PR_ZapslingerShot X2AbilityTemplate]
+LocFriendlyName="Tir électrique"
+LocHelpText="Activez cette capacité pour effectuer une attaque de réaction avec le lanceur d'arcs contre toute cible qui se déplace ou attaque dans un rayon de <font color='#53B45E'>6</font> cases. Le tir touche à coup sûr. Ne provoque pas de désorientation."
+LocLongDescription="Activez cette capacité pour effectuer une attaque de réaction avec le lanceur d'arcs contre toute cible qui se déplace ou attaque dans un rayon de <font color='#53B45E'>6</font> cases. Le tir touche à coup sûr. Ne provoque pas de désorientation. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Activez cette capacité pour effectuer une attaque de réaction avec le lanceur d'arcs contre toute cible qui se déplace ou attaque dans un rayon de <font color='#53B45E'>6</font> cases.<br><Bullet/> Le tir touche à coup sûr. Ne provoque pas de désorientation.<br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PR_ZappingHands X2AbilityTemplate]
+LocFriendlyName="Décharge manuelle"
+LocHelpText="Tirez sur une cible avec votre lanceur d'arcs sans utiliser d'action et désorientez-la."
+LocLongDescription="Tirez sur une cible avec votre lanceur d'arcs sans utiliser d'action et désorientez-la. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Tirez sur une cible avec votre lanceur d'arcs sans utiliser d'action et désorientez-la.<br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PR_BoosterShock X2AbilityTemplate]
+LocFriendlyName="Surcharge propulsive"
+LocHelpText="Accordez à un allié une action Momentum et l'effet Pas de l'ombre temporaire pendant <font color='#53B45E'>1</font> tour."
+LocLongDescription="Accordez à un allié une action Momentum et l'effet Pas de l'ombre temporaire pendant <font color='#53B45E'>1</font> tour. Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocPromotionPopupText="<Bullet/> Accordez à un allié une action Momentum et l'effet Pas de l'ombre temporaire pendant <font color='#53B45E'>1</font> tour.<br><Bullet/> Temps de recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+
+[PR_JumpStart X2AbilityTemplate]
+LocFriendlyName="Démarrage rapide"
+LocHelpText="Surcharge propulsive n'a plus de temps de recharge."
+LocLongDescription="Surcharge propulsive n'a plus de temps de recharge."
+LocPromotionPopupText="<Bullet/> Surcharge propulsive n'a plus de temps de recharge."

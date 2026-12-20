@@ -1,0 +1,8 @@
+
+[ADVENTControlPointActivity X2LWAlienActivityTemplate]
+ActivityName="ADVENTControlPointActivity"
+ActivityObjectives[0]="Help Resistance Reveal Alien Activities"
++MissionDescriptions=(MissionFamily="CaptureZone", Description="Local resistance has requested us to defend a data transfer station. Success will allow us to gather intel and potentially even reveal Alien Activities.", MissionIndex=0)
+;+MissionDescriptions=(MissionFamily="CaptureZoneDefend", Description="Local resistance has requested us to defend a data transfer station. Success will allow us to gather intel and potentially even reveal Alien Activities.", MissionIndex=0)
+
+

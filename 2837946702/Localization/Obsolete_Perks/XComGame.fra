@@ -1,0 +1,30 @@
+[EagleEye X2AbilityTemplate]
+LocFriendlyName="Eagle Eye"
+LocHelpText="Increase your Vision by approximately <font color='#53B45E'>3</font> tiles."
+LocLongDescription="Permanently increases Vision by approximately <font color='#53B45E'>3</font> tiles. You can activate this ability to further increase your Vision by approximately <font color='#53B45E'>3</font> additional tiles. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> Permanently increases Vision by approximately <font color='#53B45E'>3</font> tiles. You can activate this ability to further increase your Vision by approximately <font color='#53B45E'>3</font> additional tiles. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocFlyOverText="Eagle Eye"
+
+[SnapShooting X2AbilityTemplate]
+LocFriendlyName="Snap Shooting"
+LocHelpText="Grants The Snap Shot, Snap Shot Overwatch, and Weapons Master abilities."
+LocLongDescription="Grants The Snap Shot, Snap Shot Overwatch, and Weapons Master abilities."
+LocPromotionPopupText="<Bullet/> Grants The Snap Shot, Snap Shot Overwatch, and Weapons Master abilities. \n<Bullet/> Allows you to move and shoot, or move and overwatch with your sniper rifle, and negates the short range penalty of sniper rifles."
+
+[WeaponsMaster X2AbilityTemplate]
+LocFriendlyName="Weapons Master"
+LocHelpText="Negates the close range penalty of sniper rifles."
+LocLongDescription="Negates the close range penalty of sniper rifles."
+LocPromotionPopupText="<Bullet/> Negates the close range penalty of sniper rifles."
+
+[ConcealingShot X2AbilityTemplate]
+LocFriendlyName="Concealing Shot"
+LocHelpText="A special shot with your <Ability:BOUND_WEAPON_NAME/> that will put you in Concealment on kill."
+LocLongDescription="A special shot with your <Ability:BOUND_WEAPON_NAME/> that will put you in Concealment on kill. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown."
+LocPromotionPopupText="<Bullet/> A special shot with your <Ability:BOUND_WEAPON_NAME/> that will put you in Concealment on kill. \n<Bullet/> <font color='#53B45E'><Ability:SelfCooldown_LW/></font> turn cooldown. \n<Bullet/> If you are already concealed, you will remain concealed if you kill the target."
+
+[SilencedShot X2AbilityTemplate]
+LocFriendlyName="Silenced Shot"
+LocHelpText="A special shot with your <Ability:BOUND_WEAPON_NAME/> that will put you in Concealment on kill."
+LocLongDescription="A special shot with your <Ability:BOUND_WEAPON_NAME/> that will put you in Concealment on kill."
+LocPromotionPopupText="<Bullet/> A special shot with your <Ability:BOUND_WEAPON_NAME/> that will put you in Concealment on kill. \n<Bullet/> If you are already concealed, you will remain concealed if you kill the target."
