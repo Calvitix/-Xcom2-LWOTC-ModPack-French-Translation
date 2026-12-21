@@ -1,36 +1,36 @@
 [UIOverrides]
-; Small-ish tweaks appended directly to existing GTS descriptions.
-UIOverride_M31_Aim = "$desc Also applies to Entrench, Shield Wall, Coil and Defensive Coil."
-UIOverride_M31_AlphaStrike = "$desc Does not refund any points to the user. Preserves concealment."
-UIOverride_M31_Assassin = "$desc Requires that no further enemies see you."
-UIOverride_M31_Bloodlet = "$desc Also applies to most sidearm shots."
-UIOverride_M31_ConcussiveGrenades = "$desc Affects both robotic and organic enemies."
-UIOverride_M31_DeathAdder = "$desc Bonus cannot exceed the base damage of a standard shot."
-UIOverride_M31_DedicatedOverwatch = "$desc Does not affect non-Overwatch reaction fire such as Suppression."
-UIOverride_M31_DisarmingShot = "$desc Can be used with Snap Shot. Certain weapons, like Purifier flamethrowers, cannot be disabled."
-UIOverride_M31_Escalation = "$desc Preserves concealment."
-UIOverride_M31_ImprovedSuppression = "$desc By default, this effect applies to robotic enemies as well."
-UIOverride_M31_Maim = "$desc Some enemies may be immune to immobilization."
-UIOverride_M31_NeurotoxicShot = "$desc Breaks concealment."
-UIOverride_M31_SolidSnake = "$desc Keeps bullpups accurate at range, fully negating the \"short-range weapon\" aim penalty when shooting at targets beyond <Ability:M31_SolidSnake_BaseRange> tiles."
-UIOverride_M31_Stiletto = "$desc Bonus increases with weapon tier."
-UIOverride_M31_ThermalShock = "$desc Also applies to enemies that are otherwise immune to your attack."
-UIOverride_M31_TroubleShooter = "$desc Also set up to apply to successful reaction fire."
-UIOverride_M31_Undertaker = "$desc Undead enemies include psi zombies, spectral zombies, spectral lancers, the Lost, shadowbound units and Chryssalid cocoons."
-UIOverride_M31_Warbringer = "$desc Applies to the grenade slot as well as grenades in any standard utility slots. Does not apply to any other slots, or to ability-granted grenades."
-UIOverride_M31_WatchfulEye = "$desc Triggers on both movement and attacks. May be applied multiple times in a turn, but does not stack on individual targets."
+; Petits ajustements ajoutés directement aux descriptions existantes du GTS.
+UIOverride_M31_Aim = "$desc S'applique également à 'Retranchement', 'Mur de bouclier', 'Bobine' et 'Bobine défensive'."
+UIOverride_M31_AlphaStrike = "$desc Ne restitue aucun point d'action à l'utilisateur. Préserve la dissimulation."
+UIOverride_M31_Assassin = "$desc Nécessite qu'aucun autre ennemi ne vous voie."
+UIOverride_M31_Bloodlet = "$desc S'applique également à la plupart des tirs avec une arme secondaire."
+UIOverride_M31_ConcussiveGrenades = "$desc Affecte aussi bien les ennemis robotiques que biologiques."
+UIOverride_M31_DeathAdder = "$desc Le bonus ne peut pas dépasser les dégâts de base d'un tir standard."
+UIOverride_M31_DedicatedOverwatch = "$desc N'affecte pas les tirs en réaction qui ne relèvent pas de la vigilance, comme la suppression."
+UIOverride_M31_DisarmingShot = "$desc Peut être utilisé avec 'Tir instantané'. Certaines armes, comme les lance-flammes des Purificateurs, ne peuvent pas être neutralisées."
+UIOverride_M31_Escalation = "$desc Préserve la dissimulation."
+UIOverride_M31_ImprovedSuppression = "$desc Par défaut, cet effet s'applique également aux ennemis robotiques."
+UIOverride_M31_Maim = "$desc Certains ennemis peuvent être immunisés contre l'immobilisation."
+UIOverride_M31_NeurotoxicShot = "$desc Met fin à la dissimulation."
+UIOverride_M31_SolidSnake = "$desc Permet aux fusils bullpup de conserver leur précision à longue portée, en annulant complètement la pénalité de visée liée aux 'armes à courte portée' lorsque vous tirez sur des cibles situées au-delà de <Ability:M31_SolidSnake_BaseRange> cases."
+UIOverride_M31_Stiletto = "$desc Le bonus augmente avec le niveau de l'arme."
+UIOverride_M31_ThermalShock = "$desc S'applique également aux ennemis normalement immunisés contre votre attaque."
+UIOverride_M31_TroubleShooter = "$desc Est également configuré pour s'appliquer aux tirs en réaction réussis."
+UIOverride_M31_Undertaker = "$desc Les ennemis morts-vivants comprennent les zombies psi, les zombies spectraux, les lanciers spectraux, les Perdus, les unités liées à l'ombre et les cocons de Chryssalides."
+UIOverride_M31_Warbringer = "$desc S'applique à l'emplacement des grenades ainsi qu'aux grenades placées dans les emplacements utilitaires standard. Ne s'applique pas aux autres emplacements ni aux grenades accordées par des capacités."
+UIOverride_M31_WatchfulEye = "$desc Se déclenche aussi bien lors des déplacements que des attaques. Peut être appliqué plusieurs fois au cours d'un même tour, mais ne se cumule pas sur une même cible."
 
-; Bigger tweaks involving lists or advanced formatting.
-UIOverride_M31_CombatAdvance = "$desc\n\nAllows you to strike across enormous distances, and then reposition. Generates focus, but does not scale off of it. Does not trigger Momentum or Arc Wave."
-UIOverride_M31_Overpower = "$desc\n\nLets you land heavy strikes across enormous distances, but leaves you vulnerable. Generates focus, and scales off of it twice. Does not trigger Momentum or Arc Wave."
-UIOverride_M31_RepositionPlus = "$desc\n\n<font color='#FFFF00'>Applies when attacking unflankable units:</font> <Ability:M31_RepositionPlus_bApplyToUnflankable>\n\n<font color='#FFFF00'>Works with:</font> <Ability:M31_Reposition_Abilities>"
+; Ajustements plus importants impliquant des listes ou une mise en forme avancée.
+UIOverride_M31_CombatAdvance = "$desc\n\nPermet de frapper des ennemis à des distances considérables, puis de se repositionner. Génère de la concentration, mais ses effets ne sont pas amplifiés par celle-ci. Ne déclenche ni 'Élan' ni 'Onde arcanique'."
+UIOverride_M31_Overpower = "$desc\n\nPermet de porter de puissantes attaques à des distances considérables, mais vous rend vulnérable. Génère de la concentration et ses effets sont amplifiés deux fois par celle-ci. Ne déclenche ni 'Élan' ni 'Onde arcanique'."
+UIOverride_M31_RepositionPlus = "$desc\n\n<font color='#FFFF00'>S'applique lors des attaques contre les unités impossibles à prendre à revers :</font> <Ability:M31_RepositionPlus_bApplyToUnflankable>\n\n<font color='#FFFF00'>Fonctionne avec :</font> <Ability:M31_Reposition_Abilities>"
 
-; Full GTS-side overrides or rewrites.
-UIOverride_M31_EMPBomber = "Claymore users also gain a free EMP grenade. Breaks concealment. Additionally, your EMP grenades and bombs no longer destroy timed loot and corpses. Will grant an advanced grenade once the respective project is researched."
+; Remplacements complets des descriptions côté GTS.
+UIOverride_M31_EMPBomber = "Les utilisateurs de Claymore reçoivent également une grenade IEM gratuite. Met fin à la dissimulation. De plus, vos grenades et bombes IEM ne détruisent plus les butins temporisés ni les cadavres. Une grenade améliorée sera accordée une fois le projet correspondant recherché."
 
-; Split Malevolence's single description into two, one for each buff/debuff type.
-UIOverride_M31_Malevolence = "<font color='#FFFF00'>Gain bonuses based on a target's active status effects:</font>\nAcid: +<Ability:M31_Malevolence_AcidBurning_ShredBonus> shred\nBleed: +<Ability:M31_Malevolence_Bleeding_CritBonus>% crit chance, +<Ability:M31_Malevolence_Bleeding_CritDamageBonus> crit damage\nCorrosion/Rippling: <font color='#FFD700'>2</font>x Rupture bonus\n<font color='#FFFF00'>Debuff enemies with active status effects on hit:</font>\nPoison: -<Ability:M31_Malevolence_Poisoned_CritPenalty>% crit/+<Ability:M31_Malevolence_Poisoned_GrazePenalty>% graze chance for <Ability:M31_Malevolence_Poisoned_DebuffDuration> turns (stacks)\nBurning: +<Ability:M31_Malevolence_Burning_DOTDamageBonus> damage from all active DoTs for <Ability:M31_Malevolence_Burning_DebuffDuration> turns\nRadiation: -<Ability:M31_Malevolence_Radiation_DamageReductionPrc> damage for <Ability:M31_Malevolence_Radiation_DebuffDuration> turns\nHypothermia: -<Ability:M31_Malevolence_Frost_AimPenalty> aim/-<Ability:M31_Malevolence_Frost_DefensePenalty> defense for <Ability:M31_Malevolence_Frost_DebuffDuration> turns (stacks)"
+; Séparation de la description unique de 'Malveillance' en deux descriptions, une pour chaque type d'amélioration ou d'affaiblissement.
+UIOverride_M31_Malevolence = "<font color='#FFFF00'>Obtient des bonus en fonction des effets de statut actifs sur la cible :</font>\nAcide : +<Ability:M31_Malevolence_AcidBurning_ShredBonus> d'armure détruite\nSaignement : +<Ability:M31_Malevolence_Bleeding_CritBonus>% de chances de coup critique, +<Ability:M31_Malevolence_Bleeding_CritDamageBonus> dégâts critiques\nCorrosion/Ondulation : bonus de rupture multiplié par <font color='#FFD700'>2</font>\n<font color='#FFFF00'>Inflige des effets négatifs aux ennemis touchés qui subissent des effets de statut actifs :</font>\nPoison : -<Ability:M31_Malevolence_Poisoned_CritPenalty>% de chances de coup critique/+<Ability:M31_Malevolence_Poisoned_GrazePenalty>% de chances d'effleurement pendant <Ability:M31_Malevolence_Poisoned_DebuffDuration> tours (cumulable)\nBrûlure : +<Ability:M31_Malevolence_Burning_DOTDamageBonus> dégâts infligés par tous les effets de dégâts sur la durée actifs pendant <Ability:M31_Malevolence_Burning_DebuffDuration> tours\nRadiation : -<Ability:M31_Malevolence_Radiation_DamageReductionPrc> dégâts pendant <Ability:M31_Malevolence_Radiation_DebuffDuration> tours\nHypothermie : -<Ability:M31_Malevolence_Frost_AimPenalty> en visée/-<Ability:M31_Malevolence_Frost_DefensePenalty> en défense pendant <Ability:M31_Malevolence_Frost_DebuffDuration> tours (cumulable)"
 
-; Unused unlock stuff.
-UIOverride_M31_FutureWarfare = "$desc\n\n<font color='#FFFF00'>Works with: <Ability:M31_FutureWarfare_Abilities></font>"
-UIOverride_M31_RapidDumping = "$desc\n\n<font color='#FFFF00'>Works with: <Ability:M31_RapidDumping_Abilities></font>"
+; Contenu de déblocage inutilisé.
+UIOverride_M31_FutureWarfare = "$desc\n\n<font color='#FFFF00'>Fonctionne avec : <Ability:M31_FutureWarfare_Abilities></font>"
+UIOverride_M31_RapidDumping = "$desc\n\n<font color='#FFFF00'>Fonctionne avec : <Ability:M31_RapidDumping_Abilities></font>"

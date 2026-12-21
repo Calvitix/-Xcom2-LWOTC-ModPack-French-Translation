@@ -80,7 +80,7 @@ m_strDeploymentTimeRemaining="TEMPS DE DÉPLOIEMENT RESTANT"
 m_strRefitTimeRemaining="TEMPS DE RÉÉQUIPEMENT RESTANT"
 m_strEmptyHangar="HANGAR VIDE"
 
-m_strAirPressure="PRESSION DE LA SUPÉRIORITÉ AÉRIENNE ADVENT"
+m_strAirPressure="PRESSION DE LA SUPÉRIORITÉ AÉRIENNE Advent"
 m_strAirPressureClear="Aucune"
 m_strAirPressureLow="Élevée"
 m_strAirPressureMedium="Sévère"
@@ -135,7 +135,7 @@ m_strHoursRemaining="h restantes"
 m_strHoursShort="h"
 
 [BMRAirDefense_Utilities]
-m_strAirPressureWarningTitle="ALERTE : SUPÉRIORITÉ AÉRIENNE ADVENT"
+m_strAirPressureWarningTitle="ALERTE : SUPÉRIORITÉ AÉRIENNE Advent"
 m_strAirPressureWarningBody="La pression de la supériorité aérienne d'ADVENT dans la région <region> a atteint le niveau <level>. La contribution régionale au ravitaillement a été réduite de <penalty> % : <old> -> <new>."
 m_strAirPressureMapLabel="PRESSION AÉRIENNE <level> // -<penalty> %"
 

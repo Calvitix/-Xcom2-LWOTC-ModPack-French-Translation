@@ -1,14 +1,14 @@
 [CommonPCSVision X2EquipmentTemplate]
-FriendlyName="PCS: Vision"
-FriendlyNamePlural="PCS: Vision"
-BriefSummary="This PCS slightly increases a soldier's vision radius." 
+FriendlyName="SPC : Vision"
+FriendlyNamePlural="SPC : Vision"
+BriefSummary="Cette SPC augmente légèrement le rayon de vision du soldat."
 
 [RarePCSVision X2EquipmentTemplate]
-FriendlyName="PCS: Advanced Vision"
-FriendlyNamePlural="PCS: Advanced Vision"
-BriefSummary="This PCS moderately increases a soldier's vision radius." 
+FriendlyName="SPC : Vision avancée"
+FriendlyNamePlural="SPC : Vision avancée"
+BriefSummary="Cette SPC augmente modérément le rayon de vision du soldat."
 
 [EpicPCSVision X2EquipmentTemplate]
-FriendlyName="PCS: Superior Vision"
-FriendlyNamePlural="PCS: Superior Vision"
-BriefSummary="This PCS greatly increases a soldier's vision radius." 
+FriendlyName="SPC : Vision supérieure"
+FriendlyNamePlural="SPC : Vision supérieure"
+BriefSummary="Cette SPC augmente considérablement le rayon de vision du soldat."

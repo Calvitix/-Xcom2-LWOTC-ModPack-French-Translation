@@ -101,7 +101,7 @@ LocLongDescription="Confère une immunité au gel, au refroidissement, au froid mo
 LocPromotionPopupText="<Bullet/> Confère une immunité au gel, au refroidissement, au froid mordant et au gel complet."
 
 [PRPA_AdventPurifierFlamethrower X2AbilityTemplate]
-LocFriendlyName="Lance-flammes du Purificateur ADVENT"
+LocFriendlyName="Lance-flammes du Purificateur Advent"
 LocHelpText="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
 LocLongDescription="Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
 LocPromotionPopupText="<Bullet/> Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
@@ -119,7 +119,7 @@ LocLongDescription="Attaque conique basée sur le feu, d'une portée de <font colo
 LocPromotionPopupText="<Bullet/> Attaque conique basée sur le feu, d'une portée de <font color='#53B45E'>10</font> cases et d'une largeur de <font color='#53B45E'>7</font> cases. Ignore l'immunité au feu et déchiquette l'armure. Ne met pas fin au tour."
 
 [PRPR_AdventPurifierIcethrower X2AbilityTemplate]
-LocFriendlyName="Cryolanceur du Purificateur ADVENT"
+LocFriendlyName="Cryolanceur du Purificateur Advent"
 LocHelpText="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
 LocLongDescription="Attaque conique cryogénique, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."
 LocPromotionPopupText="<Bullet/> Attaque conique cryogénique, d'une portée de <font color='#53B45E'>8</font> cases et d'une largeur de <font color='#53B45E'>5</font> cases."

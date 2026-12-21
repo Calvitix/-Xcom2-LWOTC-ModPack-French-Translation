@@ -76,63 +76,63 @@ FriendlyNamePlural="Chargeurs automatiques d'élite"
 
 [FireControl25PCS X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Contrôle de tir (25)"
-FriendlyNamePlural="PCS : Contrôle de tir (25)"
+FriendlyNamePlural="SPC : Contrôle de tir (25)"
 
 [FireControl50PCS X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Contrôle de tir (50)"
-FriendlyNamePlural="PCS : Contrôle de tir (50)"
+FriendlyNamePlural="SPC : Contrôle de tir (50)"
 
 [FireControl75PCS X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Contrôle de tir (75)"
-FriendlyNamePlural="PCS : Contrôle de tir (75)"
+FriendlyNamePlural="SPC : Contrôle de tir (75)"
 
 [CommonPCSHacking X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Piratage"
-FriendlyNamePlural="PCS : Piratage"
+FriendlyNamePlural="SPC : Piratage"
 
 [RarePCSHacking X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Piratage avancé"
-FriendlyNamePlural="PCS : Piratage avancé"
+FriendlyNamePlural="SPC : Piratage avancé"
 
 [EpicPCSHacking X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Piratage supérieur"
-FriendlyNamePlural="PCS : Piratage supérieur"
+FriendlyNamePlural="SPC : Piratage supérieur"
 
 [CommonPCSDefense X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Défense"
-FriendlyNamePlural="PCS : Défense"
+FriendlyNamePlural="SPC : Défense"
 
 [RarePCSDefense X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Défense avancée"
-FriendlyNamePlural="PCS : Défense avancée"
+FriendlyNamePlural="SPC : Défense avancée"
 
 [EpicPCSDefense X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Défense supérieure"
-FriendlyNamePlural="PCS : Défense supérieure"
+FriendlyNamePlural="SPC : Défense supérieure"
 
 [CommonPCSPsi X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Psi"
-FriendlyNamePlural="PCS : Psi"
+FriendlyNamePlural="SPC : Psi"
 
 [RarePCSPsi X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Psi avancé"
-FriendlyNamePlural="PCS : Psi avancé"
+FriendlyNamePlural="SPC : Psi avancé"
 
 [EpicPCSPsi X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Psi supérieur"
-FriendlyNamePlural="PCS : Psi supérieur"
+FriendlyNamePlural="SPC : Psi supérieur"
 
 [CommonPCSFocus X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS1g' width='24' height='24' vspace='-4'> Concentration"
-FriendlyNamePlural="PCS : Concentration"
+FriendlyNamePlural="SPC : Concentration"
 
 [RarePCSFocus X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS2b' width='24' height='24' vspace='-4'> Concentration avancée"
-FriendlyNamePlural="PCS : Concentration avancée"
+FriendlyNamePlural="SPC : Concentration avancée"
 
 [EpicPCSFocus X2EquipmentTemplate]
 FriendlyName="<img src='img:///LABy_UILibrary.Tug_PCS3r' width='24' height='24' vspace='-4'> Concentration supérieure"
-FriendlyNamePlural="PCS : Concentration supérieure"
+FriendlyNamePlural="SPC : Concentration supérieure"
 
 ;...
 [Reward_Dummy_POI X2RewardTemplate]
@@ -167,7 +167,7 @@ DisplayName="Piste sur une installation"		;="Paquet de renseignements"
 ;...
 [ContinentBonus_Wired X2GameplayMutatorTemplate]
 DisplayName="<img src='img:///qUIck_LW2_UILibrary.04_LockAndLoad(80ds)' width='48' height='48' vspace='-24'> Connecté"
-SummaryText="\nVous pouvez retirer les PCS de vos soldats sans détruire les objets, ce qui permet de les transférer à d'autres soldats."
+SummaryText="\nVous pouvez retirer les SPC de vos soldats sans détruire les objets, ce qui permet de les transférer à d'autres soldats."
 ;...
 
 [BasicResearchProject X2TechTemplate]
@@ -189,7 +189,7 @@ DisplayName="<font color='#0099FF'>[24]</font> Canons électromagnétiques"
 DisplayName="<font color='#0099FF'>[25]</font> Canons électromagnétiques avancés"
 
 [AutopsyDrone X2TechTemplate]
-DisplayName="<font color='#0099FF'>[21]</font> Robotique ADVENT"
+DisplayName="<font color='#0099FF'>[21]</font> Robotique Advent"
 
 [AutopsyMutonElite X2TechTemplate]
 DisplayName="<font color='#99CC66'>[19]</font> Autopsie du Goliath d'élite"
@@ -200,7 +200,7 @@ DisplayName="<font color='#0099FF'>[05]</font> Armement magnétique avancé"
 ;...
 
 [RenderEleriumCore X2TechTemplate]
-DisplayName="<font color='#FF9933'>[30]</font> Raffiner un cœur d'élérium"
+DisplayName="<font color='#FF9933'>[30]</font> Raffiner un Noyau d'élérium"
 
 [RenderSectoidCorpse X2TechTemplate]
 DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Sectopode"
@@ -230,19 +230,19 @@ DisplayName="<font color='#FF9933'>[31]</font> Raffiner une carcasse de Gardien"
 DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Chryssalide"
 
 [RenderAdventTrooperCorpse X2TechTemplate]
-DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de soldat ADVENT"
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de soldat Advent"
 
 [RenderAdventOfficerCorpse X2TechTemplate]
-DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre d'officier ADVENT"
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre d'officier Advent"
 
 [RenderAdventShieldbearerCorpse X2TechTemplate]
-DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Porteur de bouclier ADVENT"
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Porteur de bouclier Advent"
 
 [RenderAdventStunLancerCorpse X2TechTemplate]
-DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Lancier étourdissant ADVENT"
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Lancier étourdissant Advent"
 
 [RenderMECWreck X2TechTemplate]
-DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de MEC ADVENT"
+DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de MEC Advent"
 
 [RenderTurretWreck X2TechTemplate]
 DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de tourelle"
@@ -251,16 +251,16 @@ DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de tourell
 DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de Sectopode"
 
 [RenderAdventDroneWreck X2TechTemplate]
-DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de drone ADVENT"
+DisplayName="<font color='#FF9933'>[30]</font> Démanteler une épave de drone Advent"
 
 [RenderBlutonCorpse X2TechTemplate]
 DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Goliath d'élite"
 
 [RenderAdventPriestCorpse X2TechTemplate]
-DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Prêtre ADVENT"
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Prêtre Advent"
 
 [RenderAdventPurifierCorpse X2TechTemplate]
-DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Purificateur ADVENT"
+DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Purificateur Advent"
 
 [RenderSpectreCorpse X2TechTemplate]
 DisplayName="<font color='#FF9933'>[31]</font> Raffiner un cadavre de Spectre"
