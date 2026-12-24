@@ -62,7 +62,7 @@ LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Piège à g
 LocFriendlyName="Espionnage"
 LocHelpText="Cette unité bénéficie des atouts Sécurité intégrée, Parkour et Infiltration."
 LocLongDescription="Cette unité bénéficie des atouts Sécurité intégrée, Parkour et Infiltration."
-LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Sécurité intégrée, Parkour et Infiltration.<br><Bullet/> Sécurité intégrée : Annule la pénalité liée à l'échec d'un piratage et accorde <font color='#53B45E'>1</font> point d'action après un piratage raté.<br><Bullet/> Parkour : Permet d'escalader les murs.<br><Bullet/> Infiltration : Les tours ADVENT ne vous repèrent plus."
+LocPromotionPopupText="<Bullet/> Cette unité bénéficie des atouts Sécurité intégrée, Parkour et Infiltration.<br><Bullet/> Sécurité intégrée : Annule la pénalité liée à l'échec d'un piratage et accorde <font color='#53B45E'>1</font> point d'action après un piratage raté.<br><Bullet/> Parkour : Permet d'escalader les murs.<br><Bullet/> Infiltration : Les tours Advent ne vous repèrent plus."
 
 [PR_FinestControl X2AbilityTemplate]
 LocFriendlyName="Maîtrise parfaite"
