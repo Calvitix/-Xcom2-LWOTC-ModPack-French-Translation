@@ -1,3 +1,3 @@
 [X2Ability_LootHunterAxe]
-;AxeMessage="Recoved <XGParam:StrValue0/!AbilityName/> for <XGParam:StrValue1/!ItemName/>"
-AxeMessage="Recovered thrown axe for <XGParam:StrValue1/!ItemName/>"
+;AxeMessage="Hache <XGParam:StrValue0/!AbilityName/> récupérée pour <XGParam:StrValue1/!ItemName/>"
+AxeMessage="Hache lancée récupérée : <XGParam:StrValue1/!ItemName/>"

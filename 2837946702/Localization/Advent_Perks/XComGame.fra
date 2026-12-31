@@ -18,21 +18,21 @@ LocPromotionPopupText="<Bullet/> Déclenchez un bombardement de givre mordant dan
 
 [PRPA_EnergyShieldMk1 X2AbilityTemplate]
 LocFriendlyName="Bouclier énergétique"
-LocHelpText="Accorde une protection ablative à vous-même et aux alliés proches."
-LocLongDescription="Accorde <font color='#53B45E'>3</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
-LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>3</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Accorde une protection bonus à vous-même et aux alliés proches."
+LocLongDescription="Accorde <font color='#53B45E'>3</font> points de protection bonus à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>3</font> points de protection bonus à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
 
 [PRPA_EnergyShieldMk2 X2AbilityTemplate]
 LocFriendlyName="Bouclier énergétique avancé"
-LocHelpText="Accorde une protection ablative améliorée à vous-même et aux alliés proches."
-LocLongDescription="Accorde <font color='#53B45E'>4</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
-LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>4</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Accorde une protection bonus améliorée à vous-même et aux alliés proches."
+LocLongDescription="Accorde <font color='#53B45E'>4</font> points de protection bonus à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>4</font> points de protection bonus à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
 
 [PRPA_EnergyShieldMk3 X2AbilityTemplate]
 LocFriendlyName="Bouclier énergétique supérieur"
-LocHelpText="Accorde une protection ablative supérieure à vous-même et aux alliés proches."
-LocLongDescription="Accorde <font color='#53B45E'>5</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
-LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>5</font> points de protection ablative à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
+LocHelpText="Accorde une protection bonus supérieure à vous-même et aux alliés proches."
+LocLongDescription="Accorde <font color='#53B45E'>5</font> points de protection bonus à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases, pendant <font color='#53B45E'>4</font> tours. <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s) de recharge."
+LocPromotionPopupText="<Bullet/> Accorde <font color='#53B45E'>5</font> points de protection bonus à vous-même et aux alliés proches situés dans un rayon de <font color='#53B45E'>10</font> cases.<br><Bullet/> L'effet dure <font color='#53B45E'>4</font> tours.<br><Bullet/> Recharge : <font color='#53B45E'><Ability:SelfCooldown_LW/></font> tour(s)."
 
 [PRPA_SteadfastProtector X2AbilityTemplate]
 LocFriendlyName="Protecteur inébranlable"
@@ -258,9 +258,9 @@ LocPromotionPopupText="<Bullet/> Ordonnez à un allié de se mettre à couvert.<br>
 
 [PRPA_FrostShield X2AbilityTemplate]
 LocFriendlyName="Égide de givre"
-LocHelpText="Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection ablative selon le niveau d'armure de l'utilisateur."
-LocLongDescription="Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection ablative selon le niveau d'armure de l'utilisateur."
-LocPromotionPopupText="<Bullet/> Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection ablative selon le niveau d'armure de l'utilisateur.<br><Bullet/> Utilise le niveau d'armure du soldat possédant cette aptitude."
+LocHelpText="Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection bonus selon le niveau d'armure de l'utilisateur."
+LocLongDescription="Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection bonus selon le niveau d'armure de l'utilisateur."
+LocPromotionPopupText="<Bullet/> Accorde à toute l'escouade <font color='#53B45E'>1</font>/<font color='#53B45E'>2</font>/<font color='#53B45E'>3</font> points de protection bonus selon le niveau d'armure de l'utilisateur.<br><Bullet/> Utilise le niveau d'armure du soldat possédant cette aptitude."
 
 [PRPA_DefensiveManeuvers X2AbilityTemplate]
 LocFriendlyName="Formation défensive"
